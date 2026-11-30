@@ -2,6 +2,10 @@
 
 Auto-maintained by the Ingest and Compile operations. Every file added to `raw/` gets an entry here once it has been ingested.
 
+## Compile coverage: 2026-11-30
+
+Reconciled 1682 raw documents with 1682 unique source entries at 2026-11-30T16:09:16-05:00; no unprocessed sources. Every source entry and ingest date remains. Read 13 historical query outputs; their 75 distinct explicit raw citations and durable conclusions already have canonical coverage, so no new crystallization or independent support was added. This archival coverage check does not refresh claim confidence or establish current runtime acceptance.
+
 ## Compile coverage: 2026-11-28
 
 Reconciled 1682 raw documents with 1682 unique source entries at 2026-11-28T09:04:27-05:00; ingested 15 captures into 12 existing canonical pages. Earlier entries/ingest dates remain. Thirteen query outputs and their 75 distinct explicit raw citations add no new crystallization or independent support. Resolved three source interpretations with preserved framing and timestamped reasoning; older claim history remains. This is archival compilation, not current provider or runtime acceptance.
