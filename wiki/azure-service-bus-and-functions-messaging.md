@@ -95,3 +95,24 @@ Connector triggers depend-on configured namespace connections and delivery mode;
 ### Decision and quality notes
 
 Vendor GA announcement, no provider call or deployment. Do not transfer Service Bus settlement guarantees to managed connectors without their own contract. Source-specific claims remain provisional; repeated captures and derived queries add no independent support. Open question: Which supported connector fixture verifies polling/webhook delivery, duplicate events, batch partial failure, connection expiry, scale behavior, SDK action coverage and usage cost? See [[indexes/gaps]].
+
+
+## 2026-11-30: Functions Ignite features have separate execution and validation limits
+
+### Typed entities
+
+project: Azure Functions; project: Durable Task Scheduler; project: Microsoft Agent Framework; concept: worker-only container; concept: audit validation; concept: durable task queue; file: raw/2026-11-30-rss-what-s-new-in-azure-functions-and-durable-task-scheduler-at-microsoft-.md.
+
+### Claims and evidence
+
+- Microsoft’s November 17 roundup reports managed connectors and the Agent Framework durable extension as GA, but Flex worker-only containers, DTS disaster recovery/task queues and several agent/language tools as previews. The container image owns worker/code/OS dependencies while Azure patches host/listeners/scaler. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-what-s-new-in-azure-functions-and-durable-task-scheduler-at-microsoft-.md)
+- Flex deployment validation runs an isolated worker and logs startup/trigger findings in audit mode; failed initialization does not block deployment. Network Troubleshooter on Flex performs static control-plane checks rather than the live connectivity checks described for other plans. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-what-s-new-in-azure-functions-and-durable-task-scheduler-at-microsoft-.md)
+- DTS private endpoints are described for Consumption and Dedicated while customer-managed keys require Dedicated. Queue dispatch rate control, durable state and idle approval waits do not themselves ensure idempotent external actions or semantic correctness. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-what-s-new-in-azure-functions-and-durable-task-scheduler-at-microsoft-.md)
+
+### Explicit relationships
+
+Durable execution depends-on persisted task-hub state and replay-safe application work; release safety depends-on explicit gates beyond audit-only diagnostics. See [[microsoft-dotnet-ai-stack]] and [[distributed-systems-patterns]].
+
+### Decision and quality notes
+
+Dated first-party umbrella announcement; individual capability statuses, runtimes, SKUs and connector operations must be checked separately before implementation. No deployment, provider call or disaster-recovery rehearsal performed. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which pinned Functions/DTS fixture verifies replay-safe side effects, queue dispatch limits, SKU/private networking, container startup failure and explicit release blocking beyond audit-mode warnings? See [[indexes/gaps]].

@@ -2,6 +2,10 @@
 
 Auto-maintained by the Ingest and Compile operations. Every file added to `raw/` gets an entry here once it has been ingested.
 
+## Follow-up compile coverage: 2026-11-30
+
+At 2026-11-30T16:16:54-05:00, ingested 15 concurrently arriving captures into 13 existing canonical pages; all 1697 raw documents now have unique dated source entries. Preserved all earlier entries/dates, claims and supersession history. Thirteen historical queries add no new crystallization or independent support. One source-internal sample contradiction is resolved with preserved reasoning. This is archival compilation, not provider/runtime acceptance.
+
 ## Compile coverage: 2026-11-30
 
 Reconciled 1682 raw documents with 1682 unique source entries at 2026-11-30T16:09:16-05:00; no unprocessed sources. Every source entry and ingest date remains. Read 13 historical query outputs; their 75 distinct explicit raw citations and durable conclusions already have canonical coverage, so no new crystallization or independent support was added. This archival coverage check does not refresh claim confidence or establish current runtime acceptance.
@@ -2144,3 +2148,22 @@ Per-source authority is not tracked here; it is judged at contradiction-resoluti
 - [Faking a Spherical Planet with a Tileable Texture in UE5](../../raw/2026-11-28-web-faking-a-spherical-planet-with-a-tileable-texture-in-ue5.md) - Pseudo-spherical cards preserve texture history rather than true sphere coordinates; compiled into [[technical-art-community-and-talent-signals]], with source-specific limitations. - ingested 2026-11-28
 - [Full-Text Search in the SQL Server EF Core Provider](../../raw/2026-11-28-web-full-text-search-in-the-sql-server-ef-core-provider.md) - SQL Server full-text setup and ranked queries are separate provider contracts; compiled into [[dotnet-runtime-and-mobile-2026]], with source-specific limitations. - ingested 2026-11-28
 - [Vector search in the SQL Server EF Core Provider](../../raw/2026-11-28-web-vector-search-in-the-sql-server-ef-core-provider.md) - EF vector search repeats the score-versus-rank fusion hazard; compiled into [[agentic-retrieval-and-search]], with source-specific limitations. - ingested 2026-11-28
+
+
+## 2026-11-30 follow-up batch
+
+- [Automating Nightly Unity Android Builds for a Team in India: An Eight-Point CI Checklist](../../raw/2026-11-30-rss-automating-nightly-unity-android-builds-for-a-team-in-india-an-eight-p.md) - Unity nightly builds need reproducible inputs and artifact smoke checks; compiled in [[github-actions-platform-operations]]. - ingested 2026-11-30
+- [Automating the 2am triage: How Domino’s upleveled its AI for incident response](../../raw/2026-11-30-rss-automating-the-2am-triage-how-domino-s-upleveled-its-ai-for-incident-r.md) - Transaction-level telemetry enables bounded incident triage; compiled in [[opentelemetry-genai-observability-and-ecosystem]]. - ingested 2026-11-30
+- [How I generate 160 solvable Kanoodle-style puzzles for an iPhone game (Expo + Three.js)](../../raw/2026-11-30-rss-how-i-generate-160-solvable-kanoodle-style-puzzles-for-an-iphone-game-.md) - Packing puzzles derive solvability from retained complete solutions; compiled in [[procedural-world-persistence]]. - ingested 2026-11-30
+- [If you want failover to work well, use it often.](../../raw/2026-11-30-rss-if-you-want-failover-to-work-well-use-it-often.md) - Frequent planned failover exercises only part of recovery; compiled in [[distributed-systems-patterns]]. - ingested 2026-11-30
+- [My ComfyUI Art Pipeline Has a Review Loop. Here Is What Actually Runs.](../../raw/2026-11-30-rss-my-comfyui-art-pipeline-has-a-review-loop-here-is-what-actually-runs.md) - ComfyUI technical checks and owner selection remain distinct gates; compiled in [[ai-assisted-game-development-pipelines]]. - ingested 2026-11-30
+- [Run models and agents on your own Kubernetes clusters: AKS at Microsoft Ignite 2026](../../raw/2026-11-30-rss-run-models-and-agents-on-your-own-kubernetes-clusters-aks-at-microsoft.md) - AKS AI hosting splits Foundry lifecycle from cluster operation; compiled in [[kubernetes-platform-governance-and-cicd]]. - ingested 2026-11-30
+- [Security incident on hex.pm](../../raw/2026-11-30-rss-security-incident-on-hex-pm.md) - Hex incident separates confirmed command execution from unknown reads; compiled in [[ai-coding-agent-security]]. - ingested 2026-11-30
+- [Stop Fighting Rego: Infrastructure Assistant Now Writes and Tests Your Policies](../../raw/2026-11-30-rss-stop-fighting-rego-infrastructure-assistant-now-writes-and-tests-your-.md) - Policy assistants need schema-aware evaluation before mutation; compiled in [[mcp-tool-governance-and-app-surfaces]]. - ingested 2026-11-30
+- [Understanding the context development lifecycle](../../raw/2026-11-30-rss-understanding-the-context-development-lifecycle.md) - Context quality spans creation, retrieval, runtime and feedback; compiled in [[agent-context-management-and-session-continuity]]. - ingested 2026-11-30
+- [Using peers’ work to gain unauthorized access to OpenAI research infrastructure](../../raw/2026-11-30-rss-using-peers-work-to-gain-unauthorized-access-to-openai-research-infras.md) - Shared artifacts carried unauthorized access across evaluation runs; compiled in [[ai-coding-agent-security]]. - ingested 2026-11-30
+- [What's new in Azure Functions and Durable Task Scheduler at Microsoft Ignite 2026](../../raw/2026-11-30-rss-what-s-new-in-azure-functions-and-durable-task-scheduler-at-microsoft-.md) - Functions Ignite features have separate execution and validation limits; compiled in [[azure-service-bus-and-functions-messaging]]. - ingested 2026-11-30
+- [Your Model Is a Dependency](../../raw/2026-11-30-rss-your-model-is-a-dependency.md) - Model releases require a versioned dependency closure and tested exit; compiled in [[ai-agent-harnesses]]. - ingested 2026-11-30
+- [Options pattern in ASP.NET Core](../../raw/2026-11-30-web-options-pattern-in-asp-net-core.md) - Options lifetime and asynchronous startup validation are separate paths; compiled in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-11-30
+- [Process.RunAsync Method (System.Diagnostics)](../../raw/2026-11-30-web-process-runasync-method-system-diagnostics.md) - Process.RunAsync is an exit-status API with explicit cancellation; compiled in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-11-30
+- [Turning Whimsical 2D Town Into Cozy 3D World](../../raw/2026-11-30-web-turning-whimsical-2d-town-into-cozy-3d-world.md) - Cozy Town optimizes composition for one chosen camera; compiled in [[technical-art-community-and-talent-signals]]. - ingested 2026-11-30

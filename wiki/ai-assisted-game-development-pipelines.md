@@ -351,3 +351,24 @@ Asset automation uses the signed-in Unity identity; safe generation depends-on a
 ### Decision and quality notes
 
 First-party open-beta announcement. No asset purchased, downloaded, generated or imported, and no eligibility/credit balance verified. CLI 1.0 GA does not make every connected asset/generation service GA. Source-specific claims remain provisional; related vendor captures and derived queries add no independent support. Open question: Which Unity CLI beta fixture verifies per-asset dependency completeness, license/entitlement boundaries, quote-to-spend approval, provenance and clean removal on a disposable project? See [[indexes/gaps]].
+
+
+## 2026-11-30: ComfyUI technical checks and owner selection remain distinct gates
+
+### Typed entities
+
+person: Yousef Remli; project: ComfyUI; project: Godot; library: SDXL; library: IPAdapter; library: ControlNet; concept: generation manifest; concept: contact sheet; file: raw/2026-11-30-rss-my-comfyui-art-pipeline-has-a-review-loop-here-is-what-actually-runs.md.
+
+### Claims and evidence
+
+- The experiment uses generation recipes, measurable asset checks, contact sheets and owner selection; kept assets retain source manifests and hashes. Automatic QA-driven retries and resumable orchestration are proposed rather than implemented. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-my-comfyui-art-pipeline-has-a-review-loop-here-is-what-actually-runs.md)
+- The author reports that identity conditioning alone retained unwanted poses or weapons, while authored pose guides and separate weapon layers improved control but left visual defects and memory failures. A dedicated ControlNet manifest field was empty even though the embedded graph recorded its use. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-my-comfyui-art-pipeline-has-a-review-loop-here-is-what-actually-runs.md)
+- The experiment loaded resources into a Godot scene but promoted nothing to approved output; its registry still needed SDXL licence confirmation. Earlier and later cumulative attempt/error totals describe different snapshots, not one consistent failure-rate estimate. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-my-comfyui-art-pipeline-has-a-review-loop-here-is-what-actually-runs.md)
+
+### Explicit relationships
+
+Asset admission depends-on provenance, technical checks, visual selection and licence review; identity conditioning does not guarantee pose or attachment correctness. See [[technical-art-community-and-talent-signals]].
+
+### Decision and quality notes
+
+Single experimental devlog. Technical validity is not visual consistency, scene loading is not production admission, and conditioning weights are local observations rather than portable defaults. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which reproducible art fixture verifies manifest/graph agreement, pose and weapon consistency, bounded failure recovery, memory use and licence approval before asset promotion? See [[indexes/gaps]].

@@ -1547,3 +1547,23 @@ Typed composition uses tool schemas; durable event handling depends-on delivery,
 ### Decision and quality notes
 
 Practitioner outlook, not normative protocol verification or permission to create subscriptions. Placeholder webhook secrets, sample customer identifiers and operational endpoints omitted; no skill/plugin or schedule changed. Source-specific claims remain provisional; repeated reports, recaptures and derived queries add no independent support. Open question: Which pinned client/server matrix verifies extension negotiation, structured/multimodal results, skill digest trust, event replay/expiry, cancellation and UI isolation with scoped credentials? See [[indexes/gaps]].
+
+
+## 2026-11-30: Policy assistants need schema-aware evaluation before mutation
+
+### Typed entities
+
+project: Spacelift Infrastructure Assistant; library: Rego; concept: input schema; concept: policy simulation; concept: Ask mode; concept: Build mode; file: raw/2026-11-30-rss-stop-fighting-rego-infrastructure-assistant-now-writes-and-tests-your-.md.
+
+### Claims and evidence
+
+- Spacelift says its assistant retrieves each policy type’s input schema and evaluates drafts against sample inputs before presenting them. It recommends reviewing both allowed and denied cases and replaying sampled real evaluations in the policy workbench. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-stop-fighting-rego-infrastructure-assistant-now-writes-and-tests-your-.md)
+- The vendor distinguishes read-only Ask/schema/evaluation tools from Build-mode creation/editing, and says existing Rego v0 policies remain v0 unless deliberately migrated while new drafts use v1. A compiling policy is not proof its decisions match intent. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-stop-fighting-rego-infrastructure-assistant-now-writes-and-tests-your-.md)
+
+### Explicit relationships
+
+Policy correctness depends-on the real input contract and positive/negative decision cases; persistence depends-on a separate mutation capability. See [[ai-agent-harnesses]].
+
+### Decision and quality notes
+
+Vendor feature description, no account operation or policy evaluation performed. Sample testing and mode labels do not prove complete coverage, a bounded repair loop or an independently enforced authorization boundary. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which policy fixture verifies schema/version compatibility, allow/deny decisions, malformed inputs, bounded repair attempts and actual Ask/Build authorization separation? See [[indexes/gaps]].

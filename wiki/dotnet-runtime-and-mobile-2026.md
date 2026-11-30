@@ -1822,3 +1822,55 @@ Ranked lexical search depends-on full-text infrastructure and matching key types
 ### Decision and quality notes
 
 Official archived documentation, no SQL migration/query run. Table-level performance advice is qualitative and version-dependent; lexical Rank is not an ordinal rank for reciprocal rank fusion. Source-specific claims remain provisional; repeated captures and derived queries add no independent support. Open question: Which pinned SQL/EF fixture verifies catalog/index up/down migrations, unique key types, language/change tracking, result-shape translation, topN ordering and rollback behavior? See [[indexes/gaps]].
+
+
+## 2026-11-30: Options lifetime and asynchronous startup validation are separate paths
+
+### Typed entities
+
+project: ASP.NET Core 11; library: IOptions; library: IOptionsSnapshot; library: IOptionsMonitor; library: IAsyncValidateOptions; concept: startup validation; file: raw/2026-11-30-web-options-pattern-in-asp-net-core.md.
+
+### Claims and evidence
+
+- The captured guide distinguishes singleton IOptions, scoped per-request IOptionsSnapshot and singleton IOptionsMonitor with reload/notification support. Named options are case-sensitive; binding, post-configuration and validation are separate steps. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-web-options-pattern-in-asp-net-core.md)
+- Its ASP.NET Core 11 section describes asynchronous validation during host StartAsync with ValidateOnStart. Synchronous options access, factories and monitor reloads do not invoke async validators; cancellation and separate synchronous behavior need an explicit contract. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-web-options-pattern-in-asp-net-core.md)
+- The dedicated validator sample requires Key3 greater than Key2 but rejects only Key3 less than Key2, incorrectly accepting equality, and passes a null-forgiven string to Regex.Match. It also contains a mismatched options-type registration in one variant; these are documentation sample defects, not ready-to-use validators. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-web-options-pattern-in-asp-net-core.md)
+
+### Explicit relationships
+
+Configuration safety depends-on lifetime-compatible consumers and correctly timed validation; startup async checks do not validate every later reload. See [[microsoft-dotnet-ai-stack]].
+
+### Decision and quality notes
+
+Official capture includes mutually inconsistent version/support banners; do not infer lifecycle support from that boilerplate. Source-level API observations require a pinned SDK check; no build, DI resolution or reload test was run. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which pinned options fixture verifies scoped/singleton use, named reloads, startup cancellation, async-versus-sync validation and null/equality boundaries in corrected validator registrations? See [[indexes/gaps]].
+
+
+## 2026-11-30: Process.RunAsync is an exit-status API with explicit cancellation
+
+### Typed entities
+
+project: .NET 11; library: System.Diagnostics.Process; library: ProcessExitStatus; concept: process cancellation; concept: standard handles; file: raw/2026-11-30-web-process-runasync-method-system-diagnostics.md.
+
+### Claims and evidence
+
+- The captured API reference describes ProcessStartInfo and filename/argument-list overloads returning Task<ProcessExitStatus>. It states cancellation kills the process, and marks iOS/tvOS unsupported; it does not document process-tree termination guarantees here. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-web-process-runasync-method-system-diagnostics.md)
+- The filename overload inherits parent standard handles by default; silent=true redirects input/output/error to the null device. The ProcessStartInfo overload rejects legacy RedirectStandardInput/Output/Error settings, so this method is not interchangeable with output-capture helpers. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-web-process-runasync-method-system-diagnostics.md)
+
+### Explicit relationships
+
+Correct subprocess execution depends-on argument handling, cancellation and the appropriate handle/capture API. See [[ai-agent-harnesses]].
+
+### Decision and quality notes
+
+Official net-11.0 API capture retains a prerelease disclaimer. No subprocess was launched, output captured or child-tree behavior tested; exact installed runtime behavior remains a separate check. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which pinned OS/runtime fixture verifies argument boundaries, cancellation/child lifetime, inherited versus null handles, nonzero exits and rejection of legacy redirection flags? See [[indexes/gaps]].
+
+
+### 2026-11-30 source-internal resolution: strict options ordering
+
+Preserved conflicting sample behavior: the dedicated validator rejects only `Key3 < Key2`, allowing equality, while its error text and the earlier delegate require `Key3 > Key2`.
+
+superseded-by: [strict ordering interpretation](#resolution-2026-11-30-options-order); timestamp: 2026-11-30T16:16:54-05:00; reason: The explicit invariant and earlier greater-than delegate agree; the later less-than-only rejection is an inconsistent sample, not a change in the intended rule.
+
+<a id="resolution-2026-11-30-options-order"></a>
+
+Selected interpretation: a validator enforcing strict greater-than must also reject equality. confidence: 1 source, last-confirmed 2026-11-30 (source-internal comparison, not a runtime fix). [captured guide](../raw/2026-11-30-web-options-pattern-in-asp-net-core.md)

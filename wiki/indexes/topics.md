@@ -11,26 +11,26 @@ The previous topic index is preserved verbatim in [topic history](../../output/t
 | Concept page | Explicit raw-file citations | Latest recorded confirmation |
 | --- | ---: | --- |
 | [[dotnet-dependency-security-and-nuget\|.NET Dependency Security and NuGet]] | 13 | 2026-11-20 |
-| [[dotnet-runtime-and-mobile-2026\|.NET Runtime and Mobile 2026]] | 88 | 2026-11-28 |
-| [[agent-context-management-and-session-continuity\|Agent Context Management and Session Continuity]] | 11 | 2026-11-27 |
+| [[dotnet-runtime-and-mobile-2026\|.NET Runtime and Mobile 2026]] | 90 | 2026-11-30 |
+| [[agent-context-management-and-session-continuity\|Agent Context Management and Session Continuity]] | 12 | 2026-11-30 |
 | [[agent-evaluation-and-benchmarks\|Agent Evaluation and Benchmarks]] | 131 | 2026-11-27 |
 | [[agentic-commerce-and-machine-payments\|Agentic Commerce and Machine Payments]] | 3 | 2026-10-16 |
 | [[agentic-retrieval-and-search\|Agentic Retrieval and Search]] | 13 | 2026-11-28 |
-| [[ai-agent-harnesses\|AI Agent Harnesses]] | 223 | 2026-11-28 |
+| [[ai-agent-harnesses\|AI Agent Harnesses]] | 226 | 2026-11-30 |
 | [[ai-agent-identity-and-workload-auth\|AI Agent Identity and Workload Auth]] | 22 | 2026-11-25 |
-| [[ai-coding-agent-security\|AI Coding Agent Security]] | 225 | 2026-11-27 |
+| [[ai-coding-agent-security\|AI Coding Agent Security]] | 227 | 2026-11-30 |
 | [[ai-for-financial-research-and-investment\|AI for Financial Research and Investment]] | 1 | 2026-08-22 |
 | [[ai-for-science-and-chemistry\|AI for Science and Chemistry]] | 3 | 2026-10-04 |
 | [[ai-hardware-and-companion-devices-2026\|AI Hardware and Companion Devices 2026]] | 2 | 2026-06-21 |
 | [[ai-policy-and-governance-2026\|AI Policy and Governance 2026]] | 9 | 2026-09-12 |
 | [[ai-research-automation-and-recursive-self-improvement\|AI Research Automation and Recursive Self-Improvement]] | 4 | 2026-11-09 |
-| [[ai-assisted-game-development-pipelines\|AI-Assisted Game Development Pipelines]] | 18 | 2026-11-25 |
+| [[ai-assisted-game-development-pipelines\|AI-Assisted Game Development Pipelines]] | 19 | 2026-11-30 |
 | [[ai-assisted-software-practice\|AI-Assisted Software Practice]] | 111 | 2026-11-27 |
 | [[api-testing-and-verification\|API Testing and Verification]] | 8 | 2026-11-12 |
 | [[apple-platform-security-and-memory-safety\|Apple Platform Security and Memory Safety]] | 1 | 2026-05-26 |
 | [[azure-agent-automation-and-identity\|Azure Agent Automation and Identity]] | 115 | 2026-11-27 |
 | [[azure-sdk-for-rust\|Azure SDK for Rust]] | 4 | 2026-11-01 |
-| [[azure-service-bus-and-functions-messaging\|Azure Service Bus and Azure Functions Messaging]] | 4 | 2026-11-28 |
+| [[azure-service-bus-and-functions-messaging\|Azure Service Bus and Azure Functions Messaging]] | 5 | 2026-11-30 |
 | [[browser-snapshot-source-quality\|Browser Snapshot Source Quality]] | 62 | 2026-08-24 |
 | [[browser-native-gpu-creative-tools\|Browser-Native GPU Creative Tools]] | 5 | 2026-10-05 |
 | [[csharp-memory-safety-and-unsafe-code\|C# Memory Safety and Unsafe Code]] | 6 | 2026-11-27 |
@@ -43,7 +43,7 @@ The previous topic index is preserved verbatim in [topic history](../../output/t
 | [[creative-automation-and-firefly-services\|Creative Automation and Firefly Services]] | 5 | 2026-10-27 |
 | [[creative-tool-extension-packaging\|Creative Tool Extension Packaging]] | 5 | 2026-10-04 |
 | [[creator-business-models\|Creator Business Models]] | 2 | 2026-06-19 |
-| [[distributed-systems-patterns\|Distributed Systems Patterns]] | 39 | 2026-11-27 |
+| [[distributed-systems-patterns\|Distributed Systems Patterns]] | 40 | 2026-11-30 |
 | [[early-social-ai-agent-signals-2026\|Early Social AI Agent Signals 2026]] | 18 | 2026-06-20 |
 | [[edge-ai-and-ai-infrastructure-2026\|Edge AI and AI Infrastructure 2026]] | 93 | 2026-11-28 |
 | [[enterprise-agent-business-semantics\|Enterprise Agent Business Semantics]] | 11 | 2026-11-19 |
@@ -52,27 +52,27 @@ The previous topic index is preserved verbatim in [topic history](../../output/t
 | [[gamedev-production-and-community-signals\|Gamedev Production and Community Signals]] | 48 | 2026-11-27 |
 | [[generative-ui-and-a2ui\|Generative UI and A2UI]] | 6 | 2026-11-12 |
 | [[git-storage-and-version-control-infrastructure\|Git Storage and Version Control Infrastructure]] | 4 | 2026-10-28 |
-| [[github-actions-platform-operations\|GitHub Actions Platform Operations]] | 86 | 2026-11-28 |
+| [[github-actions-platform-operations\|GitHub Actions Platform Operations]] | 87 | 2026-11-30 |
 | [[github-copilot-and-app-token-changes\|GitHub Copilot and App Token Changes]] | 36 | 2026-11-20 |
 | [[godot-2026-mobile-and-4-7-cycle\|Godot 2026 Mobile and 4.7 Cycle]] | 15 | 2026-11-11 |
 | [[google-agent-platform-and-gemini-api-2026\|Google Agent Platform and Gemini API 2026]] | 30 | 2026-11-28 |
-| [[kubernetes-platform-governance-and-cicd\|Kubernetes Platform Governance and CI/CD]] | 10 | 2026-11-25 |
+| [[kubernetes-platform-governance-and-cicd\|Kubernetes Platform Governance and CI/CD]] | 11 | 2026-11-30 |
 | [[legacy-modernization-and-ai-ready-systems\|Legacy Modernization and AI-Ready Systems]] | 2 | 2026-11-28 |
 | [[llm-wiki-and-knowledge-formats\|LLM Wiki and Knowledge Formats]] | 17 | 2026-11-19 |
 | [[malware-infrastructure-and-resilient-c2\|Malware Infrastructure and Resilient C2]] | 2 | 2026-08-20 |
-| [[mcp-tool-governance-and-app-surfaces\|MCP Tool Governance and App Surfaces]] | 113 | 2026-11-27 |
+| [[mcp-tool-governance-and-app-surfaces\|MCP Tool Governance and App Surfaces]] | 114 | 2026-11-30 |
 | [[microsoft-dotnet-ai-stack\|Microsoft .NET AI Stack]] | 85 | 2026-11-25 |
 | [[mobile-ai-and-react-native-2026\|Mobile AI and React Native 2026]] | 2 | 2026-06-18 |
 | [[multi-agent-architectures\|Multi-Agent Architectures]] | 19 | 2026-11-27 |
 | [[openai-frontier-models-and-codex-2026\|OpenAI Frontier Models and Codex 2026]] | 17 | 2026-11-19 |
-| [[opentelemetry-genai-observability-and-ecosystem\|OpenTelemetry GenAI Observability and Ecosystem Mapping]] | 53 | 2026-11-27 |
+| [[opentelemetry-genai-observability-and-ecosystem\|OpenTelemetry GenAI Observability and Ecosystem Mapping]] | 54 | 2026-11-30 |
 | [[pipeline-template-contracts\|Pipeline Template Contracts]] | 1 | 2026-09-19 |
 | [[post-quantum-security-and-cryptography\|Post-Quantum Security and Cryptography]] | 5 | 2026-11-09 |
-| [[procedural-world-persistence\|Procedural World Persistence]] | 10 | 2026-11-28 |
+| [[procedural-world-persistence\|Procedural World Persistence]] | 11 | 2026-11-30 |
 | [[realtime-chat-service-contracts\|Realtime Chat Service Contracts]] | 1 | 2026-09-22 |
 | [[realtime-game-network-protocol-design\|Realtime Game Network Protocol Design]] | 12 | 2026-11-28 |
 | [[robotics-foundation-models-and-embodied-ai\|Robotics Foundation Models and Embodied AI]] | 3 | 2026-11-19 |
-| [[technical-art-community-and-talent-signals\|Technical Art Community and Talent Signals]] | 112 | 2026-11-28 |
+| [[technical-art-community-and-talent-signals\|Technical Art Community and Talent Signals]] | 113 | 2026-11-30 |
 | [[unity-3d-and-realtime-vfx-patterns\|Unity 3D and Realtime VFX Patterns]] | 141 | 2026-11-28 |
 | [[voice-agent-platforms-2026\|Voice Agent Platforms 2026]] | 7 | 2026-10-27 |
 | [[web-3d-runtime-tradeoffs\|Web 3D Runtime Tradeoffs]] | 4 | 2026-11-09 |

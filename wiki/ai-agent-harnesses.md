@@ -2534,3 +2534,43 @@ Safe execution depends-on external validation and identity-bound authority. See 
 ### Decision and quality notes
 
 Only the qualitative separation receives stronger support. The sources describe different mechanisms and do not corroborate each other's success rates, product availability, containment guarantees or local acceptance. No universal approval flow is imposed by this synthesis.
+
+
+## 2026-11-30: Model releases require a versioned dependency closure and tested exit
+
+### Typed entities
+
+person: César Soto Valero; concept: AI dependency closure; concept: model lockfile; concept: negative flip; concept: AI bill of materials; concept: fallback drill; file: raw/2026-11-30-rss-your-model-is-a-dependency.md.
+
+### Claims and evidence
+
+- The practitioner essay proposes versioning model identity, prompts, output schema, tool definitions, retrieval/index inputs and fallback together. It distinguishes controllable artifacts from hosted serving behavior that can change under a fixed model identity. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-your-model-is-a-dependency.md)
+- It proposes repeated paired task comparisons with explicit review of regressions, then shadow/canary rollout and ongoing probes. Its lockfile/BOM/provenance and tested-exit patterns are design proposals, not evidence a pinned ID or temperature zero guarantees deterministic behavior. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-your-model-is-a-dependency.md)
+- The captured example verifier checks returned live tools but does not detect a pinned tool missing from that list; its paired gate intersects item IDs and can omit missing evaluations. These examples need completeness checks before use as release gates. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-your-model-is-a-dependency.md)
+
+### Explicit relationships
+
+Release behavior depends-on a versioned dependency closure and outcome tests; provider exit depends-on a validated fallback and retrieval migration plan. See [[agent-evaluation-and-benchmarks]] and [[mcp-tool-governance-and-app-surfaces]].
+
+### Decision and quality notes
+
+Secondary synthesis with flattened code tables and unverified cited statistics. Model IDs, retirement dates, standards/legal assertions and supplier-specific version semantics are not promoted as current facts; references were not independently ingested. No sample code is adopted. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which release fixture detects missing/changed tools and missing evaluation items, records dependency closure, reviews negative flips and rehearses provider/embedding fallback under representative tasks? See [[indexes/gaps]].
+
+
+## 2026-11-30: Cross-source consolidation of provenance and outcome evaluation
+
+### Typed entities
+
+concept: artifact provenance; concept: versioned context; concept: outcome evaluation; decision: distinguish traceability from correctness.
+
+### Claims and evidence
+
+- Three independent practitioner accounts support pairing traceable inputs/artifacts with outcome evaluation: Thoughtworks calls for owned context plus measured feedback, the model-dependency essay versions the dependency closure and tests task regressions, and the ComfyUI experiment keeps manifests/hashes while retaining separate visual selection. confidence: 3 sources from 3 originating authors/organizations, last-confirmed 2026-11-30 (archived qualitative comparison; stronger support for the design distinction, not measured effectiveness). [context lifecycle](../raw/2026-11-30-rss-understanding-the-context-development-lifecycle.md), [model dependency](../raw/2026-11-30-rss-your-model-is-a-dependency.md), [art experiment](../raw/2026-11-30-rss-my-comfyui-art-pipeline-has-a-review-loop-here-is-what-actually-runs.md)
+
+### Explicit relationships
+
+Reproducibility depends-on provenance; trustworthy admission depends-on separate outcome evaluation. See [[agent-context-management-and-session-continuity]] and [[ai-assisted-game-development-pipelines]].
+
+### Decision and quality notes
+
+The synthesis strengthens only this qualitative distinction. It does not corroborate product statuses, reported timings, art consistency, code sample completeness or HoneyDrunk implementation. Individual source-specific observations remain provisional.

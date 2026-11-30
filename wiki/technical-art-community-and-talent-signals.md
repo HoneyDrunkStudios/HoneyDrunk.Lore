@@ -1990,3 +1990,23 @@ Continuous pseudo-sphere motion depends-on accumulated transform history; limite
 ### Decision and quality notes
 
 Artist breakdown, no UE project, material graph or performance test inspected. Public professional attribution retained; unnecessary contact/profile links omitted. No geometric parallax or universal orbit correctness inferred. Source-specific claims remain provisional; repeated captures and derived queries add no independent support. Open question: Which camera-path fixture verifies pole crossings, actor rotation, resets/teleports, multi-camera state ownership and expected path dependence against the intended background-art use? See [[indexes/gaps]].
+
+
+## 2026-11-30: Cozy Town optimizes composition for one chosen camera
+
+### Typed entities
+
+person: Pedro Henrique Placido Silva; person: Kemineko; project: Cozy Town; library: Blender; library: Houdini; library: SpeedTree; concept: camera-driven blockout; concept: UDIM; file: raw/2026-11-30-web-turning-whimsical-2d-town-into-cozy-3d-world.md.
+
+### Claims and evidence
+
+- The artist interview describes early camera/blockout decisions, deliberately adjusted object sizes/distances and detail budgets for that view. Materials and lighting were iterated together rather than detailing one object before the whole composition worked. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-web-turning-whimsical-2d-town-into-cozy-3d-world.md)
+- The reported workflow combines grouped UDIM packing, material/curvature variation, authored vegetation, stylized lights and separately composed fog. It is a portfolio rendering workflow, not evidence of a reusable runtime scene, asset licence or target-device performance. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-web-turning-whimsical-2d-town-into-cozy-3d-world.md)
+
+### Explicit relationships
+
+Composition uses camera-specific geometry and lighting; reuse depends-on asset rights and view/runtime requirements. See [[unity-3d-and-realtime-vfx-patterns]].
+
+### Decision and quality notes
+
+Artist interview; no image metrics, project inspection or asset download. Public professional attribution is retained, while personal biography/contact links are omitted. Tool mentions do not imply a required HoneyDrunk stack. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which licensed prototype verifies composition from intended cameras, UDIM/material compatibility, fog/lighting cost and runtime budgets before reusing a portfolio-render workflow? See [[indexes/gaps]].

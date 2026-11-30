@@ -214,3 +214,23 @@ Constructive generation uses a solution witness; playable solvability depends-on
 ### Decision and quality notes
 
 AI-assisted developer post with disclosure retained at a high level. No game executed; bounded-attempt exhaustion, witness persistence and device behavior remain unverified. Related puzzle devlogs corroborate the design pattern, not this benchmark. Source-specific claims remain provisional; repeated captures and derived queries add no independent support. Open question: Which property/device tests replay stored solution angles under identical rules and cover generation exhaustion, bounce corners, target radius and touch aim tolerance? See [[indexes/gaps]].
+
+
+## 2026-11-30: Packing puzzles derive solvability from retained complete solutions
+
+### Typed entities
+
+person: Atakan Kartli; project: Clover Case; library: Expo; library: Three.js; concept: exact-cover puzzle; concept: seeded generator; file: raw/2026-11-30-rss-how-i-generate-160-solvable-kanoodle-style-puzzles-for-an-iphone-game-.md.
+
+### Claims and evidence
+
+- The developer describes solving an 11-by-5 board with 12 pieces totalling 55 cells, then removing pieces to produce 160 levels with known solutions. Fixed seeds identify shared levels; the daily puzzle is described as rolling over at midnight UTC. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-how-i-generate-160-solvable-kanoodle-style-puzzles-for-an-iphone-game-.md)
+- Three.js renders the pieces inside Expo while gameplay remains on flat boards. The post also names 51-cell triangular and 53-cell hexagonal boards but does not explain how the 55-cell rectangle piece set changes for them. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-how-i-generate-160-solvable-kanoodle-style-puzzles-for-an-iphone-game-.md)
+
+### Explicit relationships
+
+Guaranteed generation depends-on a valid complete packing under the same board/piece rules; cross-device identity depends-on deterministic generation or stored layouts. See [[mobile-ai-and-react-native-2026]].
+
+### Decision and quality notes
+
+Self-reported AI-assisted game, no solver code, device session or uniqueness proof. Fewer given pieces is a difficulty heuristic, not a demonstrated difficulty metric; non-rectangular piece accounting remains unknown. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which solver/property/device fixtures verify piece area per board, retained solutions, generator-version seed stability, uniqueness or intended multiplicity, and UTC daily rollover? See [[indexes/gaps]].

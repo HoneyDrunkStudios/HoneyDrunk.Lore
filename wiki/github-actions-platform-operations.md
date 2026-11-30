@@ -1594,3 +1594,23 @@ Root-cause diagnosis depends-on step logs and observed resources; AI explanation
 ### Decision and quality notes
 
 Vendor-authored injected-failure lab, no Harness run. Hardware variation and memory estimates are scenario observations, not service-wide guarantees; no production incident inferred. Source-specific claims remain provisional; repeated captures and derived queries add no independent support. Open question: Which CI fixture preserves all parallel failures, image architecture, disk/DNS causes, actual memory/termination evidence and stage-versus-step timing without adopting unsupported AI explanations? See [[indexes/gaps]].
+
+
+## 2026-11-30: Unity nightly builds need reproducible inputs and artifact smoke checks
+
+### Typed entities
+
+project: Juego Studios (publisher); project: Unity; concept: Android nightly build; concept: artifact smoke test; file: raw/2026-11-30-rss-automating-nightly-unity-android-builds-for-a-team-in-india-an-eight-p.md.
+
+### Claims and evidence
+
+- The studio checklist proposes pinning the Editor and Android modules, building through a batch-mode script, keeping signing material in CI secrets, and identifying artifacts with a build number and commit. These are practitioner recommendations, not a measured build-service result. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-automating-nightly-unity-android-builds-for-a-team-in-india-an-eight-p.md)
+- It recommends cache keys tied to Editor/package inputs and a launch-to-menu check on an emulator or target device after compilation. A cached import or successful build alone does not establish installability or runtime health. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-automating-nightly-unity-android-builds-for-a-team-in-india-an-eight-p.md)
+
+### Explicit relationships
+
+Reproducible builds depend-on pinned toolchains and explicit build settings; runtime acceptance depends-on testing the produced artifact. See [[unity-3d-and-realtime-vfx-patterns]].
+
+### Decision and quality notes
+
+Commercial studio checklist, no workflow or device run. Its APK/AAB wording does not make an app bundle directly installable; a bundle-aware install/package step must be specified separately. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which pinned Unity Android workflow verifies signing isolation, monotonic version codes, cache invalidation and launch-to-menu smoke tests on an installable artifact? See [[indexes/gaps]].

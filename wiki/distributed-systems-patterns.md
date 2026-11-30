@@ -832,3 +832,23 @@ Ordered balances use single-writer ownership and fencing; durable acceptance dep
 ### Decision and quality notes
 
 First-party production account, no load-test reproduction or failure traces. Preserve the spool exception to the simplified source-of-truth wording; no product migration or billing correctness assurance inferred. Source-specific claims remain provisional; repeated reports, recaptures and derived queries add no independent support. Open question: Which failure suite verifies Kafka ambiguous appends, SQS fallback/replay ordering, duplicate suppression, fencing during handoff and balance/projection recovery after acknowledged requests? See [[indexes/gaps]].
+
+
+## 2026-11-30: Frequent planned failover exercises only part of recovery
+
+### Typed entities
+
+person: Benjamin Cane; concept: warm standby; concept: active-active capacity; concept: planned failover; concept: failure detection; file: raw/2026-11-30-rss-if-you-want-failover-to-work-well-use-it-often.md.
+
+### Claims and evidence
+
+- The practitioner essay explains that idle standby can hide stale connections, expired credentials and changed network paths, while active-active still requires enough remaining capacity after a region is lost. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-if-you-want-failover-to-work-well-use-it-often.md)
+- It proposes planned traffic shifts during supported release operations to exercise routing, replication consistency and in-flight requests. It explicitly distinguishes these rehearsals from testing unexpected failure detection and automated recovery. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-if-you-want-failover-to-work-well-use-it-often.md)
+
+### Explicit relationships
+
+Reliable recovery depends-on exercised traffic shifts, dependency health, survivor capacity and separately tested detection. See [[azure-agent-automation-and-identity]].
+
+### Decision and quality notes
+
+Qualitative operational guidance with no measured recovery objective. A planned release rehearsal is not evidence that emergency detection, failback or data recovery succeeds. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which controlled recovery rehearsal measures stale-standby dependencies, survivor capacity, in-flight retries, replication loss, failback and unplanned failure detection separately? See [[indexes/gaps]].

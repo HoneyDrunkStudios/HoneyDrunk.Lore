@@ -227,3 +227,24 @@ Portal enablement depends-on the selected controller and managed Gateway API pre
 ### Decision and quality notes
 
 First-party portal feature article dated November 18; no AKS or routing configuration changed and no blanket GA/status assertion inferred beyond the capture. Source-specific claims remain provisional; related vendor captures and derived queries add no independent support. Open question: Which AKS/controller version verifies portal enablement, Gateway/HTTPRoute status, listener/backend behavior, RBAC and safe coexistence or rollback from current ingress? See [[indexes/gaps]].
+
+
+## 2026-11-30: AKS AI hosting splits Foundry lifecycle from cluster operation
+
+### Typed entities
+
+project: AKS; project: Microsoft Foundry; project: AKS AI Manager; concept: pod sandbox; concept: GPU node pool; concept: preview availability; file: raw/2026-11-30-rss-run-models-and-agents-on-your-own-kubernetes-clusters-aks-at-microsoft.md.
+
+### Claims and evidence
+
+- Microsoft’s Ignite account labels Foundry open-weight deployment to owned AKS limited preview and hosted-agent public preview targeted for early December. The target date is not evidence the public preview has shipped; Foundry handles agent lifecycle while the operator retains cluster, networking, registry and storage duties. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-run-models-and-agents-on-your-own-kubernetes-clusters-aks-at-microsoft.md)
+- The source describes Agent Sandbox, pod snapshots and a newer Kata runtime as previews, while managed GPU node pools are GA. Other GPU, confidential-node, recovery and Fleet capabilities carry distinct statuses; the umbrella announcement is not an all-GA feature set. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-run-models-and-agents-on-your-own-kubernetes-clusters-aks-at-microsoft.md)
+- It says new managed-NAT clusters get StandardV2 where available, while existing clusters retain their gateway. Recovery and isolation features still require application-level validation and do not migrate every existing cluster automatically. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-run-models-and-agents-on-your-own-kubernetes-clusters-aks-at-microsoft.md)
+
+### Explicit relationships
+
+Governed agent hosting depends-on cluster operations and session isolation; GPU management uses pool-specific capabilities. See [[edge-ai-and-ai-infrastructure-2026]] and [[ai-coding-agent-security]].
+
+### Decision and quality notes
+
+First-party dated announcement updated November 23, not a current availability probe or security evaluation. No cluster, preview signup or workload was created. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which eligible AKS fixture verifies actual preview access, per-session isolation, snapshot privacy, workload identity, GPU compatibility, egress controls and recovery without assuming automatic existing-cluster upgrades? See [[indexes/gaps]].

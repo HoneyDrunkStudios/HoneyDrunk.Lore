@@ -261,3 +261,24 @@ Progressive disclosure uses task-selected skills; continuity depends-on verified
 ### Decision and quality notes
 
 Single practitioner report; model availability, quantitative improvement and client discovery reliability were not independently verified. Treat the workflow as a bounded comparison candidate. Source-specific claims remain provisional; repeated reports, recaptures and derived queries add no independent support. Open question: Which pinned model/task comparison measures conflicting instructions, skill selection, tool errors, handoff loss, visual defects and safety-boundary adherence before simplifying context? See [[indexes/gaps]].
+
+
+## 2026-11-30: Context quality spans creation, retrieval, runtime and feedback
+
+### Typed entities
+
+person: Ni Wang; project: Thoughtworks; concept: context development lifecycle; concept: codified context; concept: ambient context; concept: progressive disclosure; file: raw/2026-11-30-rss-understanding-the-context-development-lifecycle.md.
+
+### Claims and evidence
+
+- The essay separates design/create, discover/retrieve, runtime management and evaluate/improve, with maintained codified instructions distinct from unowned ambient conversations. It describes agent-maintained linked notes under a schema while preserving raw source material. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-understanding-the-context-development-lifecycle.md)
+- It distinguishes trimming before context entry, pruning after use and compaction into a new window. Smaller prompts can lose evidence, increase retrieval or reduce cache reuse; evaluate task accuracy, total cost and latency rather than token count alone. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-understanding-the-context-development-lifecycle.md)
+- Progressive disclosure, graph retrieval, subagents and programmatic tool calls are alternative ways to select context. The source explicitly says graphs and subagents may not improve overall accuracy or cost; harness changes need reviewed feedback and representative evaluation. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-understanding-the-context-development-lifecycle.md)
+
+### Explicit relationships
+
+Useful context depends-on ownership, provenance, retrieval and measured feedback; compression can cause evidence loss or repeated work. See [[llm-wiki-and-knowledge-formats]] and [[ai-agent-harnesses]].
+
+### Decision and quality notes
+
+Practitioner synthesis, not a comparative benchmark or instruction to add infrastructure. Related Thoughtworks articles are not independent corroboration of performance. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which representative session replays measure constraint retention, retrieval misses, cache effects, total cost and task accuracy before adopting compression, graphs or delegated context work? See [[indexes/gaps]].

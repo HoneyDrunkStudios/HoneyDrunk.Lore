@@ -1131,3 +1131,23 @@ Release decisions use customer-visible freshness; DNS behavior depends-on public
 ### Decision and quality notes
 
 First-party production account without an independently run probe. Example IPs and hostnames omitted; no production DNS record was changed. Source-specific claims remain provisional; repeated reports, recaptures and derived queries add no independent support. Open question: Which owned synthetic record and canary test verifies authoritative versus resolver freshness, TTL effects, regional blind spots and rollout halt/rollback behavior? See [[indexes/gaps]].
+
+
+## 2026-11-30: Transaction-level telemetry enables bounded incident triage
+
+### Typed entities
+
+project: Domino’s; project: New Relic; project: Copilot; concept: key transaction; concept: AI runbook; file: raw/2026-11-30-rss-automating-the-2am-triage-how-domino-s-upleveled-its-ai-for-incident-r.md.
+
+### Claims and evidence
+
+- The joint case study says aggregate service health hid a market-specific ordering failure; key transaction entities and journey flows exposed failures at individual steps. It reports analysing 81 services to tune alert thresholds. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-automating-the-2am-triage-how-domino-s-upleveled-its-ai-for-incident-r.md)
+- The authors report reducing root-cause identification from 30–45 minutes to 10 with MCP-assisted queries and structured runbooks. They explicitly say SRE agents are being tested and Autopilot is under evaluation, so the account does not establish fully deployed autonomous incident remediation. confidence: 1 source, last-confirmed 2026-11-30 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-30-rss-automating-the-2am-triage-how-domino-s-upleveled-its-ai-for-incident-r.md)
+
+### Explicit relationships
+
+Useful triage depends-on transaction-specific signals and bounded runbooks; instruction files guide queries but do not enforce runtime permissions. See [[ai-agent-harnesses]] and [[ai-coding-agent-security]].
+
+### Decision and quality notes
+
+Vendor/customer self-report without a controlled comparison. Guardrail screenshots are not available as executable policies in this capture, and outcome figures do not prove HoneyDrunk acceptance. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which synthetic incident replay verifies market/transaction alert coverage, query permissions, runbook exit conditions and responder-reviewed triage quality without autonomous remediation? See [[indexes/gaps]].

@@ -545,3 +545,13 @@ Operator: Codex executing the authorized Honeyclaw workflow. Read and ingested 4
 - Quality: no new pages rewritten/flagged, privacy redactions or substantive claims. Single-source claims remain provisional; existing extraction and local-validation gaps stay open. This pass establishes archival coverage, not current product behavior or sourcing-job health.
 - Discovery overview/boundaries confirm research ownership; its November 12 repository inventory is stale. Live Git is checked separately. No new runtime tools or dependencies introduced.
 - Previous receipt: [November 28 receipt](https://github.com/HoneyDrunkStudios/HoneyDrunk.Lore/blob/e476763f72893d73a0e310bdb0dff3f6d4409c26/output/lore-ingest-last-run.md). Current validation and explicit author review: [run summary](../../output/lore-ingest-last-run.md). Only four indexes and the receipt enter the commit/push; unrelated sourcing receipts and signal reviews stay excluded. No PR creation or merge requested.
+
+
+## 2026-11-30 follow-up ingest/compile
+
+- Timestamp: 2026-11-30T16:16:54-05:00; operator: Codex executing the authorized Honeyclaw workflow.
+- Ingested 15 concurrent raw arrivals into 13 existing canonical pages; 1697 unique source entries and 67 topic rows reconciled. Added 15 gaps, closed 0 (1223 dated questions).
+- Read 13 historical queries; 75 explicit raw citations and durable conclusions already covered; no new crystallization. Strengthened one bounded qualitative synthesis across 3 independent practitioner sources without promoting unrelated observations.
+- Preserved one conflicting options sample with timestamped supersession reasoning. Other caveats cover proposed versus implemented art automation, uncertain incident reads, preview/status distinctions, incomplete sample gates and inconsistent documentation banners.
+- No raw edits/deletions, new infrastructure or confidence refresh for historical claims. Privacy: no secret values or unsafe personal data propagated; incident details stay at defensive-design level.
+- Full source/page mapping, validation, author review and publication scope: [run receipt](../../output/lore-ingest-last-run.md). Prior receipt remains in Git at `f55aba6`; the commit containing this audit records the publication hash.
