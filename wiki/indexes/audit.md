@@ -555,3 +555,13 @@ Operator: Codex executing the authorized Honeyclaw workflow. Read and ingested 4
 - Preserved one conflicting options sample with timestamped supersession reasoning. Other caveats cover proposed versus implemented art automation, uncertain incident reads, preview/status distinctions, incomplete sample gates and inconsistent documentation banners.
 - No raw edits/deletions, new infrastructure or confidence refresh for historical claims. Privacy: no secret values or unsafe personal data propagated; incident details stay at defensive-design level.
 - Full source/page mapping, validation, author review and publication scope: [run receipt](../../output/lore-ingest-last-run.md). Prior receipt remains in Git at `f55aba6`; the commit containing this audit records the publication hash.
+
+
+## 2026-12-01T11:22:43-05:00 - Daily ingest and compile coverage check
+
+- Operator: Codex executing the authorized Honeyclaw workflow. No unprocessed sources: **1697/1697** raw documents have unique dated source-index entries. Canonical pages created/updated: **0/0**; contradictions resolved: **0**; gaps added/closed: **0/0**. All **1223** dated gaps remain.
+- Read **13** historical query outputs and checked **75** distinct explicit raw citations against canonical coverage. Durable findings are already compiled; new crystallizations: **0**. No independent reinforcement or confidence-date refresh is warranted.
+- Rebuilt all **67** topic rows from explicit raw citations and recorded claim dates; reconciled sources and gap inventories. Existing grouped/batch coverage remains historical and excluded from explicit citation counts. Preserved raw bytes, canonical articles, source entries, gap histories, supersession and graph-ready metadata.
+- Quality: no pages rewritten/newly flagged, substantive claims or privacy redactions. Existing weak single-source, extraction and local-validation gaps remain. Archival coverage does not establish current product behavior or sourcing-job health.
+- Discovery's Lore overview/boundaries agree with the local AGENTS contract; the November 12 inventory is stale. No new infrastructure or dependency. Previous receipt: [November 30 follow-up](https://github.com/HoneyDrunkStudios/HoneyDrunk.Lore/blob/c11dbed4f96a1a07c1e270e4a33495e72a1eff6a/output/lore-ingest-last-run.md).
+- Validation, explicit author review and publication scope: [run summary](../../output/lore-ingest-last-run.md). Only four indexes and the receipt enter publication; pre-existing sourcing reports and signal reviews stay excluded. Existing-branch commit/push only; no PR creation or merge requested. The containing commit supplies the immutable run identifier.

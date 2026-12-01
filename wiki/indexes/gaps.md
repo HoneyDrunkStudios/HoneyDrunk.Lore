@@ -2,6 +2,10 @@
 
 Questions the wiki cannot currently answer. Populated by the Query operation when synthesis falls short, and by the Lint operation when entities are referenced but lack a backing page.
 
+## Compile status: 2026-12-01
+
+Reconciled 1223 dated questions with 67 canonical pages at 2026-12-01T11:22:43-05:00; added 0 and closed 0. All prior questions and histories remain. No new raw or query evidence resolves an open question; existing source-quality and local acceptance gaps retain their status.
+
 ## Follow-up compile status: 2026-11-30
 
 At 2026-11-30T16:16:54-05:00, retained all 1208 earlier dated questions and added 15 source-specific acceptance questions, for 1223 total; closed 0. All 67 canonical pages remain. Source-quality, documentation and implementation gaps are not closed by archival compilation.
