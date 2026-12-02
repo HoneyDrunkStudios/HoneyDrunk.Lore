@@ -166,3 +166,23 @@ Practitioner proposal with an interview anecdote from 26 developers, not causal 
 ### Consolidated confidence: reviewed expectations are separate from observed behavior
 
 Meta JiTTesting distinguishes a behavioral difference from an intended bug; Hugging Face model integration contracts require reviewed baselines and production execution paths; Vaccari separates mutation sensitivity from independent expected-output oracles. Together they reinforce the qualitative need to validate test expectations independently of generated implementation. confidence: 3 sources, last-confirmed 2026-11-12; stronger conceptual support, not three independent implementation replications. [Meta](../raw/2026-11-02-rss-catching-bugs-before-they-land-jittesting-s-human-on-the-loop-approach.md) [Hugging Face](../raw/2026-11-07-rss-transformers-model-integration-contracts.md) [Vaccari](../raw/2026-11-12-rss-tests-as-data.md)
+
+
+## 2026-12-02: Authorization tests need object, property, function and business-flow context
+
+### Typed entities
+
+project: OWASP API Security Top 10; project: Harness; concept: object authorization; concept: business-flow abuse; concept: runtime monitoring; file: raw/2026-12-02-rss-owasp-api-security-top-10-2023-risks-explained-and-how-to-prevent-them.md.
+
+### Claims and evidence
+
+- The vendor explainer distinguishes authentication from object-, property- and function-level authorization in the 2023 API list, alongside consumption limits, SSRF, inventory and external-data validation. A schema-valid request can still cross an authorization boundary. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-owasp-api-security-top-10-2023-risks-explained-and-how-to-prevent-them.md)
+- Runtime inventory and behavioral detection complement pre-release tests; neither syntactic validity nor scanner silence proves a request is authorized. The article is a secondary vendor explanation with promotional/self-referential links, not a current verification of OWASP editions or demonstrated Harness control effectiveness. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-owasp-api-security-top-10-2023-risks-explained-and-how-to-prevent-them.md)
+
+### Explicit relationships
+
+Authorization verification depends-on caller/resource relationships; abuse detection uses runtime evidence and bounded business rules. See [[ai-coding-agent-security]].
+
+### Decision and quality notes
+
+Secondary security explainer. No product installed, live target tested or standard adopted; retain practical test questions without promoting marketing claims. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which two-user/two-tenant API fixture covers object/property/function denial, bulk flows, bounded consumption and outbound destination checks alongside runtime inventory? See [[indexes/gaps]].

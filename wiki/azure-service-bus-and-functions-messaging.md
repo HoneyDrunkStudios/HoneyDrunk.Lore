@@ -116,3 +116,23 @@ Durable execution depends-on persisted task-hub state and replay-safe applicatio
 ### Decision and quality notes
 
 Dated first-party umbrella announcement; individual capability statuses, runtimes, SKUs and connector operations must be checked separately before implementation. No deployment, provider call or disaster-recovery rehearsal performed. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which pinned Functions/DTS fixture verifies replay-safe side effects, queue dispatch limits, SKU/private networking, container startup failure and explicit release blocking beyond audit-mode warnings? See [[indexes/gaps]].
+
+
+## 2026-12-02: Private container delivery requires distinct build, registry and runtime paths
+
+### Typed entities
+
+project: Azure Functions; project: Azure DevOps; project: Azure Container Registry; concept: private DNS; concept: VNet image pull; file: raw/2026-12-01-web-no-public-doors-shipping-containerized-azure-functions-through-a-fully.md.
+
+### Claims and evidence
+
+- The pattern places self-hosted builders in a private network, pushes to private Premium ACR and runs a private Linux Function App. Inbound private endpoints, outbound VNet integration, private DNS/data endpoints and explicit vnetImagePullEnabled are separate requirements. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-web-no-public-doors-shipping-containerized-azure-functions-through-a-fully.md)
+- Pipeline push/deploy privileges are separated from runtime pull/data roles, using Entra and managed identity rather than registry admin credentials. Its Running status check is only a startup signal; the hardening table still calls for health checks, correctly configured approvals and narrower roles. Required external feed/control-plane egress remains explicit despite the fully-private headline. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-web-no-public-doors-shipping-containerized-azure-functions-through-a-fully.md)
+
+### Explicit relationships
+
+Private image delivery depends-on routing, DNS and separate authorized identities; release acceptance depends-on functional health. See [[container-supply-chain-and-compliance]].
+
+### Decision and quality notes
+
+Vendor-hosted pattern, not SKU/network verification for this account. No resources provisioned or access changed. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which scoped deployment rehearsal verifies private registry/data DNS, image pulls, runtime health, least privilege, approval identity and immutable rollback artifacts? See [[indexes/gaps]].

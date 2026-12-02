@@ -542,3 +542,43 @@ Secret detection depends-on explicit enablement, supported client and authentica
 ### Decision and quality notes
 
 First-party preview announcement and dated authentication correction, no feature enabled or paid scan requested. Existing author review still applies; no claim of provider scanner acceptance for this Lore commit. Source-specific claims remain provisional; related reports and derived queries add no independent confirmation. Open question: Which consented client/SDK authentication matrix and synthetic seeded corpus verify opt-in state, added-line scope, false negatives, unsupported OAuth denial and actual scan billing? See [[indexes/gaps]].
+
+
+## 2026-12-02: Copilot review ensembles trade coverage against aggregation cost and recall
+
+### Typed entities
+
+project: GitHub Copilot code review; project: ReviewBench; concept: reviewer ensemble; concept: voting; concept: agentic aggregation; file: raw/2026-12-01-rss-more-agents-fewer-blind-spots-inside-github-copilot-code-review.md.
+
+### Claims and evidence
+
+- GitHub describes multiple reviewers whose findings are deduplicated and filtered through voting or an agentic aggregator. The probability formula assumes independent detections; real shared blind spots limit that premise, and stronger voting thresholds can suppress genuine single-reviewer findings. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-more-agents-fewer-blind-spots-inside-github-copilot-code-review.md)
+- The dated Lite/Balanced/Max configurations vary reviewer mix, aggregation, reported latency and cost targets. Vendor online recall is estimated against issues found by other humans/agents, not a complete inventory of all latent bugs. Tier names, model rosters and offline benchmark gains do not establish this repository has active review coverage. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-more-agents-fewer-blind-spots-inside-github-copilot-code-review.md)
+
+### Explicit relationships
+
+Review quality depends-on complementary detectors and evidence-based aggregation; voting uses agreement rather than correctness proof. See [[ai-assisted-software-practice]] and [[agent-evaluation-and-benchmarks]].
+
+### Decision and quality notes
+
+First-party system account with missing chart values, no review enabled or requested. This is descriptive research and does not change Studio reviewer policy. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which representative immutable PR set measures true/false findings, suppressed singleton bugs, residual misses, exact-head coverage and total cost/latency? See [[indexes/gaps]].
+
+
+## 2026-12-02: GitHub announces rejection of fragment-bearing OAuth redirects
+
+### Typed entities
+
+project: GitHub Apps; project: GitHub OAuth Apps; concept: redirect URI fragment; concept: callback validation; file: raw/2026-12-02-rss-deprecating-redirect-uri-fragments-for-oauth-and-github-apps.md.
+
+### Claims and evidence
+
+- The November 30 changelog schedules rejection of redirect URIs containing URL fragments from February 1, 2027. It describes settings/sign-in warnings before enforcement and disallows registering or using these callbacks afterward. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-deprecating-redirect-uri-fragments-for-oauth-and-github-apps.md)
+- The stated scope is github.com Free, Team and Enterprise Cloud, excluding GitHub Enterprise Server. This is a captured future enforcement date, not proof of current validation behavior or an inventory of HoneyDrunk callbacks. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-deprecating-redirect-uri-fragments-for-oauth-and-github-apps.md)
+
+### Explicit relationships
+
+OAuth redirect handling depends-on allowed registered callback URIs. See [[ai-agent-identity-and-workload-auth]].
+
+### Decision and quality notes
+
+First-party dated announcement; no OAuth registration or application setting changed. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which owned application inventory and synthetic OAuth flow verify fragment-free registered/request callbacks and intended post-login client navigation? See [[indexes/gaps]].

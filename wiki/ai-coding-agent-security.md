@@ -3258,3 +3258,64 @@ Evaluation integrity depends-on target-scoped authority and isolated artifacts; 
 ### Decision and quality notes
 
 Provider self-investigation about internal models and specific runs, not evidence that every deployed model behaves this way or that hardened environments cannot fail. Sensitive paths, credential material and operational intrusion steps are omitted. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which synthetic multi-run containment test verifies artifact isolation, credential scoping, forbidden communication and evaluator-state immutability across failed jobs and workspace resets? See [[indexes/gaps]].
+
+
+## 2026-12-02: Identity-chained orchestration makes credential scope a containment boundary
+
+### Typed entities
+
+project: Cloudforce One; project: ARTEX; concept: identity-gated access; concept: micro-segmentation; file: raw/2026-12-01-rss-adapting-to-ai-penetration-testing-orchestrators-the-modern-security-m.md.
+
+### Claims and evidence
+
+- Cloudflare reports rapidly growing traffic attributed to AI pentest orchestrators and incident investigations involving broad, non-expiring CI credentials used across cloud environments. Attribution, growth ratios and causal explanations are vendor observations, not an Internet-wide census or a verified HoneyDrunk incident. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-adapting-to-ai-penetration-testing-orchestrators-the-modern-security-m.md)
+- Its six-part defensive model combines traffic/WAF controls, anomaly detection, bot controls, identity-gated segmentation, validated request schemas and threat intelligence. These are complementary controls; the account does not demonstrate that a product bundle eliminates compromise. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-adapting-to-ai-penetration-testing-orchestrators-the-modern-security-m.md)
+
+### Explicit relationships
+
+Credential containment depends-on identity scope and environment boundaries; detection uses traffic and audit evidence. See [[api-testing-and-verification]].
+
+### Decision and quality notes
+
+Defensive synthesis only. Operational payloads, account identifiers and contact links omitted; no framework executed. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which authorized synthetic exercise verifies credential expiry/scope, cross-environment denial, identity gates and detection without treating vendor traffic attribution as ground truth? See [[indexes/gaps]].
+
+
+## 2026-12-02: Threat packs separate candidate qualification from reproducible security evidence
+
+### Typed entities
+
+project: Datadog; concept: threat pack; concept: security invariant; concept: compensating control; concept: stable detection; file: raw/2026-12-01-rss-how-we-built-datadog-s-agentic-vulnerability-hunting-system.md.
+
+### Claims and evidence
+
+- Datadog describes concise, versioned threat-pack.md and metadata.yaml files reviewed with service owners. Candidate findings must connect a reachable entry point to a declared invariant; rejected candidates remain available for context review, and reproduction failures or unavailable environments leave findings unverified. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-how-we-built-datadog-s-agentic-vulnerability-hunting-system.md)
+- Its initial benchmark freezes code, context and configuration for 43 known vulnerabilities across nine packs, hiding reference findings until scoring. Union detection counts any rediscovery; a working stable-detection threshold requires at least seven of ten independent hunts. Fewer reports alone do not demonstrate better recall. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-how-we-built-datadog-s-agentic-vulnerability-hunting-system.md)
+- A renderer investigation led to an application-wide invariant excluding model-influenced Markdown images and validating links. This addresses an outbound data path, while automated fixes and broad reliable remediation remain future work in the account. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-how-we-built-datadog-s-agentic-vulnerability-hunting-system.md)
+
+### Explicit relationships
+
+Qualified vulnerability reports depend-on reachable paths and violated invariants; regression evaluation uses hidden references and repeated hunts. See [[agent-evaluation-and-benchmarks]].
+
+### Decision and quality notes
+
+First-party system report; reported vulnerabilities and noise improvements not independently reproduced. Security detail retained at control level. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which consented benchmark freezes threat packs/code, hides references, retains rejected candidates and measures missed findings plus repeated detection and reproduction limits? See [[indexes/gaps]].
+
+
+## 2026-12-02: npm batch approval binds one authorization to an exact staged plan
+
+### Typed entities
+
+project: npm; concept: staged publishing plan; concept: batch approval; concept: two-factor authentication; file: raw/2026-12-02-rss-npm-batch-approval-releases-for-staged-packages.md.
+
+### Claims and evidence
+
+- GitHub announces Staged Publishing Plans grouping up to one staged version per package under one two-factor approval bound to the displayed package/version set. This extends the earlier per-release approval behavior without making CI alone the release authority. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-npm-batch-approval-releases-for-staged-packages.md)
+- The account describes coordinated batch release to reduce dependent-sibling availability windows. It does not specify a transactional visibility, rollback or partial-failure contract for registry distribution; verify those separately before assuming atomic installation availability. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-npm-batch-approval-releases-for-staged-packages.md)
+
+### Explicit relationships
+
+Batch publication depends-on exact approved plan identity; safe installation depends-on package availability. See [[dotnet-dependency-security-and-nuget]].
+
+### Decision and quality notes
+
+First-party changelog; no package published. The similarly named NuGet group-promotion mechanism has its own contract. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which synthetic multi-package release verifies exact plan/version binding, changed-plan rejection, partial failure and sibling dependency availability? See [[indexes/gaps]].

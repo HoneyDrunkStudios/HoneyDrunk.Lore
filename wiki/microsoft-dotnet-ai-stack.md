@@ -1270,3 +1270,55 @@ Llama uses llama.cpp for local inference; tool execution depends-on model suppor
 ### Decision and quality notes
 
 First-party tutorial with machine-specific examples; no installation, download, local endpoint exposure or model execution. Local prompts do not establish whole-application privacy for arbitrary tools, telemetry or future provider routing. Source-specific claims remain provisional; related vendor captures and derived queries add no independent support. Open question: Which Windows/model fixture verifies memory/context fit, endpoint binding, offline behavior, streaming, idle unload and restricted tool calls without exposing machine metadata? See [[indexes/gaps]].
+
+
+## 2026-12-02: A bounded decision agent preserves provider evidence without invented rationale
+
+### Typed entities
+
+project: Microsoft-Decision-1.1; library: Microsoft Agent Framework; library: ElBruno.AI.Decisions.Foundry; concept: native decision endpoint; concept: typed routing result; file: raw/2026-12-02-rss-build-a-net-decision-agent-with-microsoft-agent-framework-and-foundry.md.
+
+### Claims and evidence
+
+- The sample wraps one choice decision in AIAgent and returns typed JSON through the Responses protocol. The native model endpoint uses the resource root, separately from the hosting project endpoint. Confidence, option probabilities, nullable usage and deterministic explanatory text remain distinct; structured output does not guarantee correct routing. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-build-a-net-decision-agent-with-microsoft-agent-framework-and-foundry.md)
+- The agent accepts one non-empty user text ticket up to 64 KiB and rejects history or other content. The article identifies its decision client as a community package, MEAI support as proposals, and the pinned hosting package as preview. Local testing uses Decision-1.1, while hosted screenshots show the older Decision-1 prototype. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-build-a-net-decision-agent-with-microsoft-agent-framework-and-foundry.md)
+- Caller invocation rights and runtime downstream inference rights are separate. A local unauthenticated host needs confinement; completed application JSON matters beyond HTTP 200, and disabling message telemetry alone does not prove no storage. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-build-a-net-decision-agent-with-microsoft-agent-framework-and-foundry.md)
+
+### Explicit relationships
+
+Decision hosting uses Responses while inference uses a native decision contract; safe action depends-on application validation and human confirmation. See [[azure-agent-automation-and-identity]].
+
+### Decision and quality notes
+
+First-party tutorial using community/preview components. No packages installed, model invoked or hosted deployment accepted. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which pinned synthetic routing fixture verifies input rejection, calibration/abstention, null-versus-zero usage, downstream authorization and completed hosted Decision-1.1 results? See [[indexes/gaps]].
+
+
+## 2026-12-02: Durable agent completion evidence is separate from evictable conversation history
+
+### Typed entities
+
+project: Microsoft Agent Framework Durable Extension; project: Durable Task Scheduler; concept: completion receipt; concept: terminal result; concept: history owner; concept: two-phase upgrade; file: raw/2026-12-02-web-engineering-durable-ai-agents-for-production-design-decisions-behind-t.md.
+
+### Claims and evidence
+
+- The GA architecture account separates Schema 2.0.0 completionReceipts, short-lived terminalResults, sealed historyBinding and serialized session continuation from conversationHistory. A retained receipt prevents completed correlation IDs from rerunning after transcript/result pruning; a tool effect before durable completion still requires its own idempotency/reconciliation. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-web-engineering-durable-ai-agents-for-production-design-decisions-behind-t.md)
+- One sealed history owner avoids duplicate transcripts and fails closed if ownership/provider continuation changes. Context compaction, entity-storage retention and idle entity TTL are different controls. Auto retention measures escaped UTF-8 state size with default 85%/70% watermarks and protects complete tool exchange groups plus control state; protected state can still exhaust the budget. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-web-engineering-durable-ai-agents-for-production-design-decisions-behind-t.md)
+- Two-phase DTS migration routes versioned entity names through work-item filters while old workers drain, then explicitly enables legacy processing. A session ID for an external on-disk runtime does not by itself move that backing state to another host; migration, authorization and shared storage remain deployment concerns. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-web-engineering-durable-ai-agents-for-production-design-decisions-behind-t.md)
+
+### Source interpretation resolution
+
+Preserved source framing (paraphrased): The architecture account calls completion receipts permanent and says a completed correlation ID can never execute again.
+
+superseded-by: [qualified interpretation](#resolution-2026-12-02-durable-receipt-lifetime); timestamp: 2026-12-02T09:06:26-05:00; reason: The more specific constraints in the same source narrow the broader wording.
+
+<a id="resolution-2026-12-02-durable-receipt-lifetime"></a>
+
+Selected interpretation: The same account explicitly says idle TTL deletes the entire entity. Select the guarantee scoped to retained entity/control state and transcript/result pruning; it does not prove deduplication after entity deletion/recreation or exactly-once external effects. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-web-engineering-durable-ai-agents-for-production-design-decisions-behind-t.md)
+
+### Explicit relationships
+
+Duplicate suppression depends-on retained completion evidence; context eviction uses a separate retention policy; rolling upgrades depend-on versioned routing. See [[distributed-systems-patterns]] and [[agent-context-management-and-session-continuity]].
+
+### Decision and quality notes
+
+First-party design description consistent with earlier GA roundups, not independent verification. No package/runtime or task hub changed; sample approval text is not proof of authenticated approval events. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which fault/upgrade suite verifies lost acknowledgements, result expiry, entity deletion, protected-state exhaustion, external-session storage and v1/v2 queue isolation? See [[indexes/gaps]].

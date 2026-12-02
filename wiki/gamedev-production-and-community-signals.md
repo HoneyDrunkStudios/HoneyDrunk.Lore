@@ -807,3 +807,43 @@ Environmental guidance uses spatial and narrative cues; shippable set pieces dep
 ### Decision and quality notes
 
 Professional interview, not a tool-access grant or a gameplay benchmark. Public attribution retained; personal career/contact detail omitted from compiled prose. Source-specific claims remain provisional; repeated reports, recaptures and derived queries add no independent support. Open question: Which small vertical slice verifies route discovery, story-beat continuity, alternative solutions, accessibility and encounter stability through observed player tests? See [[indexes/gaps]].
+
+
+## 2026-12-02: DromEd history separates simulation semantics from editor visibility
+
+### Typed entities
+
+person: Marc LeBlanc; project: DromEd; project: ShockEd; project: Dark Engine; concept: stimulus-response system; file: raw/2026-12-01-rss-behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock.md.
+
+### Claims and evidence
+
+- The retrospective describes semantic room brushes, ID-based objects with inherited properties, and Act/React stimuli with configurable responses. Its explicit limitation was poor visual representation of authored stimulus behavior; a flexible simulation still needed feedback and debugging surfaces. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock.md)
+- The shared editor/game-DLL lineage supported multiple games and later renderer changes. Nonmergeable level and hierarchy data required physical edit tokens; the interview favors extending existing tools and exposing scripting rather than casually rebuilding editor infrastructure. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock.md)
+
+### Explicit relationships
+
+Simulation authoring uses typed properties and relationships; safe collaboration depends-on edit ownership or mergeable representations. See [[unity-3d-and-realtime-vfx-patterns]].
+
+### Decision and quality notes
+
+Single retrospective interview, not a verified historical code audit or proof of modern ECS equivalence; unrelated biography omitted. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which small editor prototype makes stimulus ranges/responses observable and verifies undo, script validation and conflicting asset edits? See [[indexes/gaps]].
+
+
+## 2026-12-02: Systemic open worlds need incremental CPU and platform profiling
+
+### Typed entities
+
+project: Dragon's Dogma 2; project: RE Engine; person: Kento Kinoshita; person: Naoto Oyama; concept: systemic encounter; concept: CPU budget; file: raw/2026-12-02-rss-dragon-s-dogma-2-devs-on-switch-2-optimization-and-expanding-the-world.md.
+
+### Claims and evidence
+
+- The interview describes reusing world/character/weather tools, developing encounter concepts before proxy/rig/animation work, and iterating hitboxes, AI and collision through playtests. Systemic terrain, weather and companion behavior must work together rather than merely increase visual content. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-dragon-s-dogma-2-devs-on-switch-2-optimization-and-expanding-the-world.md)
+- The developers attribute improvements to many profiled character/background optimizations rather than one rendering fix, with GPU constraints becoming clearer as CPU load falls. Switch 2 and frame-generation claims remain unmeasured interview reports; generated display frames do not establish simulation update rate or input latency. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-dragon-s-dogma-2-devs-on-switch-2-optimization-and-expanding-the-world.md)
+
+### Explicit relationships
+
+Emergent encounters depend-on simulation interactions and playtests; platform performance depends-on CPU, GPU and memory budgets. See [[unity-3d-and-realtime-vfx-patterns]].
+
+### Decision and quality notes
+
+Publisher interview, no build, platform release or frame-time capture independently verified. Professional attribution retained; personal profiles omitted. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which reproducible encounter replay measures AI/physics CPU, GPU frame time, memory and input latency separately from generated display frames? See [[indexes/gaps]].

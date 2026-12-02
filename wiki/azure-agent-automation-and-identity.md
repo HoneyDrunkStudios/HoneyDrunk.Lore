@@ -2304,3 +2304,43 @@ Cross-team collaboration uses approved A2A connections; remediation depends-on t
 ### Decision and quality notes
 
 Vendor preview announcement and fictional incident. No chat sent, agent created, connection configured or rollback executed; governance integration is not tenant acceptance evidence. Source-specific claims remain provisional; repeated reports, recaptures and derived queries add no independent support. Open question: Which preview-eligible rehearsal verifies chat membership changes, A2A caller denial, separate managed/agent identities, owner-scoped approval, audit and recovery after a denied action? See [[indexes/gaps]].
+
+
+## 2026-12-02: November azd releases separate stable extension contracts from preview hosts
+
+### Typed entities
+
+project: Azure Developer CLI; library: microsoft.foundry; library: azure.logicappsstandard; file: azure.yaml; concept: subprocess cancellation; file: raw/2026-12-01-rss-everything-released-in-november-2026-for-azure-developer-cli.md.
+
+### Claims and evidence
+
+- The roundup covers azd 1.37.3 through 1.40.0, reiterating Foundry bundle 1.0 GA with azd 1.37.0+ while Logic Apps Standard packaging remains preview. Extension-provided infrastructure layers and stable v1 deployment-message APIs have separate status from preview service capabilities. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-everything-released-in-november-2026-for-azure-developer-cli.md)
+- Reported fixes preserve explicit workflow working directories, separate JSON errors on stderr from results on stdout, and terminate subprocesses on cancellation. Machine-wide Windows x64 MSI updates require elevation and stable installed/target versions; channel changes still use the installer. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-everything-released-in-november-2026-for-azure-developer-cli.md)
+
+### Explicit relationships
+
+Repeatable agent deployment depends-on scoped configuration, structured errors and child-process lifetime. See [[microsoft-dotnet-ai-stack]].
+
+### Decision and quality notes
+
+Dated first-party roundup; the earlier Foundry GA account is the same vendor lineage, not independent reinforcement. No CLI or environment updated. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which pinned azd fixture verifies explicit working directories, stdout/stderr contracts, cancellation cleanup and preview extension behavior without provisioning shared resources? See [[indexes/gaps]].
+
+
+## 2026-12-02: Azure SDK identity binding requires an explicit credential path
+
+### Typed entities
+
+project: Azure SDK; library: WorkloadIdentityCredential; library: AI Projects; concept: AKS identity binding; concept: release status; file: raw/2026-12-02-rss-azure-sdk-release-november-2026.md.
+
+### Claims and evidence
+
+- The November roundup describes opt-in AKS identity binding via direct WorkloadIdentityCredential construction across .NET, Python and Java. It explicitly excludes DefaultAzureCredential for this mode and describes proxy certificate/reload fixes; a default credential chain is not equivalent. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-azure-sdk-release-november-2026.md)
+- AI Projects Python 2.10.0 adds voice-related options and hosted initialization snapshots; streaming transcription requires an explicit language and excludes realtime speech-to-speech. The larger package list separates stable management/provisioning releases from beta Agent Server and other previews; no uniform Azure-wide GA status follows. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-azure-sdk-release-november-2026.md)
+
+### Explicit relationships
+
+Identity binding depends-on the explicit credential/proxy path; voice protocol selection depends-on the model conversation mode. See [[ai-agent-identity-and-workload-auth]] and [[voice-agent-platforms-2026]].
+
+### Decision and quality notes
+
+First-party roundup labels the .NET identity paragraph under Azure Core 1.64.0 despite discussing Azure.Identity APIs. Exact owning package/version must be checked before implementation; do not infer it from that heading. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which pinned SDK/AKS fixture verifies proxy identity scope, certificate rotation, excluded default chains and voice protocol constraints without sensitive transcripts? See [[indexes/gaps]].

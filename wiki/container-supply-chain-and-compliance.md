@@ -341,3 +341,33 @@ Runtime distribution uses platform-owned generations; patch completion depends-o
 ### Decision and quality notes
 
 Experimental vendor project, not a supported platform migration or demonstrated isolation assessment. No cluster changes, runtime pull or rollout occurred. Source-specific claims remain provisional; repeated reports, recaptures and derived queries add no independent support. Open question: Which disposable pool test verifies digest/identity admission, application compatibility, opted-in and paused rollouts, trust-store changes, app-owned dependency exposure and generation rollback? See [[indexes/gaps]].
+
+
+## 2026-12-02: Docker VMM reports workload-specific gains and an incremental default rollout
+
+### Typed entities
+
+project: Docker Desktop; library: Docker VMM; concept: bind mount; concept: memory reclamation; file: raw/2026-12-01-rss-announcing-docker-vmm-ga.md.
+
+### Claims and evidence
+
+- Docker announces VMM GA in Desktop 4.101 for macOS, Windows x86 and Linux, with a standalone managed VM and memory reclamation. Existing installations retain their backend unless switched; alternative backends remain supported. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-announcing-docker-vmm-ga.md)
+- Reported speedups compare specific bind-mount and VM-disk tasks on two machines with fixed VM allocation. Windows source files were on the Windows drive; the article itself says WSL filesystem placement is faster for WSL 2. These figures do not establish overall application throughput, Linux performance or local agent containment. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-announcing-docker-vmm-ga.md)
+
+### Source interpretation resolution
+
+Preserved source framing (paraphrased): The enablement section describes VMM as the default for new installs with GA.
+
+superseded-by: [qualified interpretation](#resolution-2026-12-02-docker-vmm-rollout); timestamp: 2026-12-02T09:06:26-05:00; reason: The more specific constraints in the same source narrow the broader wording.
+
+<a id="resolution-2026-12-02-docker-vmm-rollout"></a>
+
+Selected interpretation: The introduction explicitly describes a gradual transition for new installs and no automatic change for existing users. Select that narrower rollout interpretation; GA alone does not prove every new installation already uses VMM. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-announcing-docker-vmm-ga.md)
+
+### Explicit relationships
+
+Container performance depends-on backend, host filesystem placement and workload; isolation depends-on the VM boundary plus mount/network policy. See [[ai-coding-agent-security]].
+
+### Decision and quality notes
+
+First-party performance report; hardware-specific figures stay provisional. No backend changed. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which pinned host/backend fixture compares equivalent source placement, cold/warm I/O, memory reclamation, integration tests and denied host access? See [[indexes/gaps]].

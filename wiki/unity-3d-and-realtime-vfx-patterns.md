@@ -2595,3 +2595,63 @@ Smoke visualization uses accepted simulation observations; safe empty-state opti
 ### Decision and quality notes
 
 Single developer account, no reproduced profiling or scientific validation. Initial candidate timings remain rejected evidence; final component timing is narrowly scoped. No certified fire-prediction or training effectiveness inferred. Source-specific claims remain provisional; repeated captures and derived queries add no independent support. Open question: Which pinned standalone capture verifies empty/unchanged/moving particles, boundary updates, stale worker state and matched-input visuals while measuring CPU, GPU and full-frame time separately? See [[indexes/gaps]].
+
+
+## 2026-12-02: Eddie and I combines authored beats with forgiving embodied interaction
+
+### Typed entities
+
+project: Eddie and I; project: Unity; library: Timeline; library: Meta Movement SDK; library: CARL; concept: gesture fallback; file: raw/2026-12-01-rss-building-responsive-vr-storytelling-in-eddie-and-i.md.
+
+### Claims and evidence
+
+- The production account uses an embodied menu to teach interaction, then character/environment cues and progressively stronger hints to guide a linear story. Gesture training included multiple people and negative examples; retries and fallback paths prevent recognition failure from permanently blocking progress. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-building-responsive-vr-storytelling-in-eddie-and-i.md)
+- Timeline sequences alternate with interactive state machines; interchangeable prop representations and shorter animation beats preserve continuity. Quill environments, Maya characters, shadow-receiving surfaces and simplified animation data address embodiment and Quest performance. Observed sessions with varied participants changed both interaction and narrative. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-building-responsive-vr-storytelling-in-eddie-and-i.md)
+
+### Explicit relationships
+
+Responsive narrative uses authored sequences and interaction states; gesture usability depends-on varied examples, feedback and fallback. See [[gamedev-production-and-community-signals]].
+
+### Decision and quality notes
+
+Vendor-hosted production interview; omitted videos and graphs prevent reconstruction of exact rigs/recognizers. No headset acceptance performed. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which headset playtest verifies diverse signing styles, failed recognition fallback, hint escalation and prop/animation transitions within sustained frame budgets? See [[indexes/gaps]].
+
+
+## 2026-12-02: URP holograms combine projected patterns with complementary edge signals
+
+### Typed entities
+
+person: Kaz Chang; library: Unity URP; library: Shader Graph; concept: fullscreen hologram; concept: world-space projection; file: raw/2026-12-01-rss-how-to-create-hologram-effects-in-unity-urp-with-shader-graph.md.
+
+### Claims and evidence
+
+- The breakdown derives procedural UVs from world positions/normals, combines normal-based and color-based edge detection, and adds randomized dot masks and animated surface lines. An object mask excludes the background and adjustable thresholds control the edge detail. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-how-to-create-hologram-effects-in-unity-urp-with-shader-graph.md)
+- A Global Volume Bloom override contributes the displayed glow. Written text describes a fullscreen effect without per-object material replacement, but the capture omits the actual graph/video and does not establish renderer-feature requirements, precision near degenerate projection bases or mobile cost. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-how-to-create-hologram-effects-in-unity-urp-with-shader-graph.md)
+
+### Explicit relationships
+
+Hologram appearance uses procedural projection, edge signals and post-processing. See [[technical-art-community-and-talent-signals]].
+
+### Decision and quality notes
+
+Artist explanation, not a complete runnable graph. The introduction mentions two effects, but only the captured fullscreen breakdown supports detailed claims. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which pinned URP render fixture verifies normal/color inputs, projection stability, background masks, resolution changes and Bloom/edge pass cost? See [[indexes/gaps]].
+
+
+## 2026-12-02: SHIFT models full-site LiDAR coverage as a static instant
+
+### Typed entities
+
+project: Outsight; project: SHIFT Simulator; library: Unity; library: Job System; library: UI Toolkit; concept: LiDAR coverage; concept: sensor occlusion; file: raw/2026-12-02-rss-simulating-the-invisible-how-outsight-uses-unity-to-prove-lidar-sensor.md.
+
+### Claims and evidence
+
+- The production report models manufacturer-specific LiDAR rays in a large populated site, exports sensor-format recordings and uses the same perception pipeline to inspect coverage. Sensor mix, placement, orientation and crowd geometry affect blind spots. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-simulating-the-invisible-how-outsight-uses-unity-to-prove-lidar-sensor.md)
+- The full-site simulator intentionally samples a static instant over several seconds; its reference scene includes more than 80,000 people. A dynamic companion tool and comparison with installed live sensors are future work. Desktop threaded ray workloads do not establish identical browser performance. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-simulating-the-invisible-how-outsight-uses-unity-to-prove-lidar-sensor.md)
+
+### Explicit relationships
+
+Coverage estimation uses sensor ray models and populated geometry; deployment confidence depends-on live calibration. See [[robotics-foundation-models-and-embodied-ai]].
+
+### Decision and quality notes
+
+Vendor guest report; the broad real-time platform introduction must not be read as real-time motion simulation in SHIFT. No people/site data copied or physical deployment validated. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which calibrated sensor/site fixture compares static occlusion and exported recordings with live data and tests browser/desktop limits separately from dynamic behavior? See [[indexes/gaps]].

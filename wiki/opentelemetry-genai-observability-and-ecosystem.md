@@ -1151,3 +1151,23 @@ Useful triage depends-on transaction-specific signals and bounded runbooks; inst
 ### Decision and quality notes
 
 Vendor/customer self-report without a controlled comparison. Guardrail screenshots are not available as executable policies in this capture, and outcome figures do not prove HoneyDrunk acceptance. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which synthetic incident replay verifies market/transaction alert coverage, query permissions, runbook exit conditions and responder-reviewed triage quality without autonomous remediation? See [[indexes/gaps]].
+
+
+## 2026-12-02: HttpClient count metrics become pull-sampled observables in .NET 11
+
+### Typed entities
+
+project: .NET 11; library: HttpClient; library: MeterListener; library: ObservableUpDownCounter; concept: metric cardinality; file: raw/2026-12-01-web-httpclient-high-cardinality-metrics-use-observable-counters.md.
+
+### Claims and evidence
+
+- The compatibility guide moves http.client.open_connections and http.client.active_requests from additive UpDownCounter instruments to ObservableUpDownCounter. Direct MeterListener consumers must call RecordObservableInstruments periodically; they cannot infer all start/stop transitions from pushed measurements. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-web-httpclient-high-cardinality-metrics-use-observable-counters.md)
+- The source says HttpClient retains active address/tag counts and drops zero-count entries, reducing retention pressure. Existing pull collectors are described as unaffected, but this does not bound arbitrary downstream series retention or certify every exporter configuration. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-web-httpclient-high-cardinality-metrics-use-observable-counters.md)
+
+### Explicit relationships
+
+Current count observation depends-on collection cadence; storage cost depends-on both source cardinality and backend retention. See [[dotnet-runtime-and-mobile-2026]].
+
+### Decision and quality notes
+
+Official archived guide; no exporter, dashboard or runtime configuration changed. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which runtime/collector fixture verifies observable callbacks, zero-count removal, missed short-lived activity and backend series retention? See [[indexes/gaps]].

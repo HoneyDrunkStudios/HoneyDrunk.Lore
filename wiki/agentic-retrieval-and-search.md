@@ -306,3 +306,65 @@ ANN retrieval depends-on vector-index and approximate-query opt-in; trustworthy 
 ### Decision and quality notes
 
 Official archived guide with a repeated example defect. Same Microsoft documentation lineage adds no independent corroboration; existing November 19 interpretation remains selected. No embedding service, package or database used. Source-specific claims remain provisional; repeated captures and derived queries add no independent support. Open question: Which relevance/translation suite verifies explicit vector projection, exact-versus-ANN plans, metric/dimension compatibility, candidate union and ordinal-rank fusion against labeled queries? See [[indexes/gaps]].
+
+
+## 2026-12-02: Granite Docling V2 preserves structure before retrieval
+
+### Typed entities
+
+project: Granite Docling V2; library: Docling; concept: DocLang; concept: reading order; concept: source coordinates; file: raw/2026-12-02-rss-granite-docling-v2-compact-vision-language-models-for-end-to-end-docum.md.
+
+### Claims and evidence
+
+- IBM announces 2B and 500M page-conversion models producing typed elements, layout positions and reading order in DocLang, with Docling conversion to Markdown, HTML or JSON. The release names Apache 2.0 open models and several serving/runtime integrations. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-granite-docling-v2-compact-vision-language-models-for-end-to-end-docum.md)
+- The 18.49-pages-per-second figure is a reported single-H100 result for the 500M model, not a desktop or arbitrary-document SLA. The brief omits full benchmark/configuration details and distinguishes commercial Flash variants; it cannot establish error-free tables, OCR or citation fidelity. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-granite-docling-v2-compact-vision-language-models-for-end-to-end-docum.md)
+
+### Explicit relationships
+
+Retrieval grounding depends-on preserved document structure and source coordinates. See [[microsoft-dotnet-ai-stack]] and [[llm-wiki-and-knowledge-formats]].
+
+### Decision and quality notes
+
+Short first-party release; no models, report, omitted benchmark graphics or conversion outputs inspected. Deployment/format claims remain provisional. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which licensed page corpus measures table/formula/reading-order accuracy, coordinate fidelity, total memory and throughput on intended hardware? See [[indexes/gaps]].
+
+
+## 2026-12-02: DR-Anything trains research behavior in owned simulated search environments
+
+### Typed entities
+
+project: Ai2; project: DR Tulu 2; project: DR-Anything; library: BM25; concept: simulated search; concept: evidence-grounded grading; file: raw/2026-12-02-rss-introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-s.md.
+
+### Claims and evidence
+
+- Ai2 describes building questions/rubrics, a web-like corpus with distracting results and a local BM25 retriever before RL. DR-Tulu2-4B trains from Qwen3.5-4B with staged general/science/finance environments, long contexts and bounded tool calls, then evaluates predominantly with live search. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-s.md)
+- Reported transfer and reduced recurring search-API cost apply to the measured tasks and environment-construction protocol. Upfront collection still uses searches, and local GPU/storage/training costs remain. No observed sim-to-real gap in those tests is not a guarantee for other domains, changed web content or evaluation leakage. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-s.md)
+- Benchmark comparisons distinguish nine- and ten-task averages, optional large page summarizers and fixed-corpus BrowseComp-Plus. Some cost plots price post-trained agents as base models and omit summarizer cost; these are not full deployment budgets. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-s.md)
+
+### Explicit relationships
+
+Research training uses simulated retrieval plus grading; trustworthy generalization depends-on held-out sources and live evaluation. See [[agent-evaluation-and-benchmarks]].
+
+### Decision and quality notes
+
+First-party research account; no training, benchmark or live search executed. Scientific examples are evidence of reported task scoring, not scientific or medical conclusions. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which held-out domain corpus checks source overlap, graded citation support, live-web drift, search limits and full collection/training/inference cost? See [[indexes/gaps]].
+
+
+## 2026-12-02: Clipstral shares an embedding space across images, video and multilingual text
+
+### Typed entities
+
+project: Mistral Multimodal Embed; project: Clipstral; concept: multimodal retrieval; concept: contrastive encoder; concept: shared embedding space; file: raw/2026-12-02-rss-introducing-mistral-multimodal-embed.md.
+
+### Claims and evidence
+
+- Mistral announces a 1.24B image/video/text encoder with 1024-dimensional embeddings and Apache 2.0 weights/code. It combines native-aspect vision encoding, a lightweight spatio-temporal video encoder and multilingual causal text encoding. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-introducing-mistral-multimodal-embed.md)
+- Reported benchmark comparisons choose each model's best tested transforms/resolution; latency uses batch one on an H200 with bfloat16/torch.compile and 16-frame clips. No fixed text limit is an architectural claim, not unlimited memory or arbitrarily long-video processing. Missing plot values are not reconstructed. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-introducing-mistral-multimodal-embed.md)
+- A common vector space enables nearest-neighbor retrieval and zero-shot label comparisons, but does not itself establish calibrated anomaly decisions, access control or domain relevance. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-introducing-mistral-multimodal-embed.md)
+
+### Explicit relationships
+
+Cross-modal retrieval uses shared vectors; trustworthy search depends-on labeled domain evaluation and source authorization. See [[edge-ai-and-ai-infrastructure-2026]].
+
+### Decision and quality notes
+
+First-party model report, no weights, runtime or linked technical report inspected. The capability grid lost its visual associations, so it is not treated as a complete compatibility matrix. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which labeled multilingual media corpus tests retrieval relevance, long-text resource limits, clip sampling, deduplication thresholds and end-to-end hardware cost? See [[indexes/gaps]].

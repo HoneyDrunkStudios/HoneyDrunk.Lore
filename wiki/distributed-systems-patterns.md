@@ -852,3 +852,24 @@ Reliable recovery depends-on exercised traffic shifts, dependency health, surviv
 ### Decision and quality notes
 
 Qualitative operational guidance with no measured recovery objective. A planned release rehearsal is not evidence that emergency detection, failback or data recovery succeeds. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which controlled recovery rehearsal measures stale-standby dependencies, survivor capacity, in-flight retries, replication loss, failback and unplanned failure detection separately? See [[indexes/gaps]].
+
+
+## 2026-12-02: Immutable schema snapshots move parsing off the request path
+
+### Typed entities
+
+project: GraphQL Hive Console; library: Redis; concept: binary snapshot; concept: struct-of-arrays; concept: single-flight build; file: raw/2026-12-01-rss-how-we-made-the-hive-console-schema-explorer-200x-faster-with-binary-g.md.
+
+### Claims and evidence
+
+- Hive Console replaces repeated immutable-schema parsing with versioned binary snapshots: typed-array columns, interned strings/owner sets, indexed relationships and lazily decoded descriptions. Redis stores compressed buffers and API instances keep memory-bounded opened snapshots; schema SDL remains the authoritative rebuild source. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-how-we-made-the-hive-console-schema-explorer-200x-faster-with-binary-g.md)
+- Builds run in a background workflows service and deduplicate across instances. Waiting requests subscribe before scheduling, recheck storage, poll as a fallback to lossy pub/sub and stop waiting after 15 seconds while builds can continue. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-how-we-made-the-hive-console-schema-explorer-200x-faster-with-binary-g.md)
+- The headline speedup measures the schema response component with an already warm in-memory snapshot. Cold fetch/build and ClickHouse analytics are separate costs; throughput, full page latency and off-heap memory are not eliminated. Cache diagnostics distinguish first-seen misses from eviction-driven misses. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-how-we-made-the-hive-console-schema-explorer-200x-faster-with-binary-g.md)
+
+### Explicit relationships
+
+Read performance uses immutable version keys and access-oriented representation; reliable completion depends-on stored state rather than notification alone. See [[cloud-data-platforms-and-analytics]].
+
+### Decision and quality notes
+
+First-party benchmark and implementation report; binary-reader maintenance and validation costs remain. No generic 200x application improvement inferred. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which differential/corruption/load suite verifies schema round trips, Unicode, format versions, bounded buffers, lost notifications, build failures and cold/warm end-to-end cost? See [[indexes/gaps]].

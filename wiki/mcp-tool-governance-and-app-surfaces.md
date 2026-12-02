@@ -1567,3 +1567,24 @@ Policy correctness depends-on the real input contract and positive/negative deci
 ### Decision and quality notes
 
 Vendor feature description, no account operation or policy evaluation performed. Sample testing and mode labels do not prove complete coverage, a bounded repair loop or an independently enforced authorization boundary. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which policy fixture verifies schema/version compatibility, allow/deny decisions, malformed inputs, bounded repair attempts and actual Ask/Build authorization separation? See [[indexes/gaps]].
+
+
+## 2026-12-02: MindRoom reduces schema cost while retaining explicit authority boundaries
+
+### Typed entities
+
+project: MindRoom; person: Bas Nijholt; concept: tool schema; concept: read/write separation; concept: fail-closed rename; file: raw/2026-12-01-rss-designing-functions-for-ai-isn-t-the-same-as-designing-them-for-humans.md.
+
+### Claims and evidence
+
+- The author reports consolidating 729 default functions to 298 across 155 toolkits. In a controlled 400-trial GitHub comparison, five capability/risk groups matched 39 functions at 93/100 exact first-call passes per arm, while two and one function scored 83/100 and 79/100. This is one task set, not catalog-wide accuracy or proof that five is universally optimal. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-designing-functions-for-ai-isn-t-the-same-as-designing-them-for-humans.md)
+- Tool consolidation preserves read/write and destructive-operation boundaries. Required action enums, namespaced tool names and rejection of retired approval names address accidental writes and silent policy drift. Optional-null schema simplification has provider-specific handling; the footnote explicitly disables strict Responses serialization for optional fields, so it is not a portable strict-schema rule. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-designing-functions-for-ai-isn-t-the-same-as-designing-them-for-humans.md)
+- The reported seven-day usage analysis still attributes substantial spend to input/cache tokens despite high cache-read share. Schema savings affect the fixed prefix, while long conversation history and outputs can dominate the full bill. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-designing-functions-for-ai-isn-t-the-same-as-designing-them-for-humans.md)
+
+### Explicit relationships
+
+Compact schemas use related action groups; safe renaming depends-on approval-policy migration. See [[ai-agent-harnesses]] and [[agent-evaluation-and-benchmarks]].
+
+### Decision and quality notes
+
+Practitioner measurements with linked reproduction artifacts, not reproduced here. The opening mega-tool example is refined later by authority separation; catalog token totals do not corroborate every integration. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which small-model/client fixture verifies per-action required fields, explicit null semantics, denied writes, retired approval mappings and end-to-end token cost? See [[indexes/gaps]].

@@ -2010,3 +2010,63 @@ Composition uses camera-specific geometry and lighting; reuse depends-on asset r
 ### Decision and quality notes
 
 Artist interview; no image metrics, project inspection or asset download. Public professional attribution is retained, while personal biography/contact links are omitted. Tool mentions do not imply a required HoneyDrunk stack. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which licensed prototype verifies composition from intended cameras, UDIM/material compatibility, fog/lighting cost and runtime budgets before reusing a portfolio-render workflow? See [[indexes/gaps]].
+
+
+## 2026-12-02: Inlightan prioritizes silhouette and presentation over assumed runtime readiness
+
+### Typed entities
+
+person: Ilya Stogov; project: Inlightan; library: ZBrush; library: Substance 3D Painter; library: Unreal Engine 5; concept: silhouette hierarchy; file: raw/2026-12-01-rss-creating-a-mystical-mushroom-tree-in-unreal-engine-5.md.
+
+### Claims and evidence
+
+- The artist decomposed an attributed concept through overpainting and blockout, then used large/medium/small shape hierarchy, sculpted tileable detail and reused leaf meshes with vertex color variation. The reported roughly 120K-triangle Nanite asset preserves close-view shape readability. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-creating-a-mystical-mushroom-tree-in-unreal-engine-5.md)
+- Lighting, fog and subsurface appearance were tuned for a portfolio presentation. The artist frames three-point lighting as cinematic-only; this capture establishes the chosen presentation workflow, not a general engine restriction or a measured game-ready budget. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-creating-a-mystical-mushroom-tree-in-unreal-engine-5.md)
+
+### Explicit relationships
+
+Readable detail depends-on silhouette and camera distance; reuse depends-on asset rights and target runtime validation. See [[unity-3d-and-realtime-vfx-patterns]].
+
+### Decision and quality notes
+
+Artist report, no asset or omitted images inspected. Retain professional attribution; personal history and contact details omitted. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which licensed target-view scene verifies Nanite/material compatibility, close-view silhouette, texture memory and lighting/fog frame cost? See [[indexes/gaps]].
+
+
+## 2026-12-02: Mosaic materials share authored depth across light, animation and activation
+
+### Typed entities
+
+person: Oday Abuzaeed; library: Substance 3D Designer; library: Unreal Engine; concept: tessera data; concept: flipbook; concept: proximity activation; file: raw/2026-12-02-web-making-an-animated-mosaic-mural-using-substance-3d-unreal-engine.md.
+
+### Claims and evidence
+
+- The material study stores depth/position data quantized per mosaic tile to drive stylized light masks. A cropped/transformed flipbook uses the same depth for occlusion and is composited before the light pass, keeping the fox and mural under the same authored illumination. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-web-making-an-animated-mosaic-mural-using-substance-3d-unreal-engine.md)
+- Seeded grid distribution and instance IDs support whole-flower activation from player proximity using multiple overlap samples. The reported derivative/flood-fill-like method is an approximation, not a general connected-component algorithm; nested loops and about 30 comparisons per flower have no published runtime budget or temporal persistence contract. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-web-making-an-animated-mosaic-mural-using-substance-3d-unreal-engine.md)
+
+### Explicit relationships
+
+Coherent mural rendering uses shared authored data and pass order; activation depends-on coordinate mapping and instance thresholds. See [[unity-3d-and-realtime-vfx-patterns]].
+
+### Decision and quality notes
+
+Artist breakdown, no complete graph/code or performance measurements captured. Do not infer physical global illumination or persistent flower state. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which material fixture verifies coordinate transforms, flipbook boundaries, whole-instance activation, derivative stability and worst-case shader cost across target views? See [[indexes/gaps]].
+
+
+## 2026-12-02: Procedural diorama assets preserve editable shape before high-detail rendering
+
+### Typed entities
+
+person: Will Hoskin; library: Houdini Solaris; library: Karma; library: Substance 3D Painter; concept: USD variants; concept: miniature material cues; file: raw/2026-12-02-web-recreating-the-scale-model-look-of-a-rally-diorama-in-houdini.md.
+
+### Claims and evidence
+
+- The diorama workflow builds separate procedural assets, assembles them in Solaris and exposes parameters as USD variants. Curves and low-cost initial shapes precede heavier geometry/noise; groomed strands simulate cotton dust and wire-like vegetation while smoothed VDB characters and subsurface materials evoke molded plastic. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-web-recreating-the-scale-model-look-of-a-rally-diorama-in-houdini.md)
+- Attribute-driven color and 3D-space decal projection support asset revisions, while intentional softness and roughness detail sell miniature scale. The reported two-and-a-half-week effort is one artist's experience, not a production estimate, and Karma/groom results do not establish realtime asset budgets. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-web-recreating-the-scale-model-look-of-a-rally-diorama-in-houdini.md)
+
+### Explicit relationships
+
+Editable scene variation uses procedural asset parameters and USD assembly; reuse depends-on licenses and renderer/export constraints. See [[ai-assisted-game-development-pipelines]].
+
+### Decision and quality notes
+
+Artist workflow report, no HIP/USD files or omitted imagery inspected. Personal profiles and unrelated biography omitted; public professional attribution retained. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which licensed asset/export fixture verifies USD variants, groom conversion, material/scale consistency and render/runtime memory budgets after geometry revisions? See [[indexes/gaps]].

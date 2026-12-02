@@ -1874,3 +1874,23 @@ superseded-by: [strict ordering interpretation](#resolution-2026-11-30-options-o
 <a id="resolution-2026-11-30-options-order"></a>
 
 Selected interpretation: a validator enforcing strict greater-than must also reject equality. confidence: 1 source, last-confirmed 2026-11-30 (source-internal comparison, not a runtime fix). [captured guide](../raw/2026-11-30-web-options-pattern-in-asp-net-core.md)
+
+
+## 2026-12-02: Chained empty configuration becomes a present overriding value in .NET 11
+
+### Typed entities
+
+project: .NET 11; library: ChainedConfigurationProvider; library: IConfiguration; concept: empty versus missing configuration; file: raw/2026-12-01-web-empty-strings-in-chained-configuration-override-earlier-providers.md.
+
+### Claims and evidence
+
+- The captured compatibility guide says AddConfiguration now reports an empty string as found, overriding earlier outer providers and making an empty-valued section exist. Binding that empty value over a numeric setting can fail instead of falling back. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-web-empty-strings-in-chained-configuration-override-earlier-providers.md)
+- Null handling in the chained IConfiguration indexer remains unchanged: null cannot be distinguished from a missing value there. Applications relying on the prior fallback must remove/normalize the empty key or represent absence; the guide provides no compatibility switch. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-web-empty-strings-in-chained-configuration-override-earlier-providers.md)
+
+### Explicit relationships
+
+Configuration precedence depends-on presence semantics and provider order; typed binding uses the effective value.
+
+### Decision and quality notes
+
+Official archived compatibility guide; no local upgrade or runtime test. Keep the narrow chained-provider null rule separate from .NET 10 direct-provider null preservation. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which pinned runtime/provider matrix verifies missing, null, empty and numeric binding behavior with the actual registration order? See [[indexes/gaps]].

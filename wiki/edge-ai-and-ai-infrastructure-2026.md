@@ -1629,3 +1629,23 @@ Throughput comparison depends-on workload, context depth, hardware, build and qu
 ### Decision and quality notes
 
 Project-authored benchmark-method guide; no hardware benchmark or public dataset inspected. Zero-depth throughput does not establish realistic agent latency, output quality or device memory fit. Source-specific claims remain provisional; repeated captures and derived queries add no independent support. Open question: Which pinned local workload compares PP512, TG128 and long-context generation with hardware/driver/build metadata, memory/power measurements and task-quality checks? See [[indexes/gaps]].
+
+
+## 2026-12-02: Olmicro exposes a small hybrid-model scaling ladder for research
+
+### Typed entities
+
+project: Ai2; project: Olmicro; library: Gated DeltaNet; concept: base model; concept: context memory; file: raw/2026-12-01-rss-introducing-olmicro-small-efficient-hybrid-models-built-in-the-open.md.
+
+### Claims and evidence
+
+- Ai2 releases five base-model sizes from 275M to 2.7B with a shared training recipe, intermediate checkpoints and 64K context support. The architecture uses four recurrent layers per full-attention layer and removes explicit positional encodings. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-introducing-olmicro-small-efficient-hybrid-models-built-in-the-open.md)
+- The article estimates 1.55 GiB of context state for 2.7B at 65,536 tokens versus 7.50 GiB for an equivalent all-attention comparison. That excludes weights and runtime overhead. Base-model benchmarks and separate RL/SFT math experiments do not establish an instruction/tool agent or laptop training feasibility; even the smallest reported pretraining uses an eight-GPU B300 node. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-01-rss-introducing-olmicro-small-efficient-hybrid-models-built-in-the-open.md)
+
+### Explicit relationships
+
+Long-context memory uses recurrent state plus limited growing attention caches; deployability depends-on weights, kernels and task quality. See [[agent-evaluation-and-benchmarks]].
+
+### Decision and quality notes
+
+First-party research release, no weights downloaded or results reproduced. Research openness and benchmark parity remain source-specific claims. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which pinned inference fixture measures total memory, supported kernels, long-context accuracy and required post-training on the intended consumer device? See [[indexes/gaps]].

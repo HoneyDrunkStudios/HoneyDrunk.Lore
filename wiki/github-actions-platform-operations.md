@@ -1614,3 +1614,23 @@ Reproducible builds depend-on pinned toolchains and explicit build settings; run
 ### Decision and quality notes
 
 Commercial studio checklist, no workflow or device run. Its APK/AAB wording does not make an app bundle directly installable; a bundle-aware install/package step must be specified separately. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which pinned Unity Android workflow verifies signing isolation, monotonic version codes, cache invalidation and launch-to-menu smoke tests on an installable artifact? See [[indexes/gaps]].
+
+
+## 2026-12-02: GitHub account limits distinguish warning thresholds from blocked growth
+
+### Typed entities
+
+project: GitHub; concept: organization limit; concept: enterprise limit; concept: soft threshold; concept: hard threshold; file: raw/2026-12-02-rss-upcoming-github-platform-limits-protect-the-customer-experience.md.
+
+### Claims and evidence
+
+- The December 1 changelog schedules limits for January 5, 2027: organization users/teams 25K soft and 50K hard; enterprise organizations 500/1000 and enterprise users 50K/100K. Warnings and audit entries are separate from hard-limit actions that increase usage. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-upcoming-github-platform-limits-protect-the-customer-experience.md)
+- Existing resources are not deleted at the hard threshold; customers already above limits may receive custom limits. The stated Cloud scope includes github.com and data-resident ghe.com and excludes Enterprise Server. This does not establish any HoneyDrunk organization is near a threshold. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-upcoming-github-platform-limits-protect-the-customer-experience.md)
+
+### Explicit relationships
+
+Account growth depends-on effective per-account limits; detection uses warnings and audit events. See [[github-copilot-and-app-token-changes]].
+
+### Decision and quality notes
+
+Dated future policy announcement, no account or member operation performed. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which owned-account inventory records effective custom limits and verifies warning/audit behavior before a migration or bulk onboarding? See [[indexes/gaps]].

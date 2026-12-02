@@ -2574,3 +2574,43 @@ Reproducibility depends-on provenance; trustworthy admission depends-on separate
 ### Decision and quality notes
 
 The synthesis strengthens only this qualitative distinction. It does not corroborate product statuses, reported timings, art consistency, code sample completeness or HoneyDrunk implementation. Individual source-specific observations remain provisional.
+
+
+## 2026-12-02: CUGA configuration gains require dependent-step observation and scoped evaluation
+
+### Typed entities
+
+project: CUGA; project: VAKRA; library: GPT-OSS-120B; concept: tool shortlisting; concept: native function calling; concept: answer grounding; file: raw/2026-12-02-rss-harness-engineering-through-configuration-what-vakra-taught-cuga.md.
+
+### Claims and evidence
+
+- IBM describes optional native function calling with one-tool-per-step discipline, configurable tool shortlisting and a final-answer pipeline. Its example fails because a prewritten chain passes a whole record where a later tool needs one extracted value; dependent work needs correct dataflow and observation. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-harness-engineering-through-configuration-what-vakra-taught-cuga.md)
+- The final test table reports multihop 52.8% against the same-model reference 27.9%, and policy-constrained multihop 33.4%. Earlier narrative reference values come from a sample and differ; they must not be mixed into final-table deltas. All scores are single-run and the estimated contribution percentages are not isolated ablations. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-harness-engineering-through-configuration-what-vakra-taught-cuga.md)
+- Final-answer formatting/cleanup does not itself prove grounding or policy compliance. VAKRA separately replays calls, judges correctness/support and applies policy checks; low absolute constrained-task success leaves substantial unsolved work. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-harness-engineering-through-configuration-what-vakra-taught-cuga.md)
+
+### Explicit relationships
+
+Reliable multihop execution depends-on observed intermediate values; tool selection uses a bounded candidate catalog. See [[mcp-tool-governance-and-app-surfaces]] and [[agent-evaluation-and-benchmarks]].
+
+### Decision and quality notes
+
+First-party benchmark report with estimated baselines and sample/final distinctions. No universal code-first failure inferred: generated code can also encode valid dependencies when contracts are known. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which held-out multi-run fixture separates shortlist recall, dependent dataflow, answer grounding and policy failures while measuring latency/cost and individual ablations? See [[indexes/gaps]].
+
+
+## 2026-12-02: Cross-source consolidation of harness changes and outcome measurement
+
+### Typed entities
+
+project: MindRoom; project: CUGA; project: Datadog; concept: held-out evaluation; concept: configuration provenance.
+
+### Claims and evidence
+
+Structural changes to tools or harnesses need task-level outcome checks beyond smaller schemas or fewer findings: MindRoom measures tool-call failures on smaller models, CUGA checks grounded/policy-constrained task success, and Datadog repeats hidden-reference hunts to measure recall and stability. confidence: 3 sources, last-confirmed 2026-12-02 (independent authored accounts synthesized; no experiments reproduced). [MindRoom](../raw/2026-12-01-rss-designing-functions-for-ai-isn-t-the-same-as-designing-them-for-humans.md) [CUGA](../raw/2026-12-02-rss-harness-engineering-through-configuration-what-vakra-taught-cuga.md) [Datadog](../raw/2026-12-01-rss-how-we-built-datadog-s-agentic-vulnerability-hunting-system.md)
+
+### Explicit relationships
+
+Confidence in a harness change depends-on versioned inputs and observable task outcomes. See [[mcp-tool-governance-and-app-surfaces]], [[ai-coding-agent-security]] and [[agent-evaluation-and-benchmarks]].
+
+### Decision and quality notes
+
+Stronger support for this narrow evaluation principle only. The sources do not corroborate each other's numerical gains or prove a universal configuration. Every source-specific result above remains single-source and provisional; repeated vendor roundups and query summaries do not increase support counts.
