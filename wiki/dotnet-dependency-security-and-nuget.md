@@ -268,3 +268,11 @@ Template installation depends-on SDK, source, platform and signature policy; int
 ### Decision and quality notes
 
 Official compatibility capture updated November 12, publication date unknown. It narrows generic NuGet assumptions without replacing the earlier bounded integrity research. No templates installed or trust settings changed. Source-specific claims remain provisional; related reports and derived queries add no independent confirmation. Open question: Which pinned SDK/OS/feed/local-package matrix rejects tampered or policy-disallowed templates, verifies force behavior and diagnoses certificate-store failures without weakening signature policy? See [[indexes/gaps]].
+
+## NuGet fallback version selection in .NET 11
+
+Microsoft documents that .NET 11 restore uses configured package sources to find the lowest higher version when the requested version is missing. A higher version available only in the global packages folder no longer qualifies. An exact cached match remains usable even if no configured source has it. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-03-web-restore-doesn-t-search-the-global-packages-folder-for-a-higher-package.md)
+
+Entities: NuGet (project), package restore and global packages folder (concepts).
+
+Evidence limit: Compatibility guidance. The examples distinguish a higher version on a feed (NU1603) from no eligible higher version (NU1102).

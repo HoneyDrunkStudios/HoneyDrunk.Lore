@@ -1894,3 +1894,27 @@ Configuration precedence depends-on presence semantics and provider order; typed
 ### Decision and quality notes
 
 Official archived compatibility guide; no local upgrade or runtime test. Keep the narrow chained-provider null rule separate from .NET 10 direct-provider null preservation. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which pinned runtime/provider matrix verifies missing, null, empty and numeric binding behavior with the actual registration order? See [[indexes/gaps]].
+
+## Missing TLS intermediates during client authentication
+
+Microsoft documents that .NET 11 SslStream disables AIA downloads by default when a TLS server validates a client certificate without a custom chain policy. A missing intermediate can cause handshake failure. Validation then depends on the chain sent by the client or intermediates available to the server. An explicit chain policy retains its configured download behavior. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-03-web-sslstream-server-side-aia-certificate-downloads-disabled-by-default.md)
+
+Entities: SslStream (library), AIA retrieval and client certificate validation (concepts).
+
+Evidence limit: The change is scoped to server-side client-certificate validation. The capture supplies no evidence about a particular deployment’s certificate chain.
+
+## CRC32 mismatch when reading a ZIP entry
+
+Microsoft documents that .NET 11 validates an entry’s CRC32 when reading ZIP data. A mismatch with the stored checksum causes InvalidDataException. Code that consumes untrusted archives depends on handling read failures before accepting the extracted result. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-04-web-crc32-validation-added-when-reading-zip-archive-entries.md)
+
+Entities: System.IO.Compression (library), CRC32 (concept).
+
+Evidence limit: The check detects a checksum mismatch. It supplies no evidence of who produced the archive.
+
+## Ignored configuration load failures and notifications
+
+Microsoft documents that in .NET 11 an ignored file load failure no longer causes OnReload or fires the reload token. Code that must observe that failure uses the OnLoadException callback. A successful load still has its own notification path. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-04-web-fileconfigurationprovider-doesn-t-raise-reload-token-after-ignored-loa.md)
+
+Entities: FileConfigurationProvider (library), reload token (concept).
+
+Evidence limit: This concerns an ignored load exception in the file provider. It does not establish timing or ordering across other providers.

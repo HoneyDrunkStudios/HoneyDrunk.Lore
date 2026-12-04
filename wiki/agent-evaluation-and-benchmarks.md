@@ -2024,3 +2024,15 @@ Grounded drafting depends-on authoritative evidence; release gating uses factual
 ### Decision and quality notes
 
 Design proposal with no deployed outcome or measured cost reduction. Financial reporting details are retained only as architectural context, not jurisdiction-specific legal guidance. Source-specific claims remain provisional; repeated reports, recaptures and derived queries add no independent support. Open question: Which synthetic case corpus verifies missing-evidence refusal, claim provenance, critical-fact gates, judge variance, reviewer edits and rollback before adopting evidence-gated drafting? See [[indexes/gaps]].
+
+## EVA-Bench follow-up
+
+For the nine-language extension, its trial counts and the distinction between average and all-language accuracy, see [[voice-agent-platforms-2026#EVA multilingual release]]. For English short-form transcription and recoverable identifiers, see [[voice-agent-platforms-2026#Exact values in speech recognition]].
+
+## Separating a harness rerun from a model result
+
+In a hosted benchmark experiment the team retained per-trial artifacts and could rerun graders separately after a harness error. Interpreting the scores depends on recording dataset revisions, input modalities, grader changes and which trials were retried. One harness could not see drawings required by some tasks. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-04-rss-evaluating-agents-on-the-hub-a-benchmark-run-with-no-machine-of-your-o.md)
+
+Entities: Harbor and Hugging Face Jobs (projects), benchmark provenance (concept).
+
+Evidence limit: Community runs, with private traces and different task revisions. Some costs were estimated and image bases could change. The table cannot isolate a model-only ranking.

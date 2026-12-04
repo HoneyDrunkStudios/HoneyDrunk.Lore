@@ -1362,6 +1362,7 @@ project: GitHub Actions; concept: Actions event policy; concept: evaluate mode; 
 ### Claims and evidence
 
 - The November 2 official notice reschedules default public-repository pull_request_target blocking from November 2 to December 2, 2026, unless an applicable Actions event policy allows it. Private/internal repositories and GitHub Enterprise Server are excluded; affected offerings are Free, Team, and Enterprise Cloud. confidence: 1 source, last-confirmed 2026-11-05 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-05-rss-pull-request-target-blocked-by-default-december-2.md)
+  - superseded-by: [[github-actions-platform-operations#December enforcement notice for privileged PR workflows]] · 2026-12-04T15:44:35-05:00 · The scheduled date stands. GitHub’s December 2 notice updates the status from scheduled to enforcement beginning in affected public repositories.
 - The notice schedules brownouts on November 9 and November 16, 16:00-18:00 UTC. Blocked attempts create failed annotated runs without executing workflows; outside these windows the rule returns to evaluate mode until permanent enforcement. These remain announced dates, not observed local policy behavior. confidence: 1 source, last-confirmed 2026-11-05 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-05-rss-pull-request-target-blocked-by-default-december-2.md)
 - Insights exposes would-be blocked runs. A workflow-scoped allow policy can preserve selected triggers but does not make untrusted code safe: the base-context trigger can expose repository secrets. confidence: 1 source, last-confirmed 2026-11-05 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-11-05-rss-pull-request-target-blocked-by-default-december-2.md)
 
@@ -1634,3 +1635,19 @@ Account growth depends-on effective per-account limits; detection uses warnings 
 ### Decision and quality notes
 
 Dated future policy announcement, no account or member operation performed. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which owned-account inventory records effective custom limits and verifies warning/audit behavior before a migration or bulk onboarding? See [[indexes/gaps]].
+
+## December enforcement notice for privileged PR workflows
+
+GitHub’s December 2 notice says default blocking of `pull_request_target` begins that day in affected public repositories unless an applicable event policy allows it. The notice excludes private and internal repositories. Repository-specific confirmation depends on policy configuration and blocked-run evidence in Policy insights. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-03-rss-pull-request-target-enforcement-begins-december-2.md)
+
+Entities: GitHub Actions (project), event policy and Policy insights (concepts).
+
+Evidence limit: The November schedule and December notice come from the same provider. The notice establishes the announced start, while enforcement in a particular repository needs its own evidence.
+
+## What the GitHub coverage target measures
+
+GitHub’s preview builds a default-branch line coverage view from uploaded Cobertura reports. It counts overlapping lines once across reports and refreshes history daily. The displayed target gives maintainers a reference point. Merge enforcement depends on a separate check. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-04-rss-repository-code-coverage-view-is-now-in-public-preview.md)
+
+Entities: GitHub Code Quality (project), line coverage (concept).
+
+Evidence limit: The preview announcement covers Team and Enterprise Cloud, including data residency. Coverage measures execution of reported lines and says little about assertion quality.

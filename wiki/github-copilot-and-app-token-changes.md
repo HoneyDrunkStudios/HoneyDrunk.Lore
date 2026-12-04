@@ -582,3 +582,29 @@ OAuth redirect handling depends-on allowed registered callback URIs. See [[ai-ag
 ### Decision and quality notes
 
 First-party dated announcement; no OAuth registration or application setting changed. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which owned application inventory and synthetic OAuth flow verify fragment-free registered/request callbacks and intended post-login client navigation? See [[indexes/gaps]].
+
+## Interpreting historical zeros in GitHub AI usage
+
+GitHub reports that enterprise, organization and user usage items expose model-level input, output, image and cache counts under existing access permissions. These are raw units before prices or discounts. Interpreting zero depends on the capture window, generally beginning December 1, 2026, with partial earlier data for some early-access accounts. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-03-rss-per-model-token-breakdown-in-the-ai-usage-rest-api.md)
+
+Entities: GitHub AI usage REST API (project), raw token counts (concept).
+
+Evidence limit: Provider field definitions. A pre-capture zero cannot establish zero usage. GitHub directs readers to the downloadable usage report for earlier detail.
+
+## What preview dependency reviews cover
+
+GitHub’s opt-in preview checks added or updated dependencies against reviewed advisories and a built-in license list. It omits low-severity advisories and packages lacking license metadata. Repository settings override the organization default. Enforcing a custom license policy depends on a separate control. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-04-rss-copilot-code-review-dependency-vulnerability-and-license-compliance-sc.md)
+
+Entities: GitHub Copilot code review (project), license policy (concept).
+
+Evidence limit: The built-in list cannot attest to enterprise policy compliance. The preview uses additional AI credits.
+
+## Organization identity for Copilot SDK services
+
+GitHub announced GA for service-to-service Copilot SDK requests that use short-lived GitHub App installation tokens. Usage is attributed to the installation organization and follows its model policies, budgets and spending controls. Owners can identify app usage in CSV reports and suspend or uninstall the app. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-04-rss-github-copilot-server-to-server-authentication-is-now-generally-availa.md)
+
+Entities: GitHub Copilot SDK and GitHub Apps (projects), installation identity (concept).
+
+Evidence limit: The earlier public preview is identified in the GA notice. The notice reports that existing preview setups require no change.
+
+October status: public preview. superseded-by: [[github-copilot-and-app-token-changes#Organization identity for Copilot SDK services]] · 2026-12-04T15:47:09-05:00 · The December 3 provider notice announces general availability for this SDK authentication flow.

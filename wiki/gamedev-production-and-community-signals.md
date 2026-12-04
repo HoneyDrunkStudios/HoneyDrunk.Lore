@@ -847,3 +847,11 @@ Emergent encounters depend-on simulation interactions and playtests; platform pe
 ### Decision and quality notes
 
 Publisher interview, no build, platform release or frame-time capture independently verified. Professional attribution retained; personal profiles omitted. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which reproducible encounter replay measures AI/physics CPU, GPU frame time, memory and input latency separately from generated display frames? See [[indexes/gaps]].
+
+## Xbox onboarding and private playtests
+
+Xbox reports removing up-front concept approval and allowing ID@Xbox participants to activate retail consoles as devkits. Its private Playtest route supports up to 10,000 players without certification or a full Store page. Public release still depends on identity, legal, safety and release-certification checks. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-03-web-making-it-easier-to-build-and-ship-games-on-xbox.md)
+
+Entities: ID@Xbox and Xbox Playtest (projects), release certification (concept).
+
+Evidence limit: Platform announcement. The CLI is described as a public preview. Studio enrollment, hardware setup and release acceptance require separate evidence.

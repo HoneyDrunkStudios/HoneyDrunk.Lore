@@ -1171,3 +1171,19 @@ Current count observation depends-on collection cadence; storage cost depends-on
 ### Decision and quality notes
 
 Official archived guide; no exporter, dashboard or runtime configuration changed. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which runtime/collector fixture verifies observable callbacks, zero-count removal, missed short-lived activity and backend series retention? See [[indexes/gaps]].
+
+## Collector refusals can be invisible in export metrics
+
+In New Relic’s gateway experiment, memory pressure caused the receiver to refuse incoming spans while export failures and queue drops stayed at zero. Refused spans can back up at senders and be lost if retry buffers fill. Diagnosing loss depends on correlating receiver refusals with limiter activity and sender outcomes. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-03-rss-find-and-fix-hidden-data-loss-in-your-opentelemetry-collector.md)
+
+Entities: OpenTelemetry Collector (project), memory limiter and receiver refusals (concepts).
+
+Evidence limit: A vendor lab demonstrates a failure mode. A refusal count alone cannot establish how many spans senders ultimately discarded.
+
+## Attributing traces and Kubernetes events to workloads
+
+OpenChoreo uses pod metadata to associate application spans with a project, component and environment. Kubernetes events refer to several kinds of objects, so its event pipeline uses a separate collector and enrichment processor before persisting them. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-04-rss-opentelemetry-powered-distributed-tracing-and-kubernetes-events-in-ope.md)
+
+Entities: OpenChoreo and OpenTelemetry Collector (projects), workload attribution (concept).
+
+Evidence limit: The packaged module initially prints enriched events to a debug exporter. Historical lookup depends on configuring a durable backend, attribution metadata and collector uptime.

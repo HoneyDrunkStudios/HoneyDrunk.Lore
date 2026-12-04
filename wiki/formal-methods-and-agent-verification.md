@@ -38,3 +38,11 @@ Jane Street's formal-methods essay is a strong practice signal that agentic codi
 ## Confidence and quality notes
 - Quality posture: strong practice signal from a serious engineering organization, but it is a strategic essay and recruiting signal, not a controlled benchmark.
 - Privacy filter: no private data present.
+
+## What a green model check established in two codebases
+
+In one engineering report, agents used TLA+ with TLC for state transitions and Lean 4 for arithmetic properties. The author reproduced a double-count after an account merge in application code. Subsequent changes made sibling models stale. Confidence in a green result depends on matching the model to the code revision and showing the model detects a deliberate fault. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-03-rss-i-had-my-coding-agents-write-formal-proofs-and-they-actually-found-bug.md)
+
+Entities: TLC and Lean 4 (projects), bounded model checking and model drift (concepts).
+
+Evidence limit: First-person case report. Two early models had bounds too tight to detect deliberate faults. Long-term maintenance cost remains unknown.

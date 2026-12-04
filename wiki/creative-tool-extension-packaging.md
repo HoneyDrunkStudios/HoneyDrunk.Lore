@@ -118,3 +118,11 @@ Single authored source; source-specific claims remain provisional. Related repor
 ## Historical packaging and current migration policy
 
 The original 2019 CEP/MXI material remains a historical packaging-pattern reference, as already qualified above. Adobe's September 24, 2026 migration policy supplies the newer host-specific development direction; it does not contradict historic package mechanics. No prior claim requires supersession. Follow [[creative-tool-extension-packaging#2026-10-04: CEP retirement has distinct host milestones]] for the captured policy and its future milestones.
+
+## Solid modeling to a Blender mesh
+
+The author describes a dedicated Blender workspace that uses sketches and solid-modeling operations for hard-surface design and then retopologizes the finished solid for mesh workflows. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-04-rss-making-solidia-a-solid-modeling-blender-add-on-for-hard-surface-design.md)
+
+Entities: NKZ Solidia and Blender (projects), solid-to-mesh conversion (concept).
+
+Evidence limit: An early-access product account. Clean quad output on complex geometry and shading after export require representative assets.

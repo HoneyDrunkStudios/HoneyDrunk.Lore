@@ -207,3 +207,11 @@ Load time depends-on measured work and resource lifetime; proxy geometry superse
 ### Decision and quality notes
 
 Single-PC runs with changing baselines; the source treats sub-half-second changes as noisy and leaves a Windows/Linux gap unexplained. Do not add the individual timings as if from one controlled run, generalize a 13x gain, or turn this Godot 4 account into an engine release-status update. Verify visual and placement tolerances alongside speed. Source-specific claims remain provisional; derived queries and repeated announcements add no independent support. Open question: Which repeatable cold/warm target-device loads verify frame responsiveness, proxy-mask tolerance, worker ownership, preload release timing and the unexplained Windows/Linux difference? See [[indexes/gaps]].
+
+## Status of the W4 console middleware donation
+
+The Foundation reports receiving W4’s console porting technology and taking over maintenance. Access depends on authorization from the console manufacturer. It plans a 2027 rollout, with PS5 and Xbox Series support anticipated and Switch support still being pursued. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-04-rss-godot-foundation-receives-donation-of-console-porting-technology-from.md)
+
+Entities: Godot console porting middleware (project), console export templates and manufacturer authorization (concepts).
+
+Evidence limit: The ownership transfer is announced. The capture supplies no shipped template, access grant or platform certification.

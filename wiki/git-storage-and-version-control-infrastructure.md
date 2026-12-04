@@ -110,3 +110,13 @@ First-party engineering account published October 21. Architecture evidence is u
 The Cursor Continuity, Anthropic Scion, and GitHub Spokes accounts strengthen the architectural rationale for separating durable repository state from cache/serving work and narrowing coordination to the state that requires ordering. This is a compiler inference across different systems, not a shared implementation or replicated performance result. confidence: 3 sources, last-confirmed 2026-10-28; moderate support for the design pattern, provisional for transfer to HoneyDrunk. [Cursor capture](../raw/2026-08-21-rss-tldr-ai-git-at-any-scale-27-minute-read.md), [Anthropic capture](../raw/2026-10-21-rss-redesigning-source-control-at-anthropic.md), [GitHub capture](../raw/2026-10-28-rss-the-bridge-to-agent-scale-git-infrastructure.md).
 
 Each account retains its own acknowledgement, read-freshness, failure, and migration boundaries. Different publishers provide broader design evidence, not three confirmations of any one throughput number. No source-control migration is selected by this synthesis.
+
+## Live repository migration and cutover scope
+
+Microsoft’s GA release syncs Azure Repos to GitHub Enterprise Cloud with data residency during development. After initial sync the team initiates the final cutover. The tool supports LFS objects and can rewire existing pipelines, while pipeline definitions and work items remain outside the migration. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-04-rss-enterprise-live-migrations-is-now-generally-available.md)
+
+Entities: Azure DevOps Enterprise Live Migrations (project), cutover (concept).
+
+Evidence limit: The announcement excludes standard GitHub Enterprise Cloud. A successful repository sync alone says nothing about builds or deployments after cutover.
+
+Preview behavior: customers scheduled a future cutover and processing could start later. superseded-by: [[git-storage-and-version-control-infrastructure#Live repository migration and cutover scope]] · 2026-12-04T15:47:09-05:00 · The GA announcement removes scheduled cutovers and allows customer initiation after initial sync.

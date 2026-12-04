@@ -2344,3 +2344,19 @@ Identity binding depends-on the explicit credential/proxy path; voice protocol s
 ### Decision and quality notes
 
 First-party roundup labels the .NET identity paragraph under Azure Core 1.64.0 despite discussing Azure.Identity APIs. Exact owning package/version must be checked before implementation; do not infer it from that heading. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which pinned SDK/AKS fixture verifies proxy identity scope, certificate rotation, excluded default chains and voice protocol constraints without sensitive transcripts? See [[indexes/gaps]].
+
+## Which App Service setting changes interrupt a Linux deployment
+
+Microsoft reports that Kudu can defer a recycle for up to 40 minutes when a setting unrelated to a build changes during deployment. Build-critical settings still trigger an immediate recycle. A build that uses custom settings depends on identifying those settings as critical. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-03-rss-deploy-faster-fix-faster-six-months-of-developer-experience-wins-on-az.md)
+
+Entities: Azure App Service and Kudu (projects), deferred recycle (concept).
+
+Evidence limit: Provider guidance for App Service on Linux. The same roundup labels the startup-log CLI commands as preview and limits initial FastAPI autodetection to Python 3.14 and later.
+
+## Container Apps affinity during replica loss
+
+Azure Container Apps uses an HTTP cookie for sticky routing. Affinity depends on HTTP ingress and single-revision mode. If the selected replica disappears, subsequent requests can reach another replica. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-04-web-session-affinity-in-azure-container-apps.md)
+
+Entities: Azure Container Apps (project), session affinity (concept).
+
+Evidence limit: Routing affinity provides no persistence guarantee for replica-local session state.

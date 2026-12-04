@@ -3319,3 +3319,11 @@ Batch publication depends-on exact approved plan identity; safe installation dep
 ### Decision and quality notes
 
 First-party changelog; no package published. The similarly named NuGet group-promotion mechanism has its own contract. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which synthetic multi-package release verifies exact plan/version binding, changed-plan rejection, partial failure and sibling dependency availability? See [[indexes/gaps]].
+
+## What an empty npm audit can miss
+
+A practitioner reports that the default audit of a fresh Next.js project omitted dependencies shipped inside the framework’s compiled distribution. The article distinguishes bundled code outside the audit inventory from scaffolding tools that merely suppress install-time output. An explicit project audit can recover visibility in the latter case. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-03-rss-your-tools-are-hiding-npm-audits-from-you.md)
+
+Entities: npm and Next.js (projects), bundled dependency visibility (concept).
+
+Evidence limit: A version-specific observation about inventory coverage. Advisory counts alone cannot establish runtime reachability or rank ecosystems by security.

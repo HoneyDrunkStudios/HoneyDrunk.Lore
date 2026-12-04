@@ -261,3 +261,11 @@ Authoritative ticks use server-owned state; simultaneous collisions depend-on im
 ### Decision and quality notes
 
 Static analysis of an abbreviated devlog excerpt, not the deployed server. No gameplay/security execution. Flagged collision-order and food fallback assumptions; unrestricted anti-cheat wording is not accepted as a security guarantee. Source-specific claims remain provisional; repeated captures and derived queries add no independent support. Open question: Which tick tests verify symmetric head swaps and body deaths, vacating/growing tails, full-board food exhaustion, invalid player input, timer drift and recovery after dropped snapshots? See [[indexes/gaps]].
+
+## Two-character simulation across play modes
+
+The Greak 2 team describes a shared character simulation for solo, local co-op and online play. Online play uses Photon Fusion with state authority on the host, player-specific input authority and client prediction. Interaction state is stored in simulation variables so it can be rolled back. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-04-rss-designing-greak-2-alliance-of-the-storms-for-solo-local-and-online-co.md)
+
+Entities: Greak 2 and Photon Fusion (projects), state authority and input authority (concepts).
+
+Evidence limit: Developer account for a particular two-character game. Target-device performance and acceptable latency depend on the scene and workload.

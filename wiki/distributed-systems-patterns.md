@@ -873,3 +873,21 @@ Read performance uses immutable version keys and access-oriented representation;
 ### Decision and quality notes
 
 First-party benchmark and implementation report; binary-reader maintenance and validation costs remain. No generic 200x application improvement inferred. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which differential/corruption/load suite verifies schema round trips, Unicode, format versions, bounded buffers, lost notifications, build failures and cold/warm end-to-end cost? See [[indexes/gaps]].
+
+## Cosmos DB outbox delivery boundaries
+
+The Microsoft example uses a transactional batch to commit business state and its event in the same logical partition. A change-feed worker publishes to Service Bus with a stable event ID. A replay after the broker’s deduplication window can deliver a duplicate. Recovery depends on idempotent consumers and an event TTL that covers the outage plus backlog drain time. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-03-web-implement-the-transactional-outbox-pattern-by-using-azure-cosmos-db.md)
+
+Entities: Azure Cosmos DB and Azure Service Bus (projects), outbox and idempotent consumer (concepts).
+
+Evidence limit: Microsoft documents at-least-once relay, ordering within a logical partition and possible loss if an unpublished event expires. The sample also identifies multithreading limitations.
+
+Earlier framing in this capture: “guaranteed delivery of events.” superseded-by: [[distributed-systems-patterns#Cosmos DB outbox delivery boundaries]] · 2026-12-04T15:44:35-05:00 · The same guide documents loss on TTL expiry and duplicates after the broker window. The atomic guarantee applies to the database write. Relay and consumer guarantees depend on retention and replay handling.
+
+## Where a streaming connector keeps its recovery position
+
+Zalando’s operator reconciles stream declarations while connector pods handle events. Recovery uses the source’s checkpoint and retained log. A publish followed by a failed cursor commit can replay a batch. An outage longer than DynamoDB Streams retention can lose intermediate mutations even if a table scan restores current state. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-04-rss-declarative-event-streaming-on-kubernetes-at-a-billion-events-a-day.md)
+
+Entities: Fabric Event Stream and Kubernetes (projects), source checkpoint (concept).
+
+Evidence limit: One operator’s production account. Its billion-events-per-day figure describes its fleet and workload.

@@ -122,3 +122,11 @@ Crypto integration depends-on algorithm/suite support, platform and protocol com
 ### Decision and quality notes
 
 Official RC2 documentation, not a crypto review or production recommendation. No diagnostic suppression, key generation or crypto migration was performed. The same document is not independent corroboration. Source-specific claims remain provisional; repeated reports and derived queries add no independent support.
+
+## Docker hybrid key exchange by endpoint
+
+Docker reports hybrid key exchange on Hub web and sign-in connections when the client supports it. At capture time, image pulls from Docker Hub and the cloud scheduling service still lacked it. Image-signature verification uses separate keys with a planned migration. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-04-rss-docker-and-the-move-to-post-quantum-cryptography.md)
+
+Entities: Docker Hub and Docker Hardened Images (projects), hybrid key exchange and artifact signing (concepts).
+
+Evidence limit: The early-2027 coverage goal is prospective. TLS negotiation depends on both peers and on the particular image and cryptographic provider.

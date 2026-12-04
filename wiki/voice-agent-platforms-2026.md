@@ -47,6 +47,7 @@ The May 2026 OpenAI voice-agent signal is that real-time speech agents are movin
 - EVA-Bench Data 2.0 is a voice-agent evaluation dataset with 213 scenarios across Airline CSM, ITSM, and Healthcare HRSD, designed around voice-first enterprise workflows, realistic tool schemas, authentication, adversarial calls, unsatisfiable goals, and reproducibility. confidence: 1 ServiceNow-AI benchmark source, last-confirmed 2026-06-07. [source: raw/2026-06-07-web-eva-bench-data-2-0-3-domains-121-tools-213-scenarios.md]
 - EVA-Bench's generation/validation process uses jointly generated user goals, initial scenario databases, expected final database states, structural validation, LLM consistency checks, trace verification, manual review, and frontier-model solvability checks. confidence: 1 benchmark source, last-confirmed 2026-06-07. [source: raw/2026-06-07-web-eva-bench-data-2-0-3-domains-121-tools-213-scenarios.md]
 - The EVA-Bench source says multilingual support is being added by localizing conversation language, names, emails, phone numbers, locations, metrics, and judges rather than translating English-only evals mechanically. confidence: 1 benchmark source, last-confirmed 2026-06-07. [source: raw/2026-06-07-web-eva-bench-data-2-0-3-domains-121-tools-213-scenarios.md]
+  - superseded-by: [[voice-agent-platforms-2026#EVA multilingual release]] · 2026-12-04T15:44:35-05:00 · The benchmark authors now report the release. The earlier description records its development.
 
 ### Typed entities
 - benchmark/dataset: EVA-Bench Data 2.0
@@ -187,3 +188,19 @@ Conversational responsiveness uses non-blocking execution; delivery depends-on s
 ### Decision and quality notes
 
 Official demo/tutorial with synthetic progress/results and image-only summary tables. Never-goes-silent wording is bounded by the explicit no-initial-ack case and network/model failures. No live audio/device/provider session was tested; sample figures and demo endpoint identifiers are omitted. Source-specific claims remain provisional; repeated reports and derived queries add no independent support. Open question: Which live voice tests cover first acknowledgement, duplicate calls, barge-in versus cancellation, connection cleanup, stale results, scheduling modes, and network failure on real audio targets? See [[indexes/gaps]].
+
+## EVA multilingual release
+
+The EVA team reports releasing all 213 enterprise scenarios in nine languages including English. Each localized scenario uses aligned caller data, tool records and expected outcomes. Across six tested systems, no system passed the accuracy check in all nine languages on more than 12% of the common scenarios. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-03-rss-eva-bench-goes-multilingual-what-english-scores-don-t-tell-you.md)
+
+Entities: EVA-Multilingual (project), localized voice evaluation (concept).
+
+Evidence limit: Simulated callers, English-derived scenarios and language-aware model judges limit transfer. English had three trials per scenario and the other languages one. A mean across languages answers a different question from requiring success in every language.
+
+## Exact values in speech recognition
+
+Voice Code Bench uses 300 human-recorded English workplace clips with 1,482 annotated values. Whisper large-v3 and Parakeet TDT 0.6B v3 both scored near 10% word error rate, yet their Critical Token Entity Match scores were 87.31% and 78.81%, respectively. Its pinned model judge credits values recoverable from the transcript, including unambiguous spoken spellings. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-03-rss-voice-code-bench-joins-the-open-asr-leaderboard.md)
+
+Entities: Voice Code Bench and Open ASR Leaderboard (projects), Critical Token Entity Match (concept).
+
+Evidence limit: A benchmark-specific 8.50 percentage-point difference. This measures short-form transcription. End-to-end action success and performance in other languages require separate evidence.

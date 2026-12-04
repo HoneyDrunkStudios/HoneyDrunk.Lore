@@ -416,3 +416,13 @@ Information aggregation uses messaging and shared-policy training; a cooperation
 ### Decision and quality notes
 
 Educational experiment with small held-out sample and differing training recipes. No paid job launched. Related swarm incidents and mathematical results are secondary framing, not independently verified support for cooperation gains. Source-specific claims remain provisional; repeated reports, recaptures and derived queries add no independent support. Open question: Which repeated-seed, equal-information task compares communicating teams, independent attempts and one agent at matched total tokens, latency and held-out quality? See [[indexes/gaps]].
+
+## When a handoff earns its cost
+
+The essay proposes starting with one agent and measuring where work loses context or needs independent authority. A separate verifier can use different evidence or permissions. The case for splitting work depends on verified lead time, rework, review effort and cost. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-03-rss-your-agent-team-is-not-an-org-chart.md)
+
+Entities: agent handoff and authority boundary (concepts), topology selection (decision).
+
+Evidence limit: A design argument. It provides no controlled estimate of the advantage of any topology.
+
+Three independently authored accounts favor testing a single-agent baseline and adding workers when an observable context, permission or parallelism constraint warrants the extra coordination. This strengthens the design heuristic. Relative cost and task accuracy still need measurement. confidence: 3 sources, last-confirmed 2026-12-04. [2026-05-12-rss-system-design-newsletter-multi-agent-architectures-clearly-explained.md](../raw/2026-05-12-rss-system-design-newsletter-multi-agent-architectures-clearly-explained.md), [2026-05-30-web-microsoft-learn-ai-agent-orchestration-patterns.md](../raw/2026-05-30-web-microsoft-learn-ai-agent-orchestration-patterns.md), [2026-12-03-rss-your-agent-team-is-not-an-org-chart.md](../raw/2026-12-03-rss-your-agent-team-is-not-an-org-chart.md)

@@ -2070,3 +2070,27 @@ Editable scene variation uses procedural asset parameters and USD assembly; reus
 ### Decision and quality notes
 
 Artist workflow report, no HIP/USD files or omitted imagery inspected. Personal profiles and unrelated biography omitted; public professional attribution retained. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which licensed asset/export fixture verifies USD variants, groom conversion, material/scale consistency and render/runtime memory budgets after geometry revisions? See [[indexes/gaps]].
+
+## Two motion passes for a painterly car chase
+
+The artist uses a brush-masked render pass driven by the cars’ movement for foreground streaks, and a separate camera-space pass for the background smear. This lets the compositor adjust the sense of speed while keeping the vehicle silhouettes readable. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-03-rss-breakdown-stylized-high-speed-car-chase-with-yma-painterly-shaders.md)
+
+Entities: YMA Painterly (library), Octane and After Effects (projects), motion passes (concept).
+
+Evidence limit: One artist’s offline shot breakdown. The capture gives no real-time frame budget.
+
+## Screen-space occlusion in high-depth-complexity scenes
+
+Game Developer reports that EVE Frontier uses CORTAO and distinguishes the author’s reference implementation from the studio’s engine-specific version. The technique uses screen-space rays to resolve fine occlusion in scenes such as dense foliage. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-03-rss-devs-can-now-utilize-the-high-end-ambient-occlusion-technique-seen-in-.md)
+
+Entities: CORTAO and EVE Frontier (projects), screen-space ambient occlusion (concept).
+
+Evidence limit: Interview evidence for the design and adoption. Lower-end GPU performance is the developer’s assessment. The capture supplies no device timings.
+
+## Building directional flow in a mosaic material
+
+The artist uses warped line patterns to carve a direction through an irregular cell pattern. Per-fragment slopes and height variation change the direction of reflections, so the sweeping pattern remains visible without hand-placing individual tiles. confidence: 1 source, last-confirmed 2026-12-04 (archived capture). [Archived source](../raw/2026-12-04-rss-how-to-create-an-iridescent-mosaic-tile-material-in-substance-3d-desig.md)
+
+Entities: Substance 3D Designer (project), fragment orientation (concept).
+
+Evidence limit: One authored material and rendered presentation. Readability depends on the lighting and viewing distance.
