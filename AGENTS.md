@@ -121,7 +121,7 @@ Reference: LLM Wiki v2 — https://gist.github.com/rohitg00/2067ab416f7bbe447c19
 
 ## Conversion note (for future agents)
 
-The flat-file implementation is intentional and temporary. Those repositories currently exist as scaffolds. Only after the required Knowledge and Agents contracts/runtimes are implemented, verified and selected for integration should this future conversion occur:
+The flat-file implementation is intentional and temporary. Knowledge and Agents both have runtime implementations. Only after the required Knowledge and Agents contracts/runtimes are implemented, verified and selected for integration should this future conversion occur:
 
 - Ingest delegates to `IDocumentIngester`
 - Retrieval delegates to `IRetrievalPipeline`
