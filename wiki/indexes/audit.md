@@ -578,3 +578,7 @@ Operator: Codex executing the authorized Honeyclaw workflow. Read and ingested 4
 ## 2026-12-04 daily compile
 
 2026-12-04T15:47:09-05:00 · 30 raw captures, 19 canonical pages updated, 30 questions added. Fifteen sources arrived during validation. The GA notices also preserve the earlier Azure DevOps cutover behavior and GitHub Copilot SDK preview status. Preserved the earlier EVA and GitHub status claims and qualified the outbox delivery guarantee. Three sources support a single-agent baseline when there is no measured reason to split work. The prior 13 queries contributed no new evidence. See the [December 4 receipt](../../output/lore-ingest-last-run.md) in this revision for the source mapping and review.
+
+## 2026-12-07 daily compile
+
+2026-12-07T16:40:30-05:00 · Codex ran the Honeyclaw compile. All 1,757 raw documents already had dated entries. The 13 previously compiled queries supplied no new evidence. Reconciled 67 topic rows and retained 1,283 dated questions. The [December 4 receipt](https://github.com/HoneyDrunkStudios/HoneyDrunk.Lore/blob/5b6fa6d3945cf9142ee0166b259f11b8c523f26d/output/lore-ingest-last-run.md) preserves the preceding batch and its supersession decisions.

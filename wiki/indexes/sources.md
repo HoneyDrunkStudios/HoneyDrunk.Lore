@@ -2,6 +2,10 @@
 
 Auto-maintained by the Ingest and Compile operations. Every file added to `raw/` gets an entry here once it has been ingested.
 
+## Compile coverage: 2026-12-07
+
+All 1,757 raw documents have exactly one dated source entry. No new captures arrived after the December 4 batch.
+
 ## Compile coverage: 2026-12-04
 
 Compiled 30 December 3–4 captures, including 15 that arrived during this pass. All 1,757 raw documents have unique dated entries. The 13 previously reviewed queries have the same contents and canonical coverage as on December 2.

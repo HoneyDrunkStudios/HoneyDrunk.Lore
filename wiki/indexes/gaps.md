@@ -2,6 +2,10 @@
 
 Questions the wiki cannot currently answer. Populated by the Query operation when synthesis falls short, and by the Lint operation when entities are referenced but lack a backing page.
 
+## Compile status: 2026-12-07
+
+Retained 1,283 dated evidence questions. This pass added and closed zero questions.
+
 ## Compile status: 2026-12-04
 
 Added 30 evidence questions and retained 1,253 earlier questions (1,283 total). No local acceptance question closed. For the current status of the September public workflow enforcement deadline, see [[github-actions-platform-operations#December enforcement notice for privileged PR workflows]].
