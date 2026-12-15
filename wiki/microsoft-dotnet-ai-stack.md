@@ -1322,3 +1322,21 @@ Duplicate suppression depends-on retained completion evidence; context eviction 
 ### Decision and quality notes
 
 First-party design description consistent with earlier GA roundups, not independent verification. No package/runtime or task hub changed; sample approval text is not proof of authenticated approval events. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which fault/upgrade suite verifies lost acknowledgements, result expiry, entity deletion, protected-state exhaustion, external-session storage and v1/v2 queue isolation? See [[indexes/gaps]].
+
+## Who can see a semantic search hit
+
+The Jellyfin sample uses one query vector to search item metadata and page chunks. It keeps the strongest hit per item. The service can return a page and snippet without knowing the caller. The plugin asks Jellyfin to resolve each ID as the current user before showing it, and the Jellyfin result opens the book at item level. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-07-rss-add-semantic-search-to-jellyfin-with-the-net-ai-stack.md)
+
+Entities: Jellyfin 12 (project), Qdrant (project), page provenance (concept).
+
+Keep the service behind a trusted boundary. A page reference helps trace a hit but confers no access rights.
+
+## When a model scales down before becoming ready
+
+Microsoft’s sample uses separate vLLM servers for chat and vision on a GPU and embeddings on a CPU. In Azure Container Apps, a five-minute idle cooldown expired during model startup. The cooldown runs from the last request, so a longer startup probe alone could not keep the replica alive. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-15-rss-dotnet-vllm-aspire.md)
+
+Entities: vLLM and Aspire (projects), Microsoft.Extensions.AI (library), startup probe (concept).
+
+Compare cold-start duration with cooldown and client retry budgets before choosing a minimum replica count. The sample’s 15-minute setting can still expire during a slow download.
+
+The preview API and two samples use DocumentExtractionClient to separate PDF reading from downstream ingestion. Jellyfin routes sparse pages to vision, while the vLLM sample renders each page. The shared abstraction permits both strategies. It supplies no common accuracy or latency guarantee. confidence: 3 sources, last-confirmed 2026-12-15 (Microsoft publications, related examples). [Preview](../raw/2026-11-24-rss-introducing-documentextractionclient-preview-extract-documents-in-net.md) · [Jellyfin](../raw/2026-12-07-rss-add-semantic-search-to-jellyfin-with-the-net-ai-stack.md) · [vLLM](../raw/2026-12-15-rss-dotnet-vllm-aspire.md)

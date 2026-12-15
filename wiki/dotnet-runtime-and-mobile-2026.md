@@ -1918,3 +1918,21 @@ Microsoft documents that in .NET 11 an ignored file load failure no longer cause
 Entities: FileConfigurationProvider (library), reload token (concept).
 
 Evidence limit: This concerns an ignored load exception in the file provider. It does not establish timing or ordering across other providers.
+
+## Which SDK runs dnx
+
+Microsoft lists SDK 10.0.302, 10.0.400 and .NET 11 for a script change. The `dnx` and `dnx.cmd` launchers use the SDK list to select the newest installed SDK directly. Explicit `dotnet dnx` still uses the muxer and the working directory’s `global.json` selection. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-07-web-dnx-scripts-bypass-global-json-sdk-selection.md)
+
+Entities: .NET SDK (project), global.json (file), SDK selection (concept).
+
+Record the entry point as well as the repository pin when reproducing a tool failure. See [[microsoft-dotnet-ai-stack]].
+
+## December servicing beyond the shared framework
+
+Microsoft’s December 8 bulletin lists 10.0.16 and 11.0.1. It calls for explicit updates to Microsoft.AspNetCore.Grpc.JsonTranscoding, System.Security.Cryptography.Cose and System.Net.Http.WinHttpHandler followed by a rebuild and redeployment. The bulletin lists the NuGet client issue for the .NET 10 SDK only. Remediation of the three libraries depends on updating the application packages. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-15-rss-dotnet-december-2026-servicing.md)
+
+Entities: .NET 10 and 11 (projects), NuGet (project), package servicing (concept).
+
+Check resolved package versions alongside runtime and build image inventories. The bulletin cannot establish deployment status.
+
+Three Microsoft publications place the end of .NET 8 and 9 support on November 10, 2026. The December bulletin confirms that servicing ended. This strengthens the lifecycle date only. confidence: 3 sources, last-confirmed 2026-12-15 (one publisher). [July notice](../raw/2026-07-04-web-net-8-and-net-9-will-reach-end-of-support-on-november-10-2026-net-blog.md) · [November release](../raw/2026-11-11-rss-announcing-net-11.md) · [December bulletin](../raw/2026-12-15-rss-dotnet-december-2026-servicing.md)

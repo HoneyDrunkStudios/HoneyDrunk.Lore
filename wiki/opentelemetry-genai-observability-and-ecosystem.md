@@ -525,6 +525,7 @@ project: OpenTelemetry; project: OpenTelemetry Injector; concept: Linux host pac
 
 - The July 23 project article describes a metapackage installing the Injector and Java, .NET, Node.js, and Python auto-instrumentation. Configuration selects export destinations, and target processes must restart. A local Collector remains a separate installation in this capture. confidence: 1 source, last-confirmed 2026-09-22 (archived licensed full text reviewed; no live refresh). [captured source](../raw/2026-09-20-rss-opentelemetry-linux-host-packaging.md)
 - The article explicitly says its GitHub Pages repository is not intended for production and packages are not yet signed. Collector integration, more languages, and eBPF coverage are future work in that publication; the installation snippets disable repository signature checks. confidence: 1 source, last-confirmed 2026-09-22 (archived licensed full text reviewed; no live refresh). [captured source](../raw/2026-09-20-rss-opentelemetry-linux-host-packaging.md)
+  - superseded-by: [[opentelemetry-genai-observability-and-ecosystem#Signed Linux repositories and injector activation]] · 2026-12-15T09:16:30-05:00 · The December 8 project notice retires the old repositories and documents signed replacements. The metapackage still omits the Collector.
 
 ### Explicit relationships
 
@@ -1187,3 +1188,11 @@ OpenChoreo uses pod metadata to associate application spans with a project, comp
 Entities: OpenChoreo and OpenTelemetry Collector (projects), workload attribution (concept).
 
 Evidence limit: The packaged module initially prints enriched events to a debug exporter. Historical lookup depends on configuring a durable backend, attribution metadata and collector uptime.
+
+## Signed Linux repositories and injector activation
+
+OpenTelemetry’s December 8 notice reports that Open Build Service builds and signs the project’s Linux packages and that packages.opentelemetry.io supersedes the retired GitHub Pages repositories. APT and DNF verify signatures. Individual language packages only suggest the injector, and the metapackage omits the Collector. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-15-rss-opentelemetry-signed-linux-packages.md)
+
+Entities: OpenTelemetry and Open Build Service (projects), package verification (concept).
+
+Check repository trust, process activation after restart and delivery to the intended receiver separately. A signed package alone cannot attest to an exported trace.

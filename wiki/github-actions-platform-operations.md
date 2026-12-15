@@ -1651,3 +1651,11 @@ GitHub’s preview builds a default-branch line coverage view from uploaded Cobe
 Entities: GitHub Code Quality (project), line coverage (concept).
 
 Evidence limit: The preview announcement covers Team and Enterprise Cloud, including data residency. Coverage measures execution of reported lines and says little about assertion quality.
+
+## Direct npm publishing and the proposed expiry date
+
+GitHub reports a February 28, 2027 target for expiring bypass-2FA granular tokens with direct publishing access. It describes trusted publishing for direct CI releases and a new bypass-2FA token for staged releases, where publication depends on maintainer approval with 2FA. Direct publishing with 2FA remains available. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-15-rss-github-npm-bypass-2fa-publishing.md)
+
+Entities: npm (project), trusted publishing and staged publishing (concepts).
+
+The date is a target. Check the actual grant and release path before inferring a workflow will stop.

@@ -2655,3 +2655,35 @@ Coverage estimation uses sensor ray models and populated geometry; deployment co
 ### Decision and quality notes
 
 Vendor guest report; the broad real-time platform introduction must not be read as real-time motion simulation in SHIFT. No people/site data copied or physical deployment validated. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which calibrated sensor/site fixture compares static occlusion and exported recordings with live data and tests browser/desktop limits separately from dynamic behavior? See [[indexes/gaps]].
+
+## Passing a texture between URP passes
+
+Unity’s 6000.3 example uses a ContextItem to carry a texture handle between passes in one graph. The producer stores the handle, a later pass retrieves it, and Reset clears it to nullHandle. Each pass still declares its attachment. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-07-web-add-a-texture-to-the-frame-data-in-urp.md)
+
+Entities: Unity URP (project), frame data (concept).
+
+The demonstration disables pass culling to keep otherwise unused work visible. Check the real consumer with normal culling enabled.
+
+## When a URP texture can outlive a graph
+
+URP uses the resources declared while recording to schedule execution and remove unused passes. An internal texture belongs to one graph instance. Reuse across cameras or frames requires importing a resource whose lifetime the caller manages. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-07-web-introduction-to-the-render-graph-system-in-urp.md)
+
+Entities: Unity URP (project), resource lifetime (concept).
+
+Passing a handle in frame data does not extend the underlying allocation. Check the owner before retaining any cross-frame state. See [[unity-3d-and-realtime-vfx-patterns#Passing a texture between URP passes]].
+
+## Authoring timed encounters with Timeline
+
+AstralShift replaced a difficult-to-edit spawner list with Timeline tracks for a 12-minute progression before the final boss. Designers move or mute clips and inspect counts and sprites. A custom class in exported builds uses the schedule to manage spawners. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-15-rss-unity-hell-maiden-timeline-roguelite-levels.md)
+
+Entities: Hell Maiden and Unity Timeline (projects), encounter scheduling (concept).
+
+The account describes a custom runtime. Confirm that muted tracks and overlapping events produce the intended schedule in a player build.
+
+## Separating tile reach from light intensity
+
+Vespertales uses a tile flood to find reachable cells, continuous light positions for intensity and sub-tile wall tests for shadows. Using the continuous position fixed visible snapping between tiles. A worker computes a shared light map. The main thread uploads it one frame later. The author measured about 8.5 ms of worker time and 0.23 ms per frame on the main thread. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-15-rss-unity-vespertales-flood-fill-lighting.md)
+
+Entities: Vespertales (project), UniTask (library), flood fill and occlusion (concepts).
+
+The computation moved off the main thread. Test motion lag and total CPU cost before adopting the reported resolution or sampling rate.

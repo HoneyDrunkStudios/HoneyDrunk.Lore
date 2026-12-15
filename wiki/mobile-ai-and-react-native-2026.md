@@ -65,3 +65,11 @@ React Native AI coding support is becoming specialized. Callstack's Apex source 
 
 ### Quality notes
 - Official platform announcement. Some integrations are preview/private-preview and should be checked against current Android docs before implementation.
+
+## Testing visible but disabled controls
+
+The sample’s custom MCP generator uses an approved role, screen, selector and expected state to produce a Maestro flow. A visibility-only check passed with an incorrectly enabled read-only toggle. Asserting disabled state exposed the bug. The generator rejects missing expectations. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-15-rss-infoq-maestro-mcp-mobile-testing.md)
+
+Entities: Maestro (project), MCP (concept), role-based UI assertions (concept).
+
+Try the flow against a deliberately wrong state. Keep internal lifecycle and push handling in process-level tests. The sample’s Android result leaves iOS execution unverified.

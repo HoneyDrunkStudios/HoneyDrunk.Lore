@@ -2036,3 +2036,29 @@ In a hosted benchmark experiment the team retained per-trial artifacts and could
 Entities: Harbor and Hugging Face Jobs (projects), benchmark provenance (concept).
 
 Evidence limit: Community runs, with private traces and different task revisions. Some costs were estimated and image bases could change. The table cannot isolate a model-only ranking.
+
+## Distinguishing heavy use from wasted tokens
+
+Google’s private preview uses a statistical screen followed by model review of selected sessions. In simulated document review, adding the detector raised reported recall from 29% to 76% with no additional false positives among heavy legitimate users. Findings lagged sessions by about two minutes. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-07-rss-catch-token-misuse-with-agent-anomaly-detection.md)
+
+Entities: Agent Anomaly Detection (project), token misuse (concept).
+
+Calibration depends on including high-volume legitimate work. Delayed findings cannot enforce an immediate spending cap.
+
+## Calibrating a judge when failures are rare
+
+Google’s simulated checkout experiment uses human labels to calibrate a judge. One rubric agreed with human labels on 18 of 19 development sessions but missed one of two payment failures. Across three runs on 24 sessions, seven sessions changed verdict with generated checklists and one with fixed checks and voting. The general judge also caught a skipped confirmation outside the tuned checks. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-15-rss-google-tuning-agent-evaluation-metrics.md)
+
+Entities: Gemini Evaluation Service (project), human labels and false negatives (concepts).
+
+Track missed failures and false alarms separately. Reserve unseen scenarios and rerun the same inputs before attributing score changes to an agent fix. Only five sessions were held out for validation.
+
+## Turning an incident into a private regression case
+
+The proposed replay uses a pre-fix environment, a symptom report stripped of the diagnosis and a test of observable behavior. The author recommends checking two valid solutions and a broken control, and excluding later history, tags and reflogs that reveal the patch. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-15-rss-marquardt-postmortems-as-evals.md)
+
+Entities: Harbor (project), incident replay and evaluation leakage (concepts).
+
+Sanitize the fixture and retain only the context needed to reproduce the failure. A small incident set can expose regressions but gives weak evidence for close model rankings.
+
+**Stronger support for testing the grader.** Across a booking simulation, a mobile permission test and an incident replay proposal, the useful check is whether the grader rejects a known failure while accepting valid alternatives. The examples support that design principle. Their scores do not transfer between tasks. confidence: 3 sources, last-confirmed 2026-12-15. [Booking](../raw/2026-12-15-rss-google-tuning-agent-evaluation-metrics.md) · [Maestro](../raw/2026-12-15-rss-infoq-maestro-mcp-mobile-testing.md) · [Incident replay](../raw/2026-12-15-rss-marquardt-postmortems-as-evals.md) See [[mobile-ai-and-react-native-2026#Testing visible but disabled controls]].

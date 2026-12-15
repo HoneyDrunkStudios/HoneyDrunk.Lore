@@ -276,3 +276,11 @@ Microsoft documents that .NET 11 restore uses configured package sources to find
 Entities: NuGet (project), package restore and global packages folder (concepts).
 
 Evidence limit: Compatibility guidance. The examples distinguish a higher version on a feed (NU1603) from no eligible higher version (NU1102).
+
+## Coordinating Linux restores across SDK versions
+
+The compatibility note places the Linux lock directory change at SDK 11.0.200. NuGet moves the default from a per-user scratch path under `/tmp` to `~/.nuget/locks`. Concurrent restores sharing package files can use different locks across that boundary. The `NUGET_SCRATCH` setting overrides both defaults and names the parent of locks. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-07-web-nuget-locks-directory-moved-on-linux.md)
+
+Entities: NuGet (project), shared cache locks (concept).
+
+Coordination depends on all writers resolving the same lock directory. Check the SDK running restore separately from the project target framework.

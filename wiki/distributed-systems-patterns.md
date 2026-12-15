@@ -891,3 +891,27 @@ Zalando’s operator reconciles stream declarations while connector pods handle 
 Entities: Fabric Event Stream and Kubernetes (projects), source checkpoint (concept).
 
 Evidence limit: One operator’s production account. Its billion-events-per-day figure describes its fleet and workload.
+
+## Worker concurrency during dependency failures
+
+InfoQ describes Canva’s worker-local controller. It uses processing outcomes to reduce polling concurrency as processing failures rise and increase it as failures recede. During one reported overload, Canva recorded roughly 1.8 million failed attempts and 22 dead-lettered messages. Attempts, completed messages and dead letters measure different events. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-15-rss-infoq-canva-worker-backpressure.md)
+
+Entities: Canva queue workers (project), backpressure (concept).
+
+This is a follow-up to the [same Canva account](../raw/2026-09-24-rss-queue-worker-local-backpressure-tradeoffs.md). It adds no independent replication. Reducing new work differs from delaying individual retries.
+
+## Identity after gateway TLS termination
+
+Microsoft’s gateway example uses separate TLS connections on each side of the proxy. It calls for backend certificate validation, separate gateway authentication and an explicit choice of caller or workload authorization. Unverified forwarded headers cannot establish identity. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-15-web-azure-gateway-offloading.md)
+
+Entities: Azure Application Gateway (project), delegated identity and TLS (concepts).
+
+Restrict backend access to the intended path. Keep routing that depends on business state in the service and measure the added hop at peak load.
+
+## When a queue passes overload downstream
+
+Microsoft’s queue pattern buffers bursts but warns that scaling consumers solely on backlog can exhaust a downstream resource. Load leveling depends on bounding total consumer throughput. Sustained arrivals above safe processing capacity increase queue depth and delay. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-15-web-azure-queue-based-load-leveling.md)
+
+Entities: Azure Service Bus and Azure Functions (projects), load leveling (concept).
+
+Monitor backlog age alongside dependency errors. Budget retries, handle duplicates idempotently and isolate poison messages. A synchronous caller may need a different design. See [[distributed-systems-patterns#Worker concurrency during dependency failures]] for an example of adaptive concurrency.

@@ -2,6 +2,10 @@
 
 Auto-maintained by the Ingest and Compile operations. Every file added to `raw/` gets an entry here once it has been ingested.
 
+## Compile coverage: 2026-12-15
+
+Compiled 30 captures, 15 each from December 7 and December 15. All 1,787 raw documents have one dated entry each. The 13 previously reviewed query outputs contributed no new evidence.
+
 ## Compile coverage: 2026-12-07
 
 All 1,757 raw documents have exactly one dated source entry. No new captures arrived after the December 4 batch.
@@ -2248,3 +2252,36 @@ Per-source authority is not tracked here; it is judged at contradiction-resoluti
 - [CRC32 validation added when reading ZIP archive entries](../../raw/2026-12-04-web-crc32-validation-added-when-reading-zip-archive-entries.md) - CRC32 mismatch when reading a ZIP entry in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-04
 - [FileConfigurationProvider doesn't raise reload token after ignored load failure](../../raw/2026-12-04-web-fileconfigurationprovider-doesn-t-raise-reload-token-after-ignored-loa.md) - Ignored configuration load failures and notifications in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-04
 - [Session Affinity in Azure Container Apps](../../raw/2026-12-04-web-session-affinity-in-azure-container-apps.md) - Container Apps affinity during replica loss in [[azure-agent-automation-and-identity]]. - ingested 2026-12-04
+
+## 2026-12-15
+
+- [Add semantic search to Jellyfin with the .NET AI stack](../../raw/2026-12-07-rss-add-semantic-search-to-jellyfin-with-the-net-ai-stack.md) - Who can see a semantic search hit in [[microsoft-dotnet-ai-stack]]. - ingested 2026-12-15
+- [Catch token misuse with Agent Anomaly Detection](../../raw/2026-12-07-rss-catch-token-misuse-with-agent-anomaly-detection.md) - Distinguishing heavy use from wasted tokens in [[agent-evaluation-and-benchmarks]]. - ingested 2026-12-15
+- [CodeQL 2.27.5/6 improves precision and updates bundled JDK](../../raw/2026-12-07-rss-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk.md) - Model inputs in CodeQL analysis in [[ai-coding-agent-security]]. - ingested 2026-12-15
+- [Copilot usage metrics API adds user pull request activity](../../raw/2026-12-07-rss-copilot-usage-metrics-api-adds-user-pull-request-activity.md) - How to interpret per-user pull request counts in [[github-copilot-and-app-token-changes]]. - ingested 2026-12-15
+- [How to use Docker Sandboxes with Zed and Claude Code](../../raw/2026-12-07-rss-how-to-use-docker-sandboxes-with-zed-and-claude-code.md) - What the Zed sandbox isolates in [[ai-coding-agent-security]]. - ingested 2026-12-15
+- [New GitHub Apps and OAuth apps require expiring user tokens](../../raw/2026-12-07-rss-new-github-apps-and-oauth-apps-require-expiring-user-tokens.md) - User token expiry for new app registrations in [[github-copilot-and-app-token-changes]]. - ingested 2026-12-15
+- [Progressive Delivery at Scale: Reducing Deployment Risk With Argo Rollouts and Istio](../../raw/2026-12-07-rss-progressive-delivery-at-scale-reducing-deployment-risk-with-argo-rollo.md) - When a canary has enough traffic to judge in [[kubernetes-platform-governance-and-cicd]]. - ingested 2026-12-15
+- [Recreating Hitachi CKP-110 Retro TV & Radio Inspired by Silent Hill Townfall](../../raw/2026-12-07-rss-recreating-hitachi-ckp-110-retro-tv-radio-inspired-by-silent-hill-town.md) - Choosing geometry for a close-up prop in [[technical-art-community-and-talent-signals]]. - ingested 2026-12-15
+- [The art of sending less: reducing mobile API payloads without breaking clients](../../raw/2026-12-07-rss-the-art-of-sending-less-reducing-mobile-api-payloads-without-breaking.md) - Testing a smaller mobile response in [[api-testing-and-verification]]. - ingested 2026-12-15
+- [Add a texture to the frame data in URP](../../raw/2026-12-07-web-add-a-texture-to-the-frame-data-in-urp.md) - Passing a texture between URP passes in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-15
+- [Diagnose and solve problems in Azure Container Apps](../../raw/2026-12-07-web-diagnose-and-solve-problems-in-azure-container-apps.md) - Choosing the scope of Container Apps diagnostics in [[azure-agent-automation-and-identity]]. - ingested 2026-12-15
+- [dnx scripts bypass global.json SDK selection](../../raw/2026-12-07-web-dnx-scripts-bypass-global-json-sdk-selection.md) - Which SDK runs dnx in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-15
+- [Introduction to the render graph system in URP](../../raw/2026-12-07-web-introduction-to-the-render-graph-system-in-urp.md) - When a URP texture can outlive a graph in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-15
+- [NuGet locks directory moved on Linux](../../raw/2026-12-07-web-nuget-locks-directory-moved-on-linux.md) - Coordinating Linux restores across SDK versions in [[dotnet-dependency-security-and-nuget]]. - ingested 2026-12-15
+- [Reliability in Azure Container Apps](../../raw/2026-12-07-web-reliability-in-azure-container-apps.md) - Recovery after a Container Apps zone failure in [[azure-agent-automation-and-identity]]. - ingested 2026-12-15
+- [Breakdown: Turning Real-Life Tokyo Izakaya Alley Into 3D Environment](../../raw/2026-12-15-rss-80lv-tokyo-izakaya-environment.md) - Dressing an alley for two lighting conditions in [[technical-art-community-and-talent-signals]]. - ingested 2026-12-15
+- [.NET and .NET Framework December 2026 servicing updates](../../raw/2026-12-15-rss-dotnet-december-2026-servicing.md) - December servicing beyond the shared framework in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-15
+- [Serve open models with vLLM, .NET, and Aspire](../../raw/2026-12-15-rss-dotnet-vllm-aspire.md) - When a model scales down before becoming ready in [[microsoft-dotnet-ai-stack]]. - ingested 2026-12-15
+- [Programmatic tool calling in GitHub Copilot](../../raw/2026-12-15-rss-github-copilot-programmatic-tool-calling.md) - Permissions during programmatic tool calls in [[github-copilot-and-app-token-changes]]. - ingested 2026-12-15
+- [npm to end direct publishing with bypass-2FA tokens](../../raw/2026-12-15-rss-github-npm-bypass-2fa-publishing.md) - Direct npm publishing and the proposed expiry date in [[github-actions-platform-operations]]. - ingested 2026-12-15
+- [Package firewall now supports Python packages](../../raw/2026-12-15-rss-github-package-firewall-pypi.md) - PyPI coverage in GitHub package firewall in [[ai-coding-agent-security]]. - ingested 2026-12-15
+- [Tuning evaluation metrics to your agent's domain](../../raw/2026-12-15-rss-google-tuning-agent-evaluation-metrics.md) - Calibrating a judge when failures are rare in [[agent-evaluation-and-benchmarks]]. - ingested 2026-12-15
+- [Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload](../../raw/2026-12-15-rss-infoq-canva-worker-backpressure.md) - Worker concurrency during dependency failures in [[distributed-systems-patterns]]. - ingested 2026-12-15
+- [Building a Mobile Testing Automation Framework with Maestro and MCP](../../raw/2026-12-15-rss-infoq-maestro-mcp-mobile-testing.md) - Testing visible but disabled controls in [[mobile-ai-and-react-native-2026]]. - ingested 2026-12-15
+- [Your Postmortems Are Your Best Eval Set](../../raw/2026-12-15-rss-marquardt-postmortems-as-evals.md) - Turning an incident into a private regression case in [[agent-evaluation-and-benchmarks]]. - ingested 2026-12-15
+- [Signed OpenTelemetry packages for Linux, now at packages.opentelemetry.io](../../raw/2026-12-15-rss-opentelemetry-signed-linux-packages.md) - Signed Linux repositories and injector activation in [[opentelemetry-genai-observability-and-ecosystem]]. - ingested 2026-12-15
+- [How Hell Maiden uses Unity’s Timeline for roguelite levels](../../raw/2026-12-15-rss-unity-hell-maiden-timeline-roguelite-levels.md) - Authoring timed encounters with Timeline in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-15
+- [How Vespertales uses custom flood fill lighting in Unity](../../raw/2026-12-15-rss-unity-vespertales-flood-fill-lighting.md) - Separating tile reach from light intensity in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-15
+- [Gateway Offloading pattern](../../raw/2026-12-15-web-azure-gateway-offloading.md) - Identity after gateway TLS termination in [[distributed-systems-patterns]]. - ingested 2026-12-15
+- [Queue-Based Load Leveling pattern](../../raw/2026-12-15-web-azure-queue-based-load-leveling.md) - When a queue passes overload downstream in [[distributed-systems-patterns]]. - ingested 2026-12-15

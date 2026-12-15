@@ -2360,3 +2360,19 @@ Azure Container Apps uses an HTTP cookie for sticky routing. Affinity depends on
 Entities: Azure Container Apps (project), session affinity (concept).
 
 Evidence limit: Routing affinity provides no persistence guarantee for replica-local session state.
+
+## Choosing the scope of Container Apps diagnostics
+
+Microsoft’s diagnostics guide uses app-level detectors for one failing revision, including image pulls, exits and health probes. Shared failures across apps point to environment health, scaler, secret or mount detectors. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-07-web-diagnose-and-solve-problems-in-azure-container-apps.md)
+
+Entities: Azure Container Apps (project), revision comparison (concept).
+
+Compare working and failing revisions against application and system logs before treating a detector suggestion as the cause.
+
+## Recovery after a Container Apps zone failure
+
+Microsoft describes rerouting to healthy replicas after zone loss. In-flight requests may fail, affected jobs abort and replica-local state disappears even with affinity. A returning zone receives replicas through normal scaling and replacement. Healthy replicas need not move immediately. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-07-web-reliability-in-azure-container-apps.md)
+
+Entities: Azure Container Apps (project), zone redundancy and session affinity (concepts).
+
+This revisits the [November reliability guidance](../raw/2026-11-01-web-reliability-in-azure-container-apps.md) from the same publisher. Recovery depends on surviving capacity, resumable work and external state. Region loss requires a separate recovery plan.

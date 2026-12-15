@@ -2719,6 +2719,7 @@ project: GitHub package firewall; library: npm; concept: package cooldown; conce
 
 - GitHub describes an Enterprise Cloud public-preview proxy inspecting metadata and package downloads against configurable cooldown, advisory, and attestation policies. Endpoints or registries must actually send requests through it. confidence: 1 source, last-confirmed 2026-11-01 (archived capture reviewed; no live refresh). [captured source](../raw/2026-10-31-rss-github-package-firewall-in-public-preview.md)
 - The captured preview supports npm only, is free during preview, and anticipates metered GA billing. It is not evidence of NuGet support, a general package-verification guarantee, or a permanent free service. confidence: 1 source, last-confirmed 2026-11-01 (archived capture reviewed; no live refresh). [captured source](../raw/2026-10-31-rss-github-package-firewall-in-public-preview.md)
+  - superseded-by: [[ai-coding-agent-security#PyPI coverage in GitHub package firewall]] · 2026-12-15T09:16:30-05:00 · The December 14 provider announcement explicitly adds PyPI to the preview. The October npm controls still apply.
 
 ### Explicit relationships
 
@@ -3327,3 +3328,27 @@ A practitioner reports that the default audit of a fresh Next.js project omitted
 Entities: npm and Next.js (projects), bundled dependency visibility (concept).
 
 Evidence limit: A version-specific observation about inventory coverage. Advisory counts alone cannot establish runtime reachability or rank ecosystems by security.
+
+## Model inputs in CodeQL analysis
+
+CodeQL 2.27.5 uses separate models to distinguish model-supplied arguments in supported JavaScript, TypeScript and Python MCP handlers under the `ai` threat model from headers and bearer tokens under `remote`. The bundled JDK update belongs to 2.27.6. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-07-rss-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk.md)
+
+Entities: CodeQL (project), MCP (concept), threat model (concept).
+
+Coverage depends on the active model, SDK and engine version. An engine upgrade alone does not establish which inputs a scan examined.
+
+## What the Zed sandbox isolates
+
+In Docker’s macOS example, Zed uses ACP over standard streams to run Claude Code in a microVM with a separate Docker daemon. The project mount still exposes real files for editing. The kit starts with a limited host allowlist, and the example adds destinations for sign-in and image pulls. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-07-rss-how-to-use-docker-sandboxes-with-zed-and-claude-code.md)
+
+Entities: Zed, Claude Code and Docker Sandboxes (projects), ACP (concept).
+
+Review the writable mount and effective network policy separately from daemon isolation. The example used sbx 0.51.0.
+
+## PyPI coverage in GitHub package firewall
+
+GitHub’s December 14 notice supersedes the npm-only scope by extending the Enterprise Cloud public preview to Python packages fetched through the enterprise endpoint. Policy can check advisories, minimum age and attestation downgrades. Enterprise administrators can review exceptions. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-15-rss-github-package-firewall-pypi.md)
+
+Entities: GitHub package firewall and PyPI (projects), registry routing (concept).
+
+Enforcement depends on the actual download path. The notice gives no evidence of NuGet coverage or of local enforcement.

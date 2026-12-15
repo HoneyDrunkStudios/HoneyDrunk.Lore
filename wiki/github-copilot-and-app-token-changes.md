@@ -608,3 +608,27 @@ Entities: GitHub Copilot SDK and GitHub Apps (projects), installation identity (
 Evidence limit: The earlier public preview is identified in the GA notice. The notice reports that existing preview setups require no change.
 
 October status: public preview. superseded-by: [[github-copilot-and-app-token-changes#Organization identity for Copilot SDK services]] · 2026-12-04T15:47:09-05:00 · The December 3 provider notice announces general availability for this SDK authentication flow.
+
+## How to interpret per-user pull request counts
+
+The one-day and 28-day user reports include only Copilot-active days. Attribution for a cloud-agent PR uses the initiating user. A PR reviewed by two people counts for each reviewer. The count of reviews a user performed excludes their own PRs, while the Copilot review field concerns reviews of that user’s PRs. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-07-rss-copilot-usage-metrics-api-adds-user-pull-request-activity.md)
+
+Entities: GitHub Copilot (project), activity attribution (concept).
+
+Use aggregate reports for median merge time. Summing individual rows can miss inactive days and count the same PR for several reviewers.
+
+## User token expiry for new app registrations
+
+GitHub announced that registrations on GitHub.com and GHE.com starting January 5, 2027 will lose the opt-out for user token expiry. The announced eight-hour user access token uses a refresh flow. Previously issued tokens are unaffected. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-07-rss-new-github-apps-and-oauth-apps-require-expiring-user-tokens.md)
+
+Entities: GitHub Apps and OAuth apps (projects), token renewal (concept).
+
+Treat this as a scheduled registration change. Installation tokens used for service identity have a different lifecycle. See [[github-copilot-and-app-token-changes#Organization identity for Copilot SDK services]].
+
+## Permissions during programmatic tool calls
+
+In GitHub’s opt-in preview, Copilot uses `run_program` to chain tools and filter results in restricted local JavaScript. Direct filesystem, network and shell access are unavailable outside the tools. GitHub says permissions, hooks and sandbox settings still apply to the program and each nested call. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-15-rss-github-copilot-programmatic-tool-calling.md)
+
+Entities: GitHub Copilot (project), programmatic tool calling (concept).
+
+Verify permission outcomes and audit visibility separately from any reduction in model round trips. See [[mcp-tool-governance-and-app-surfaces]].

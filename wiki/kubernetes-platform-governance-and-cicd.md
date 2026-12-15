@@ -248,3 +248,11 @@ Governed agent hosting depends-on cluster operations and session isolation; GPU 
 ### Decision and quality notes
 
 First-party dated announcement updated November 23, not a current availability probe or security evaluation. No cluster, preview signup or workload was created. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which eligible AKS fixture verifies actual preview access, per-session isolation, snapshot privacy, workload identity, GPU compatibility, egress controls and recovery without assuming automatic existing-cluster upgrades? See [[indexes/gaps]].
+
+## When a canary has enough traffic to judge
+
+The example uses Istio weights to control exposure independently of replica counts. Argo Rollouts evaluates version-specific Datadog metrics because stable traffic can mask canary errors. The example’s error threshold is illustrative. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-07-rss-progressive-delivery-at-scale-reducing-deployment-risk-with-argo-rollo.md)
+
+Entities: Argo Rollouts, Istio and Datadog (projects), canary promotion (decision).
+
+Define what happens when the observation window has too few requests. Restoring traffic to stable leaves database changes and external effects in place.

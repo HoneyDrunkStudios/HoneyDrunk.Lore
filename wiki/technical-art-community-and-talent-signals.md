@@ -2094,3 +2094,19 @@ The artist uses warped line patterns to carve a direction through an irregular c
 Entities: Substance 3D Designer (project), fragment orientation (concept).
 
 Evidence limit: One authored material and rendered presentation. Readability depends on the lighting and viewing distance.
+
+## Choosing geometry for a close-up prop
+
+The artist uses geometry for the large speaker area and height decals for densely repeated vents in a smaller area. Separate texture sets supported close shots. The emissive screen needed adjustment when viewed in Marmoset Toolbag. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-07-rss-recreating-hitachi-ckp-110-retro-tv-radio-inspired-by-silent-hill-town.md)
+
+Entities: Hitachi CKP-110 study (project), Substance 3D Painter (project), height decals (concept).
+
+Compare the silhouette and glow at the intended camera distance in the target renderer. This is one portfolio workflow.
+
+## Dressing an alley for two lighting conditions
+
+The artist uses a human-scale blockout and fixed camera views to prioritize the visible doorway over a full interior. Morning shadows and warm nighttime spill changed the focus on the same set. Wear on shutters and crates conveyed which businesses were active. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-15-rss-80lv-tokyo-izakaya-environment.md)
+
+Entities: Izakaya Alleyway (project), Unreal Engine (project), shot composition (concept).
+
+Review both lighting passes from the planned views before adding hidden geometry. Free camera movement could change the choice.

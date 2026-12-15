@@ -186,3 +186,11 @@ Authorization verification depends-on caller/resource relationships; abuse detec
 ### Decision and quality notes
 
 Secondary security explainer. No product installed, live target tested or standard adopted; retain practical test questions without promoting marketing claims. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which two-user/two-tenant API fixture covers object/property/function denial, bulk flows, bounded consumption and outbound destination checks alongside runtime inventory? See [[indexes/gaps]].
+
+## Testing a smaller mobile response
+
+Grab’s menu API uses identifiers plus fingerprints of visible fields to pool repeated options. Mobile clients rebuild the original shape and retry once in legacy format after reconstruction or integrity failure. A canonical JSON hash cannot establish typed null and default handling. Grab reports about 20% fewer bytes per request at the gateway across platforms and higher reconstruction costs, especially on Android. confidence: 1 source, last-confirmed 2026-12-15 (archived capture). [Archived source](../raw/2026-12-07-rss-the-art-of-sending-less-reducing-mobile-api-payloads-without-breaking.md)
+
+Entities: Grab menu API (project), entity pooling and model reconstruction (concepts).
+
+Test both typed models and include retries in elapsed time. The separate 38.1% estimate concerns matched Android gzip traffic only.
