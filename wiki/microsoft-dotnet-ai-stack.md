@@ -1282,6 +1282,7 @@ project: Microsoft-Decision-1.1; library: Microsoft Agent Framework; library: El
 
 - The sample wraps one choice decision in AIAgent and returns typed JSON through the Responses protocol. The native model endpoint uses the resource root, separately from the hosting project endpoint. Confidence, option probabilities, nullable usage and deterministic explanatory text remain distinct; structured output does not guarantee correct routing. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-build-a-net-decision-agent-with-microsoft-agent-framework-and-foundry.md)
 - The agent accepts one non-empty user text ticket up to 64 KiB and rejects history or other content. The article identifies its decision client as a community package, MEAI support as proposals, and the pinned hosting package as preview. Local testing uses Decision-1.1, while hosted screenshots show the older Decision-1 prototype. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-build-a-net-decision-agent-with-microsoft-agent-framework-and-foundry.md)
+  - superseded-by: [[microsoft-dotnet-ai-stack#Handling partial answers in IDecisionClient]] · 2026-12-16T09:05:43-05:00. The December 15 package announcement supersedes the proposal status recorded on November 18. The earlier sample still uses the community client and its own ChooseAsync method.
 - Caller invocation rights and runtime downstream inference rights are separate. A local unauthenticated host needs confinement; completed application JSON matters beyond HTTP 200, and disabling message telemetry alone does not prove no storage. confidence: 1 source, last-confirmed 2026-12-02 (complete archived capture reviewed; no live refresh). [captured source](../raw/2026-12-02-rss-build-a-net-decision-agent-with-microsoft-agent-framework-and-foundry.md)
 
 ### Explicit relationships
@@ -1340,3 +1341,15 @@ Entities: vLLM and Aspire (projects), Microsoft.Extensions.AI (library), startup
 Compare cold-start duration with cooldown and client retry budgets before choosing a minimum replica count. The sample’s 15-minute setting can still expire during a slow download.
 
 The preview API and two samples use DocumentExtractionClient to separate PDF reading from downstream ingestion. Jellyfin routes sparse pages to vision, while the vLLM sample renders each page. The shared abstraction permits both strategies. It supplies no common accuracy or latency guarantee. confidence: 3 sources, last-confirmed 2026-12-15 (Microsoft publications, related examples). [Preview](../raw/2026-11-24-rss-introducing-documentextractionclient-preview-extract-documents-in-net.md) · [Jellyfin](../raw/2026-12-07-rss-add-semantic-search-to-jellyfin-with-the-net-ai-stack.md) · [vLLM](../raw/2026-12-15-rss-dotnet-vllm-aspire.md)
+
+## Handling partial answers in IDecisionClient
+
+Microsoft’s December 15 announcement introduces the experimental `IDecisionClient` in the 11.1.0 package family. `GetDecisionAsync` uses predefined binary, choice or ordered questions. A typed call throws `DecisionUnansweredException` when a required answer is missing. The untyped response can retain other answers alongside `UnansweredDecisionAnswer` entries. confidence: 1 source, last-confirmed 2026-12-16 (archived capture). [Source](../raw/2026-12-16-rss-dotnet-idecisionclient.md)
+
+Entities: Microsoft.Extensions.AI.Abstractions (library), IDecisionClient (concept), escalation policy (decision).
+
+Route missing decisions explicitly. Never let a refusal become a zero score. Keep original input available to the classifier because a chat tool can paraphrase it. Account for the selector call separately when measuring routing cost.
+
+Three accounts describe the same pattern for closed choices. Supply the allowed labels up front and retain their probabilities so the application can decide when to escalate. Validate thresholds on labeled cases before automating a decision. The shared pattern gives no assurance of comparable calibration across models. confidence: 3 sources, last-confirmed 2026-12-16 (two Microsoft examples and a Thoughtworks experiment). [Document classification](../raw/2026-10-26-rss-evaluating-decision-models-for-document-categorization.md) · [Foundry agent](../raw/2026-12-02-rss-build-a-net-decision-agent-with-microsoft-agent-framework-and-foundry.md) · [Decision client](../raw/2026-12-16-rss-dotnet-idecisionclient.md)
+
+See [[agent-evaluation-and-benchmarks#2026-10-23: Decision-model thresholds and probability calibration require separate validation|threshold testing]].

@@ -426,3 +426,11 @@ Entities: agent handoff and authority boundary (concepts), topology selection (d
 Evidence limit: A design argument. It provides no controlled estimate of the advantage of any topology.
 
 Three independently authored accounts favor testing a single-agent baseline and adding workers when an observable context, permission or parallelism constraint warrants the extra coordination. This strengthens the design heuristic. Relative cost and task accuracy still need measurement. confidence: 3 sources, last-confirmed 2026-12-04. [2026-05-12-rss-system-design-newsletter-multi-agent-architectures-clearly-explained.md](../raw/2026-05-12-rss-system-design-newsletter-multi-agent-architectures-clearly-explained.md), [2026-05-30-web-microsoft-learn-ai-agent-orchestration-patterns.md](../raw/2026-05-30-web-microsoft-learn-ai-agent-orchestration-patterns.md), [2026-12-03-rss-your-agent-team-is-not-an-org-chart.md](../raw/2026-12-03-rss-your-agent-team-is-not-an-org-chart.md)
+
+## What reading a shared clue adds
+
+Hugging Face compared four agents on 60 held-out questions with a total generation cap of 128 tokens per question. With identical clues, a visible board solved 29, an independent vote 18, a hidden board 17 and a single solver 24. The hidden control uses the same clue choices and charges their tokens. With split clues the board solved 22. Independent solvers also produced at least one correct answer on 22 questions. confidence: 1 source, last-confirmed 2026-12-16 (archived capture). [Source](../raw/2026-12-16-rss-huggingface-agent-swarm-communication.md)
+
+Entities: HiddenBench (project), Qwen3-4B-Instruct-2507 (project), hidden-board control (concept).
+
+The shared case suggests that repeating a clue can help even when it adds no information. Compare against both voting and a single solver. The split case gives the solo solver only one seat’s private clues. Neither comparison establishes a wall-clock speedup.

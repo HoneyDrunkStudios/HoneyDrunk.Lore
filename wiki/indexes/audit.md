@@ -586,3 +586,7 @@ Operator: Codex executing the authorized Honeyclaw workflow. Read and ingested 4
 ## 2026-12-15 daily compile
 
 2026-12-15T09:16:30-05:00 · Codex ran the Honeyclaw workflow. Compiled 30 captures into 15 existing articles, reconciled 1,787 source entries and 67 topics, and added 27 questions. Two newer publisher notices supersede the unsigned OpenTelemetry distribution and npm-only firewall scope. No new query evidence or required privacy redactions. The [previous receipt](https://github.com/HoneyDrunkStudios/HoneyDrunk.Lore/blob/656aede79be783f2fc101f0868e8f180631ae092/output/lore-ingest-last-run.md) records the December 7 cutoff. See the [run receipt](../../output/lore-ingest-last-run.md) in this revision for source mappings and quality notes.
+
+## 2026-12-16 daily compile
+
+2026-12-16T09:05:43-05:00 · Codex ran the Honeyclaw workflow. Ingested 15 captures into 11 existing articles. Reconciled 1,802 sources, 67 topics and 1,320 dated questions, including 10 new questions. Preserved prior claims about the .NET decision API, VS Code scanning and Transform Processor stability. No new query evidence or privacy redactions. See the [December 15 receipt](https://github.com/HoneyDrunkStudios/HoneyDrunk.Lore/blob/dc2615f74d424cb6467097b9193b57f3d84eb9d9/output/lore-ingest-last-run.md) and the [current receipt](../../output/lore-ingest-last-run.md) for the source mappings.

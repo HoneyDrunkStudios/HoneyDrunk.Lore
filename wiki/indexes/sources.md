@@ -2,6 +2,10 @@
 
 Auto-maintained by the Ingest and Compile operations. Every file added to `raw/` gets an entry here once it has been ingested.
 
+## Compile coverage: 2026-12-16
+
+Ingested 15 captures into 11 existing articles. All 1,802 raw documents have one dated entry each. The 13 query outputs contributed no new evidence.
+
 ## Compile coverage: 2026-12-15
 
 Compiled 30 captures, 15 each from December 7 and December 15. All 1,787 raw documents have one dated entry each. The 13 previously reviewed query outputs contributed no new evidence.
@@ -2285,3 +2289,21 @@ Per-source authority is not tracked here; it is judged at contradiction-resoluti
 - [How Vespertales uses custom flood fill lighting in Unity](../../raw/2026-12-15-rss-unity-vespertales-flood-fill-lighting.md) - Separating tile reach from light intensity in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-15
 - [Gateway Offloading pattern](../../raw/2026-12-15-web-azure-gateway-offloading.md) - Identity after gateway TLS termination in [[distributed-systems-patterns]]. - ingested 2026-12-15
 - [Queue-Based Load Leveling pattern](../../raw/2026-12-15-web-azure-queue-based-load-leveling.md) - When a queue passes overload downstream in [[distributed-systems-patterns]]. - ingested 2026-12-15
+
+## 2026-12-16
+
+- [Making an Intricately Lit Painterly Scene of a Knight Returning to Her Castle](../../raw/2026-12-16-rss-80lv-painterly-blender-lighting.md) - Framing the return to the castle in [[technical-art-community-and-talent-signals]]. - ingested 2026-12-16
+- [.NET Framework Security Updates on Azure App Service for Windows](../../raw/2026-12-16-rss-azure-app-service-dotnet-framework-security-updates.md) - Verifying the Windows App Service patch in [[azure-agent-automation-and-identity]]. - ingested 2026-12-16
+- [End-to-end TLS encryption on Basic and Standard App Service plans](../../raw/2026-12-16-rss-azure-app-service-end-to-end-tls.md) - Checking both TLS connections on App Service in [[azure-agent-automation-and-identity]]. - ingested 2026-12-16
+- [Material Lighting Nodes: Taking Control of Light in EEVEE](../../raw/2026-12-16-rss-blender-eevee-material-lighting-nodes.md) - Stylizing individual lights in EEVEE in [[technical-art-community-and-talent-signals]]. - ingested 2026-12-16
+- [Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET](../../raw/2026-12-16-rss-dotnet-idecisionclient.md) - Handling partial answers in IDecisionClient in [[microsoft-dotnet-ai-stack]]. - ingested 2026-12-16
+- [Pull request artifacts are now in public preview](../../raw/2026-12-16-rss-github-pull-request-artifacts.md) - Matching pull request evidence to a commit in [[github-actions-platform-operations]]. - ingested 2026-12-16
+- [On-demand secret scanning expands to VS Code Chat](../../raw/2026-12-16-rss-github-secret-scanning-vscode-chat.md) - Secret scanning in VS Code Chat in [[github-copilot-and-app-token-changes]]. - ingested 2026-12-16
+- [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](../../raw/2026-12-16-rss-huggingface-agent-swarm-communication.md) - What reading a shared clue adds in [[multi-agent-architectures]]. - ingested 2026-12-16
+- [Lyft Extends Production Load Testing to Payment Services with Fake Provider](../../raw/2026-12-16-rss-infoq-lyft-payment-provider-load-testing.md) - Testing payment failures after authorization in [[api-testing-and-verification]]. - ingested 2026-12-16
+- [Building Privacy-Aware MCP Servers: An Engineering Runbook](../../raw/2026-12-16-rss-infoq-privacy-aware-mcp-servers.md) - Limiting personal data across repeated tool calls in [[mcp-tool-governance-and-app-surfaces]]. - ingested 2026-12-16
+- [Workflows in your skills](../../raw/2026-12-16-rss-n8n-workflows-in-skills.md) - Who authorizes a workflow invoked through a skill in [[mcp-tool-governance-and-app-surfaces]]. - ingested 2026-12-16
+- [Transform processor reaches v1](../../raw/2026-12-16-rss-opentelemetry-transform-processor-v1.md) - When a telemetry transformation fails in [[opentelemetry-genai-observability-and-ecosystem]]. - ingested 2026-12-16
+- [Unity 6.7 LTS: The best Unity to date, and a bridge to Unity 7](../../raw/2026-12-16-rss-unity-6-7-lts.md) - Preparing for CoreCLR with Unity 6.7 LTS in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-16
+- [Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts](../../raw/2026-12-16-rss-unity-automated-3d-data-preparation.md) - Reviewing automated 3D conversion in [[ai-assisted-game-development-pipelines]]. - ingested 2026-12-16
+- [10,000 Update() calls in Unity: one manager loop was 2.8x faster, and even empty Updates cost more than the manager](../../raw/2026-12-16-rss-unity-update-manager-benchmark.md) - Measuring Update dispatch in a Mono player in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-16

@@ -2,6 +2,16 @@
 
 Questions the wiki cannot currently answer. Populated by the Query operation when synthesis falls short, and by the Lint operation when entities are referenced but lack a backing page.
 
+## Compile status: 2026-12-16
+
+Added 10 questions to the existing 1,310. All 1,320 remain on record. Five earlier questions gained evidence without closing.
+
+- September 4 · [[ai-assisted-game-development-pipelines#Reviewing automated 3D conversion]] adds fidelity checks. Access controls and export suitability still need testing.
+- October 28 · [[opentelemetry-genai-observability-and-ecosystem#When a telemetry transformation fails]] identifies which signals gained stable support. Verify error handling and exported data on the pinned build.
+- November 5 · [[technical-art-community-and-talent-signals#Stylizing individual lights in EEVEE]] suggests a diffuse reference for comparing graphs on target hardware.
+- November 20 · [[github-copilot-and-app-token-changes#Secret scanning in VS Code Chat]] adds a client to the authentication and billing tests.
+- November 27 · [[multi-agent-architectures#What reading a shared clue adds]] adds a control for information sharing. Repeat the comparison with matched latency and cost.
+
 ## Compile status: 2026-12-15
 
 Retained 1,283 dated questions and added 27 for a total of 1,310. No question fully closed. [[opentelemetry-genai-observability-and-ecosystem#Signed Linux repositories and injector activation]] answers the signing and hosting portion of the September 22 question. Host activation and export still need evidence. [[distributed-systems-patterns#Worker concurrency during dependency failures]] and [[azure-agent-automation-and-identity#Recovery after a Container Apps zone failure]] revisit the September 26 worker recovery and November 1 zone recovery questions without duplicating them.
@@ -1738,3 +1748,16 @@ Reconciled 1034 dated gap entries alongside the current 67-page catalog at 2026-
 - At target light density and camera speed, what are worker time, upload cost and visible lag on the slowest supported device? - surfaced 2026-12-15 - context: [[unity-3d-and-realtime-vfx-patterns#Separating tile reach from light intensity]], [capture](../../raw/2026-12-15-rss-unity-vespertales-flood-fill-lighting.md).
 - How does each backend verify both the gateway and any delegated caller while rejecting untrusted forwarded identity? - surfaced 2026-12-15 - context: [[distributed-systems-patterns#Identity after gateway TLS termination]], [capture](../../raw/2026-12-15-web-azure-gateway-offloading.md).
 - What combined replica and concurrency limits protect the slowest dependency, and when must producers shed work? - surfaced 2026-12-15 - context: [[distributed-systems-patterns#When a queue passes overload downstream]], [capture](../../raw/2026-12-15-web-azure-queue-based-load-leveling.md).
+
+## 2026-12-16
+
+- Can viewers read the intended change in expression at delivery size with glare enabled and disabled? - surfaced 2026-12-16 - context: [[technical-art-community-and-talent-signals#Framing the return to the castle]], [capture](../../raw/2026-12-16-rss-80lv-painterly-blender-lighting.md).
+- Which workloads use ASP.NET runtime compilation, and what file version and deployed image evidence establish patch status for each? - surfaced 2026-12-16 - context: [[azure-agent-automation-and-identity#Verifying the Windows App Service patch]], [capture](../../raw/2026-12-16-rss-azure-app-service-dotnet-framework-security-updates.md).
+- On the smallest eligible plan, how much do worker CPU and tail latency change with worker TLS under short and reused connections? - surfaced 2026-12-16 - context: [[azure-agent-automation-and-identity#Checking both TLS connections on App Service]], [capture](../../raw/2026-12-16-rss-azure-app-service-end-to-end-tls.md).
+- For the same partially answered request, do the typed and untyped paths both escalate the missing decision without acting on a default value? - surfaced 2026-12-16 - context: [[microsoft-dotnet-ai-stack#Handling partial answers in IDecisionClient]], [capture](../../raw/2026-12-16-rss-dotnet-idecisionclient.md).
+- After a new push or a same-name report update, can a reviewer still identify the tested commit and detect stale evidence? - surfaced 2026-12-16 - context: [[github-actions-platform-operations#Matching pull request evidence to a commit]], [capture](../../raw/2026-12-16-rss-github-pull-request-artifacts.md).
+- Can a simulated authorization survive a failed capture and retry with exactly one simulated charge and no route to a real processor? - surfaced 2026-12-16 - context: [[api-testing-and-verification#Testing payment failures after authorization]], [capture](../../raw/2026-12-16-rss-infoq-lyft-payment-provider-load-testing.md).
+- Do concurrent calls share one enforced row budget, and do forbidden fields stay out of both MCP result forms, error logs and host traces? - surfaced 2026-12-16 - context: [[mcp-tool-governance-and-app-surfaces#Limiting personal data across repeated tool calls]], [capture](../../raw/2026-12-16-rss-infoq-privacy-aware-mcp-servers.md).
+- Which checks reject an unauthorized caller before a shared workflow runs, and can a reviewer trace each allowed call back to its initiating session? - surfaced 2026-12-16 - context: [[mcp-tool-governance-and-app-surfaces#Who authorizes a workflow invoked through a skill]], [capture](../../raw/2026-12-16-rss-n8n-workflows-in-skills.md).
+- Which Mono dependencies does Project Auditor flag, and which static state or subscriptions survive a second Play Mode entry? - surfaced 2026-12-16 - context: [[unity-3d-and-realtime-vfx-patterns#Preparing for CoreCLR with Unity 6.7 LTS]], [capture](../../raw/2026-12-16-rss-unity-6-7-lts.md).
+- At realistic object counts, does centralized dispatch save frame time after registration churn while ticking each active object exactly once? - surfaced 2026-12-16 - context: [[unity-3d-and-realtime-vfx-patterns#Measuring Update dispatch in a Mono player]], [capture](../../raw/2026-12-16-rss-unity-update-manager-benchmark.md).

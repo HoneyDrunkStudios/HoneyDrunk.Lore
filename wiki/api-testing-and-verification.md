@@ -194,3 +194,11 @@ Grab’s menu API uses identifiers plus fingerprints of visible fields to pool r
 Entities: Grab menu API (project), entity pooling and model reconstruction (concepts).
 
 Test both typed models and include retries in elapsed time. The separate 38.1% estimate concerns matched Android gzip traffic only.
+
+## Testing payment failures after authorization
+
+InfoQ reports that Lyft’s simulated payment provider uses the internal provider interface. Follow-up operations recover the scenario from the parent authorization, so a successful authorization can lead to a failed capture and a different retry result. Independent checks restrict the fake to simulated users, and transactions carry separate tags. confidence: 1 source, last-confirmed 2026-12-16 (archived capture). [Source](../raw/2026-12-16-rss-infoq-lyft-payment-provider-load-testing.md)
+
+Entities: Lyft payment router (project), simulated provider (concept), retry behavior (concept).
+
+Test whether retries preserve one financial outcome and whether simulated traffic stays isolated. Retain processor sandbox tests for request construction, parsing and error translation. This secondary report describes webhook simulation as future work.

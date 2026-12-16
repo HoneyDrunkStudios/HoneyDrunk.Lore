@@ -1588,3 +1588,19 @@ Compact schemas use related action groups; safe renaming depends-on approval-pol
 ### Decision and quality notes
 
 Practitioner measurements with linked reproduction artifacts, not reproduced here. The opening mega-tool example is refined later by authority separation; catalog token totals do not corroborate every integration. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which small-model/client fixture verifies per-action required fields, explicit null semantics, denied writes, retired approval mappings and end-to-end token cost? See [[indexes/gaps]].
+
+## Limiting personal data across repeated tool calls
+
+The InfoQ example uses a purpose-specific schema, caps nested lists per call and counts their rows against a session budget. The server resolves a temporary handle and rechecks ownership before acting. For the same synthetic support request, the read tools returned nine distinct fields instead of 49. Direct user text still reached the model. confidence: 1 source, last-confirmed 2026-12-16 (archived capture). [Source](../raw/2026-12-16-rss-infoq-privacy-aware-mcp-servers.md)
+
+Entities: Havenware (project, synthetic example), MCP (concept), session budget (concept), output schema (concept).
+
+Seed two synthetic accounts and check text, structured results, exceptions and logs, including a deliberately leaky control. Verify host retention separately. A passing test covers only the seeded paths. See [[opentelemetry-genai-observability-and-ecosystem#When a telemetry transformation fails]].
+
+## Who authorizes a workflow invoked through a skill
+
+In the n8n 3.5.0+ preview, mentioning a workflow in a project skill exposes it as a tool. An n8n agent uses a same-project workflow with the subworkflow trigger. MCP clients need the skills extension and a workflow exposed to MCP. The workflow runs with its configured credentials and cannot itself identify the caller. The agent session trace can show the call. confidence: 1 source, last-confirmed 2026-12-16 (archived capture). [Source](../raw/2026-12-16-rss-n8n-workflows-in-skills.md)
+
+Entities: n8n (project), project skill (concept), caller attribution (concept).
+
+Test authorization before invocation and inspect the execution trace afterwards. A tool becoming available does not guarantee the agent will call it. A shared workflow change can affect several skills.

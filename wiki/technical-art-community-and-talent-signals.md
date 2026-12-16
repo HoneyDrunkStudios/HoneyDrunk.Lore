@@ -2110,3 +2110,19 @@ The artist uses a human-scale blockout and fixed camera views to prioritize the 
 Entities: Izakaya Alleyway (project), Unreal Engine (project), shot composition (concept).
 
 Review both lighting passes from the planned views before adding hidden geometry. Free camera movement could change the choice.
+
+## Framing the return to the castle
+
+The artist uses 15–20 mm lenses for views that establish the castle and sometimes 150–200 mm for portraits. The artist wanted the knight’s expression to suggest anger at a distance and reveal exhaustion up close. The artist adjusts glare and lens distortion for each shot after lighting the scene in EEVEE. confidence: 1 source, last-confirmed 2026-12-16 (archived capture). [Source](../raw/2026-12-16-rss-80lv-painterly-blender-lighting.md)
+
+Entities: Knight Dusk End (project), Blender 3.6 EEVEE (project), shot composition (concept).
+
+Compare the wide shot and close-up at delivery size before adjusting bloom. The artist withheld the painting technique, so this account supports a framing test only.
+
+## Stylizing individual lights in EEVEE
+
+Blender’s compiler uses a Light Iteration Zone for nodes between Material Lighting and Light Accumulation. A ramp inside that zone can change each light before summation. Shader to RGB sees the combined result. Matching diffuse shading also requires the falloff mask, light color, size-adjusted power and shadows. confidence: 1 source, last-confirmed 2026-12-16 (archived capture). [Source](../raw/2026-12-16-rss-blender-eevee-material-lighting-nodes.md)
+
+Entities: Blender EEVEE (project), Light Iteration Zone (concept), per-light shading (concept).
+
+First match the built-in diffuse result with two overlapping lights, then vary one ramp. The project calls the core feature complete and describes indirect lighting controls as future work. Treat this separately from the earlier [[technical-art-community-and-talent-signals#Framing the return to the castle|Blender 3.6 workflow]].

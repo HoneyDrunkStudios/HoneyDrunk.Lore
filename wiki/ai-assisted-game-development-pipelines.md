@@ -372,3 +372,13 @@ Asset admission depends-on provenance, technical checks, visual selection and li
 ### Decision and quality notes
 
 Single experimental devlog. Technical validity is not visual consistency, scene loading is not production admission, and conditioning weights are local observations rather than portable defaults. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which reproducible art fixture verifies manifest/graph agreement, pose and weapon consistency, bounded failure recovery, memory use and licence approval before asset promotion? See [[indexes/gaps]].
+
+## Reviewing automated 3D conversion
+
+Unity’s OpenFlight example uses OpenSceneGraph to extract geometry and motion metadata before Asset Transformer rebuilds hierarchy, pivots and materials for GLB and USDZ. A comparison viewer lets reviewers inspect the hierarchy and test moving parts. A separate CAD demonstration removes geometry according to the intended camera views. confidence: 1 source, last-confirmed 2026-12-16 (archived capture). [Source](../raw/2026-12-16-rss-unity-automated-3d-data-preparation.md)
+
+Entities: Unity Industry AI Workflows (project), Asset Transformer SDK (library), conversion approval (decision).
+
+Compare motion, scale, UVs and silhouettes from every supported camera before reusing a conversion script. Treat the MCP plugins as experimental. The demonstrations supply examples of inspection criteria without establishing a transferable time saving.
+
+Unity consistently describes Pipeline Automation as a way to trigger repeatable processing of 3D assets. The December workflow adds an agent interface to the existing pipeline model. These publications share a publisher and provide no independent performance comparison. confidence: 3 sources, last-confirmed 2026-12-16. [Overview](../raw/2026-06-04-rss-unity-blog-what-is-unity-pipeline-automation.md) · [Pipeline concepts](../raw/2026-06-07-web-basic-concepts-unity-pipeline-automation.md) · [Conversion examples](../raw/2026-12-16-rss-unity-automated-3d-data-preparation.md)

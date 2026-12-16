@@ -533,6 +533,7 @@ project: GitHub Copilot; project: Copilot SDK; concept: secret scanning; concept
 
 - GitHub announces public-preview secret-scanning detectors alongside the existing LLM security specialist in Copilot CLI/app, SDK integrations and code review. The added detectors are off until explicitly enabled; the review covers changes rather than repository history. confidence: 1 source, last-confirmed 2026-11-20 (archived capture reviewed; no live refresh). [captured source](../raw/2026-11-20-web-secret-scanning-on-demand-for-developers-and-agents.md)
 - The November 18 clarification requires GitHub authentication for SDK scans; a model-provider key alone and tokens from an integration's own OAuth app are not supported. VS Code is excluded from this announced release, and scans consume Secret Protection AI credits. confidence: 1 source, last-confirmed 2026-11-20 (archived capture reviewed; no live refresh). [captured source](../raw/2026-11-20-web-secret-scanning-on-demand-for-developers-and-agents.md)
+  - superseded-by: [[github-copilot-and-app-token-changes#Secret scanning in VS Code Chat]] · 2026-12-16T09:05:43-05:00. The December 15 GitHub notice supersedes the November exclusion for VS Code Chat harness sessions. The SDK authentication condition still applies.
 - Provider-pattern and contextual-model detection add coverage, not a guarantee of no secrets. This change-review path is distinct from the separately scoped workflow-log scanning preview in the Actions page. confidence: 1 source, last-confirmed 2026-11-20 (archived capture reviewed; no live refresh). [captured source](../raw/2026-11-20-web-secret-scanning-on-demand-for-developers-and-agents.md)
 
 ### Explicit relationships
@@ -632,3 +633,11 @@ In GitHub’s opt-in preview, Copilot uses `run_program` to chain tools and filt
 Entities: GitHub Copilot (project), programmatic tool calling (concept).
 
 Verify permission outcomes and audit visibility separately from any reduction in model round trips. See [[mcp-tool-governance-and-app-surfaces]].
+
+## Secret scanning in VS Code Chat
+
+GitHub’s December 15 notice includes Copilot harness sessions in VS Code 1.149 preview. On-demand scanning uses the secret detection setting and requires organization permission for previews. It covers changes under review and excludes repository history and unrelated chats. GitHub schedules default scanning for January 29, 2027 on requested reviews in supported clients, including eligible GitHub-authenticated SDK integrations. confidence: 1 source, last-confirmed 2026-12-16 (archived capture). [Source](../raw/2026-12-16-rss-github-secret-scanning-vscode-chat.md)
+
+Entities: GitHub Copilot (project), VS Code 1.149 (project), on-demand review (concept).
+
+Check preview policy and opt-in state before interpreting a clean review. Keep history checks separate. The scheduled default remains a forecast, and the notice excludes Lite Copilot code reviews from secret scanning.

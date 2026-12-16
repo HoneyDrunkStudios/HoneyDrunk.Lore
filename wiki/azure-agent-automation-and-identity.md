@@ -2376,3 +2376,19 @@ Microsoft describes rerouting to healthy replicas after zone loss. In-flight req
 Entities: Azure Container Apps (project), zone redundancy and session affinity (concepts).
 
 This revisits the [November reliability guidance](../raw/2026-11-01-web-reliability-in-azure-container-apps.md) from the same publisher. Recovery depends on surviving capacity, resumable work and external state. Region loss requires a separate recovery plan.
+
+## Verifying the Windows App Service patch
+
+Microsoft’s December 14 update reports that the managed Windows rollout for CVE-2026-142748 finished. The notice concerns ASP.NET runtime compilation, including use through third-party components. It excludes .NET Core, .NET 5+ and App Service on Linux. Verification uses the `System.Web.dll` file version for the app’s bitness, with 4.8.9366.0 as the stated minimum. confidence: 1 source, last-confirmed 2026-12-16 (archived capture). [Source](../raw/2026-12-16-rss-azure-app-service-dotnet-framework-security-updates.md)
+
+Entities: Azure App Service (project), .NET Framework (library), `System.Web.dll` (file).
+
+Record the runtime and hosting model first. For custom Windows containers, check the deployed image and its rebuild history separately. The platform rollout alone cannot establish its patch state.
+
+## Checking both TLS connections on App Service
+
+The December 2 notice extends worker TLS eligibility to Basic and new Standard deployments alongside existing Standard, Premium and Isolated plans. Client HTTPS ends at the front end. With end-to-end encryption enabled, the front end uses a separate TLS connection to the worker. The announced inbound hybrid post-quantum exchange stops at the front end. confidence: 1 source, last-confirmed 2026-12-16 (archived capture). [Source](../raw/2026-12-16-rss-azure-app-service-end-to-end-tls.md)
+
+Entities: Azure App Service (project), transport encryption (concept), plan selection (decision).
+
+Check both connections independently. Measure worker CPU and response time under realistic connection reuse before paying for a larger plan. See [[distributed-systems-patterns#Identity after gateway TLS termination]].

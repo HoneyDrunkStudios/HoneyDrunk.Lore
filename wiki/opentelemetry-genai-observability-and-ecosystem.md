@@ -837,6 +837,7 @@ project: OpenTelemetry Collector Contrib; library: OTTL; library: xottl; library
 
 - The project announces OTTL stability for traces, metrics, and logs starting with Collector Contrib v0.164.0. The 1.x promise covers documented grammar, standard-function compatibility, and the stable Go API; additive syntax remains possible. confidence: 1 source, last-confirmed 2026-10-28 (archived capture reviewed; no live refresh). [captured source](../raw/2026-10-28-rss-opentelemetry-transformation-language-reaches-v1.md)
 - New experimental functions live in the separately versioned xottl surface. Lambda functions still require their own feature gate, profiles remain in xprofile at 0.x, and transform-processor stabilization is described as future work. OTTL v1 therefore does not graduate every consuming component or experimental feature. confidence: 1 source, last-confirmed 2026-10-28 (archived capture reviewed; no live refresh). [captured source](../raw/2026-10-28-rss-opentelemetry-transformation-language-reaches-v1.md)
+  - superseded-by: [[opentelemetry-genai-observability-and-ecosystem#When a telemetry transformation fails]] · 2026-12-16T09:05:43-05:00. The December 15 project announcement supersedes the forecast for traces, metrics and logs only. Experimental function gates remain separate.
 - Upgrade guidance requires reviewing intervening changelogs and removing obsolete functions or feature gates, including ottl.set.allowNil at v0.164.0. Backward compatibility within 1.x does not erase migration work from older 0.x configurations. confidence: 1 source, last-confirmed 2026-10-28 (archived capture reviewed; no live refresh). [captured source](../raw/2026-10-28-rss-opentelemetry-transformation-language-reaches-v1.md)
 
 ### Explicit relationships
@@ -1196,3 +1197,11 @@ OpenTelemetry’s December 8 notice reports that Open Build Service builds and s
 Entities: OpenTelemetry and Open Build Service (projects), package verification (concept).
 
 Check repository trust, process activation after restart and delivery to the intended receiver separately. A signed package alone cannot attest to an exported trace.
+
+## When a telemetry transformation fails
+
+OpenTelemetry reports stable Transform Processor support for traces, metrics and logs starting in Collector Contrib v1.6.0. The 1.x guarantee covers existing configuration and the stable Go API. Profiles, alpha log flattening and experimental functions retain separate limits. The processor now uses `error_mode: ignore` by default and warns on failed statements. Explicit `propagate` can drop the entire payload. confidence: 1 source, last-confirmed 2026-12-16 (archived capture). [Source](../raw/2026-12-16-rss-opentelemetry-transform-processor-v1.md)
+
+Entities: OpenTelemetry Collector Contrib (project), Transform Processor (library), OTTL (library), error handling (concept).
+
+A successful export count cannot prove a privacy transformation ran. Replay synthetic sensitive fields through a failing statement and inspect the exported payload and warnings. Debug logging can record the data before and after transformation.

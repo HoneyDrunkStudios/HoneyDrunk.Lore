@@ -1659,3 +1659,11 @@ GitHub reports a February 28, 2027 target for expiring bypass-2FA granular token
 Entities: npm (project), trusted publishing and staged publishing (concepts).
 
 The date is a target. Check the actual grant and release path before inferring a workflow will stop.
+
+## Matching pull request evidence to a commit
+
+GitHub’s December 15 public preview adds an opt-in Artifacts tab for Markdown and self-contained HTML reports. A report can link to the specific commit it describes. Publishing uses REST, the CLI extension or GitHub MCP Server 2.3.0 or later with the artifact feature enabled. confidence: 1 source, last-confirmed 2026-12-16 (archived capture). [Source](../raw/2026-12-16-rss-github-pull-request-artifacts.md)
+
+Entities: GitHub pull request artifacts (project), review provenance (concept).
+
+A screenshot can outlive the change it illustrates. Require a report to identify the reviewed commit and compare it with the current head before relying on it. Keep required check results separate.

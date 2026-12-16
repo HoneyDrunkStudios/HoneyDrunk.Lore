@@ -2687,3 +2687,19 @@ Vespertales uses a tile flood to find reachable cells, continuous light position
 Entities: Vespertales (project), UniTask (library), flood fill and occlusion (concepts).
 
 The computation moved off the main thread. Test motion lag and total CPU cost before adopting the reported resolution or sampling rate.
+
+## Preparing for CoreCLR with Unity 6.7 LTS
+
+Unity’s December 9 announcement describes two years of LTS fixes and critical platform updates. Project Auditor flags dependencies on Mono behavior ahead of Unity 7. A new project uses fast Enter Play Mode by default and initially restricts additions to packages compliant with Unity Core Standards. Package settings remain adjustable. confidence: 1 source, last-confirmed 2026-12-16 (archived capture). [Source](../raw/2026-12-16-rss-unity-6-7-lts.md)
+
+Entities: Unity 6.7 LTS (project), Project Auditor (project), CoreCLR migration (decision).
+
+Run the audit on a copy and test repeated Play Mode entries for retained state. The November keynote calls neural texture compression experimental for 6.7. The release overview mentions the feature without announcing a change in maturity. Retain the narrower status pending a feature-specific update. confidence: 2 sources, last-confirmed 2026-12-16 (Unity publications). [Keynote](../raw/2026-11-25-rss-unite-tokyo-2026-keynote-recap-built-for-the-speed-of-your-ideas.md) · [Release](../raw/2026-12-16-rss-unity-6-7-lts.md)
+
+## Measuring Update dispatch in a Mono player
+
+A renderer-free Mono release build with 10,000 objects averaged 4.29 ms per update interval for per-object movement, 1.52 ms for a manager loop and 1.79 ms for empty callbacks. At 1,000 moving objects the difference fell to 0.20 ms. The manager uses a single loop and reads delta time once, so the comparison does not isolate dispatch alone. confidence: 1 source, last-confirmed 2026-12-16 (archived capture). [Source](../raw/2026-12-16-rss-unity-update-manager-benchmark.md)
+
+Entities: Unity 6000.6.7f1 (project), Mono (project), callback dispatch (concept).
+
+Profile the target player before changing ownership of updates. Test pooled objects that disable themselves during iteration because forward removal can skip the next object. These timings come from one machine and a different build from Unity 6.7 LTS.
