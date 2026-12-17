@@ -2703,3 +2703,11 @@ A renderer-free Mono release build with 10,000 objects averaged 4.29 ms per upda
 Entities: Unity 6000.6.7f1 (project), Mono (project), callback dispatch (concept).
 
 Profile the target player before changing ownership of updates. Test pooled objects that disable themselves during iteration because forward removal can skip the next object. These timings come from one machine and a different build from Unity 6.7 LTS.
+
+## Recovering a joystick after focus loss
+
+In one mobile RPG, lifting a finger while focus was elsewhere left the joystick waiting for `OnPointerUp`. Stale ownership blocked new touches and caused continued movement. The team fixed the lock by checking the original device and touch ID while held, releasing when that touch disappeared. Unknown devices still rely on the event. The author reports recovery within a frame in the Editor and successful reacquisition after an Android notification overlay. confidence: 1 source, last-confirmed 2026-12-17 (archived capture). [Source](../raw/2026-12-17-rss-unity-joystick-pointer-recovery.md)
+
+Entities: Unity Input System (library), pointer ownership (concept), virtual joystick (concept).
+
+Reproduce those checks with the installed package, including a sustained hold and a second finger. The report gives no iOS result.

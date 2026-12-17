@@ -1,0 +1,125 @@
+---
+source: "https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/"
+title: "CI/CD for prompt agents in Microsoft Foundry"
+author: "Bala Venkataraman"
+date_published: "2026-12-15"
+date_clipped: "2026-12-17"
+category: "DevOps & CI/CD"
+source_type: "rss"
+additional_categories: ["Azure & Cloud", "AI / LLM Research & Tooling"]
+---
+
+# CI/CD for prompt agents in Microsoft Foundry
+
+CI/CD for prompt agents in Microsoft Foundry lets you review changes in Git, deploy with GitHub Actions, and test a version before it goes live. The playground is a good place to try a prompt or add a tool. But when your team needs to review a change or roll back a bad update, keep the agent definition in Git alongside the app that uses it.
+
+You can still create an agent in the portal, with the SDK, or through REST. To deploy from Git, use the Azure Developer CLI (`azd`) and GitHub Actions as shown in the [setup guide](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/set-up-cicd-prompt-agent?view=foundry).
+
+![CI/CD for prompt agents: store the definition in Git, deploy a candidate, test it, then promote it.](https://devblogs.microsoft.com/foundry/wp-content/uploads/sites/89/2026/12/cicd-for-microsoft-foundry-prompt-agents-social.webp)
+
+## How the prompt agent deployment pipeline works
+
+A prompt agent definition lists the model, instructions, and tools. Once you save a version, you can’t edit it. For example, if you change the prompt, Foundry creates a new version, but the agent keeps the same endpoint. That way, you can test a new version before you switch traffic to it. See [how agent versions and endpoints work](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/configure-agent).
+
+Unlike the [hosted-agent workflow](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/set-up-cicd-hosted-agent), this pipeline deploys a definition, not app code. It uses a project you already have, so it doesn’t create Azure resources or build a container. Both workflows use GitHub Actions and sign in to Azure with OpenID Connect (OIDC).
+
+## Set up CI/CD for prompt agents
+
+First, make sure you have a Foundry project with a deployed model, an `azd` prompt agent project you’ve deployed at least once, and a GitHub repo with a `main` branch. To create your first agent, follow the [prompt agent quickstart](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent?tabs=azd#create-a-prompt-agent). Prompt agent support in `azd` is in preview, so check the [pipeline prerequisites](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/set-up-cicd-prompt-agent?view=foundry#prerequisites) before you start. For more on the tools behind the pipeline, see the [Foundry extension for Azure Developer CLI](https://devblogs.microsoft.com/foundry/microsoft-foundry-azure-developer-cli-ga/).
+
+Use a test agent for this guide. If your agent already serves production traffic, [pin its endpoint](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/configure-agent#select-the-active-agent-version) to a version you trust before you deploy. By default, the endpoint follows the latest version, so a new version can get traffic before your checks run.
+
+The workflow calls your model, so you’ll pay for the tokens it uses. Tools and knowledge connections can cost extra. See [Foundry Agent Service pricing](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/).
+
+### 1. Keep the definition in Git
+
+Put the agent’s project folder at the root of your repo. Commit `azure.yaml`, `.gitignore`, and any folders the project uses, but leave the `.azure` environment folder out of Git. If the project is already a Git repo, follow the quickstart so you don’t copy its `.git` folder into the parent repo.
+
+The `azure.yaml` file describes the agent and points to your Foundry project. As a result, you can review a prompt change in the same pull request as the app code that uses it.
+
+### 2. Connect GitHub to the project
+
+Next, set up a Microsoft Entra app and service principal with an OIDC federated credential for your repo’s `main` branch. Give the principal the **Foundry User** role on the project. The Contributor role alone doesn’t let the workflow deploy or call the agent.
+
+In GitHub, open **Settings** > **Secrets and variables** > **Actions** > **Variables** and add these values as variables, not secrets:
+
+- `AZURE_CLIENT_ID`, `AZURE_TENANT_ID`, and `AZURE_SUBSCRIPTION_ID`
+- `AZURE_LOCATION`, `AZURE_AI_PROJECT_ID`, and `FOUNDRY_PROJECT_ENDPOINT`
+
+Set `AZURE_AI_PROJECT_ID` to the full Azure resource ID and `FOUNDRY_PROJECT_ENDPOINT` to the Foundry project endpoint. You don’t need a variable for the model because `azure.yaml` already names the deployment. Any workflow on `main` can use the OIDC credential, so protect the branch and review changes to your workflows.
+
+### 3. Deploy and check the agent
+
+To run CI/CD for prompt agents, copy the [full GitHub Actions workflow](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/set-up-cicd-prompt-agent?view=foundry#add-the-deployment-workflow) into `.github/workflows/prompt-agent-cd.yml`. Then replace `your-agent-name` in the working directory with your project folder. Use the agent service key from `azure.yaml` for `AGENT_NAME`. Keep `azd` and the Foundry extension pinned to versions you’ve tested.
+
+The excerpt below leaves out setup steps and wasn’t tested on its own. Use the full workflow from the quickstart to run the example.
+
+```yaml
+name: Prompt agent CI/CD
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write # Required for GitHub OIDC sign-in.
+
+concurrency:
+  group: prompt-agent-deployment
+  cancel-in-progress: false
+
+jobs:
+  deploy-and-check:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+        working-directory: ./your-agent-name # customize: your agent project directory
+    env:
+      AZURE_CLIENT_ID: ${{ vars.AZURE_CLIENT_ID }}
+      # ... the other five repository variables from step 2
+      AZURE_ENV_NAME: ci
+      AGENT_NAME: your-agent-name # customize: your agent service key in azure.yaml
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      # ... install azd and the Foundry extension (customize: pinned versions you tested)
+      # ... check configuration, sign in with GitHub OIDC, and configure the azd environment
+      - name: Deploy prompt agent
+        run: |
+          set -euo pipefail
+          azd deploy --all --no-prompt
+      - name: Show agent and check invocation
+        run: |
+          set -euo pipefail
+          azd ai agent show "$AGENT_NAME" --no-prompt
+          azd ai agent invoke "$AGENT_NAME" "Reply with a short greeting." \
+            --new-conversation --timeout 120 --no-prompt >/dev/null
+          echo "Deployment and CLI invocation completed successfully."
+```
+
+Finally, push the project and workflow to `main`, or run the workflow by hand from the Actions tab on `main`. It signs in with OIDC, selects your project, and deploys every service in `azure.yaml` with `azd deploy --all`. Then it calls the agent in a new conversation.
+
+A green run means the deploy and the CLI call both ran without errors. However, the check doesn’t read the agent’s reply or prove that the call used the version you just deployed.
+
+## Extend the prompt agent release workflow
+
+When you use CI/CD for prompt agents in production, keep traffic on a version you trust until the candidate passes your tests. After the deploy, check that the production endpoint is still pinned.
+
+The quickstart suggests looking up the latest version in the Foundry portal, but the runner doesn’t save the deploy output. Also, the workflow’s `concurrency` setting can’t stop another tool or workflow from deploying a version. So agree on who can deploy while you test, and record the candidate’s version rather than assuming it’s the latest.
+
+Next, run regression tests on tasks your users do often. For example, you can check whether the agent follows its instructions or calls the right tool. The [Foundry blog’s guide to quality and safety metrics](https://devblogs.microsoft.com/foundry/evaluation-metrics-azure-ai-foundry/) gives more examples. In the [agent evaluation setup](https://learn.microsoft.com/en-us/azure/foundry/observability/how-to/evaluate-agent#run-an-evaluation), set `version` on the `azure_ai_agent` target to the candidate’s version. Otherwise, the evaluation runs against the latest version. Decide which checks must pass and make the pipeline enforce them before you send traffic to the new version.
+
+Once the candidate passes, open the agent in the Foundry portal, expand **Publish**, and select the tested version. If you need to roll back, switch back to the version that worked before.
+
+## Get started
+
+**New to prompt agents?** Start with the [create a prompt agent quickstart](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-agent?tabs=azd) to set up your first agent and `azd` project.
+
+**Ready to add CI/CD for prompt agents?** Use the [GitHub Actions quickstart](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/set-up-cicd-prompt-agent?view=foundry) for the full workflow, sign-in settings, and cleanup steps. Then add the checks your team wants to pass before a release.
+
+**Building hosted agents instead?** See the [hosted-agent CI/CD quickstart](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/set-up-cicd-hosted-agent) for container-based deployments.

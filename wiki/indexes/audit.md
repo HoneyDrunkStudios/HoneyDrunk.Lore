@@ -590,3 +590,7 @@ Operator: Codex executing the authorized Honeyclaw workflow. Read and ingested 4
 ## 2026-12-16 daily compile
 
 2026-12-16T09:05:43-05:00 · Codex ran the Honeyclaw workflow. Ingested 15 captures into 11 existing articles. Reconciled 1,802 sources, 67 topics and 1,320 dated questions, including 10 new questions. Preserved prior claims about the .NET decision API, VS Code scanning and Transform Processor stability. No new query evidence or privacy redactions. See the [December 15 receipt](https://github.com/HoneyDrunkStudios/HoneyDrunk.Lore/blob/dc2615f74d424cb6467097b9193b57f3d84eb9d9/output/lore-ingest-last-run.md) and the [current receipt](../../output/lore-ingest-last-run.md) for the source mappings.
+
+## 2026-12-17 daily compile
+
+2026-12-17T09:05:16-05:00 · Codex ran the Honeyclaw workflow. Compiled 15 captures into eight existing articles and reconciled 1,817 sources, 67 topics and 1,333 dated questions. Added 13 questions. Preserved the earlier GitHub CLI opt-in and Azure DevOps policy preview. No new query evidence or privacy redactions. See the [December 16 receipt](https://github.com/HoneyDrunkStudios/HoneyDrunk.Lore/blob/3bd6667cbbe26a58008b1a66f61b5cfa3f70b641/output/lore-ingest-last-run.md) and [current receipt](../../output/lore-ingest-last-run.md) for the source mappings.

@@ -2392,3 +2392,39 @@ The December 2 notice extends worker TLS eligibility to Basic and new Standard d
 Entities: Azure App Service (project), transport encryption (concept), plan selection (decision).
 
 Check both connections independently. Measure worker CPU and response time under realistic connection reuse before paying for a larger plan. See [[distributed-systems-patterns#Identity after gateway TLS termination]].
+
+## What a Linux App Service rollback restores
+
+Microsoft’s Linux preview keeps the two preceding code deployments in app storage. Kudu restores the selected code, restarts the app and records a new history entry. App settings and connection strings retain their current values. Another deployment displaces the oldest copy. confidence: 1 source, last-confirmed 2026-12-17 (archived capture). [Source](../raw/2026-12-17-rss-azure-app-service-linux-rollback.md)
+
+Entities: Azure App Service and Kudu (projects), code rollback (concept).
+
+Recovery depends on the older package working with the surviving configuration. Tag known-good packages and rehearse a setting change alongside a code change in staging. Data recovery still needs a separate backup plan.
+
+## Replacing global Azure DevOps PATs
+
+Microsoft schedules retirement of global personal access tokens in Azure DevOps Services for January 27, 2027. Its organization allowlist can block creation and regeneration while existing tokens continue until expiry or retirement. The restriction defaults to off. Microsoft recommends federated service connections for cross-organization pipelines, managed identities or service principals for services, and OAuth for interactive Git. confidence: 1 source, last-confirmed 2026-12-17 (archived capture). [Source](../raw/2026-12-17-rss-azure-devops-pat-migration.md)
+
+Entities: Azure DevOps Services and Microsoft Entra ID (projects), PAT allowlist (concept).
+
+Migration depends on the workload. Inventory global tokens separately from organization-scoped exceptions and record an owner and replacement date for each exception. The guidance distinguishes on-premises Azure DevOps Server, where it recommends Windows authentication when available.
+
+The January 2025 guidance described the organization restriction as a preview. superseded-by: [[azure-agent-automation-and-identity#Replacing global Azure DevOps PATs]] · 2026-12-17T09:05:16-05:00 · Microsoft’s December refresh says the policy has shipped. Enabling it remains an administrative choice. [Publisher history](../raw/2026-12-17-rss-azure-devops-pat-migration.md)
+
+## When a Cosmos DB write is final
+
+The Cosmos DB for NoSQL preview uses two-phase commit across partitions, containers or databases within one account and write region. The .NET example uses a stale ETag to trigger a 412 and abort all transaction writes. The preview requires enrollment and provisioned throughput with one write region. It limits each transaction to 100 operations and 2 MB and carries no SLA. Standard mode reports the final outcome. FastResponse can return while work continues, and secondary regions may temporarily show different versions across partitions. confidence: 1 source, last-confirmed 2026-12-17 (archived capture). [Source](../raw/2026-12-17-rss-cosmosdb-dotnet-distributed-transactions.md)
+
+Entities: Azure Cosmos DB (project), Microsoft.Azure.Cosmos (library), snapshot read (concept).
+
+Keep transactional batch for one key in one container. When a receipt depends on a final outcome, use Standard mode and read the participating items in one snapshot. Recompute a rejected proposal from fresh state. See [[distributed-systems-patterns]].
+
+Both the Build announcement and the follow-up describe cross-partition transactions as a preview. Only the follow-up documents the response modes above. confidence: 2 sources, last-confirmed 2026-12-17 (same publisher). [Build](../raw/2026-06-04-web-azure-cosmos-db-blog-announced-at-ms-build-2026-azure-cosmos-db-mcp-to.md) · [Transaction example](../raw/2026-12-17-rss-cosmosdb-dotnet-distributed-transactions.md)
+
+## Pinning the Foundry version under test
+
+Microsoft’s prompt agent example uses GitHub Actions and the preview Azure Developer CLI integration to deploy an immutable definition. The endpoint follows the newest version by default. The sample discards the reply and records no candidate version. Another deployer can change which version an unpinned evaluation reaches. confidence: 1 source, last-confirmed 2026-12-17 (archived capture). [Source](../raw/2026-12-17-rss-foundry-prompt-agent-cicd.md)
+
+Entities: Foundry Agent Service and GitHub Actions (projects), azure.yaml (file), version pinning (concept).
+
+Pin production before deployment and confirm it stays pinned. Record the candidate ID, target it explicitly in regression tests and promote that same ID only after checking replies and tool calls. Retain the former ID for rollback. A successful sample run establishes deployment and invocation only. See [[agent-evaluation-and-benchmarks]].

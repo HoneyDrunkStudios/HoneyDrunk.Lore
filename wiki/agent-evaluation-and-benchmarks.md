@@ -2062,3 +2062,21 @@ Entities: Harbor (project), incident replay and evaluation leakage (concepts).
 Sanitize the fixture and retain only the context needed to reproduce the failure. A small incident set can expose regressions but gives weak evidence for close model rankings.
 
 **Stronger support for testing the grader.** Across a booking simulation, a mobile permission test and an incident replay proposal, the useful check is whether the grader rejects a known failure while accepting valid alternatives. The examples support that design principle. Their scores do not transfer between tasks. confidence: 3 sources, last-confirmed 2026-12-15. [Booking](../raw/2026-12-15-rss-google-tuning-agent-evaluation-metrics.md) · [Maestro](../raw/2026-12-15-rss-infoq-maestro-mcp-mobile-testing.md) · [Incident replay](../raw/2026-12-15-rss-marquardt-postmortems-as-evals.md) See [[mobile-ai-and-react-native-2026#Testing visible but disabled controls]].
+
+## Separating skill selection from answer quality
+
+GitHub recommends leaving the skill name out of test requests and grading activation separately from the result. Its Copilot Evals walkthrough uses a minimal skill as a baseline, checks a case requiring correction and suggests an unrelated request where no skill should load. confidence: 1 source, last-confirmed 2026-12-17 (archived capture). [Source](../raw/2026-12-17-rss-github-copilot-skill-evals.md)
+
+Entities: GitHub Copilot Evals and Vally (projects), SKILL.md (file), skill selection (concept).
+
+Read the responses alongside the scores. Preserve the original criteria when iterating and check that examples have not leaked into the skill. Repeat with fixed stimuli and graders before comparing model cost or latency. This is a method, with no measured gain for a particular skill.
+
+## Testing what a skill adds in Harbor
+
+Google reports 0 of 36 passing trials without a fictional company’s expense policy and 36 of 36 with it, across six tasks, two models and three runs each. Thirty baseline trials timed out searching for rules. The example uses a hidden post-run check of the saved report, while the trajectory records whether the agent opened the skill. Google labels managed Harbor execution a public preview. confidence: 1 source, last-confirmed 2026-12-17 (archived capture). [Source](../raw/2026-12-17-rss-google-harbor-sandbox-agent-evals.md)
+
+Entities: Harbor and Gemini evaluation service (projects), Agent Trajectory Interchange Format (concept), tests/test.sh (file).
+
+Only the skill supplied the policy rules. To isolate the value of skill packaging, add a third condition with identical rules supplied directly. Keep the same inputs and grader. First verify that doing nothing fails and the reference solution passes.
+
+**Stronger support for testing skills across models.** GitHub proposes repeated comparisons, Google measures policy access and Hugging Face reports a smaller model mistaking documentation for an executable tool. Together they support tracking task success and skill use per model. The direction of the effect remains task-specific. confidence: 3 sources, last-confirmed 2026-12-17. [GitHub](../raw/2026-12-17-rss-github-copilot-skill-evals.md) · [Google](../raw/2026-12-17-rss-google-harbor-sandbox-agent-evals.md) · [Hugging Face](../raw/2026-06-19-web-huggingface-co-is-it-agentic-enough-benchmarking-open-models-on-your-own-tooling.md)

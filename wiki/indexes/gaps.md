@@ -2,6 +2,13 @@
 
 Questions the wiki cannot currently answer. Populated by the Query operation when synthesis falls short, and by the Lint operation when entities are referenced but lack a backing page.
 
+## Compile status: 2026-12-17
+
+Added 13 questions and retained all 1,320 earlier entries for a total of 1,333. Two earlier questions gained evidence and remain open.
+
+- October 28 · [[git-storage-and-version-control-infrastructure#Many small repositories or one busy repository]] separates repository creation rate from contention within one repository. Durability and freshness under failure still need workload tests.
+- November 27 · [[multi-agent-architectures#Measuring time to the same score]] adds a way to compare elapsed time at a fixed score. A local comparison still needs equal information and matched budgets.
+
 ## Compile status: 2026-12-16
 
 Added 10 questions to the existing 1,310. All 1,320 remain on record. Five earlier questions gained evidence without closing.
@@ -1761,3 +1768,19 @@ Reconciled 1034 dated gap entries alongside the current 67-page catalog at 2026-
 - Which checks reject an unauthorized caller before a shared workflow runs, and can a reviewer trace each allowed call back to its initiating session? - surfaced 2026-12-16 - context: [[mcp-tool-governance-and-app-surfaces#Who authorizes a workflow invoked through a skill]], [capture](../../raw/2026-12-16-rss-n8n-workflows-in-skills.md).
 - Which Mono dependencies does Project Auditor flag, and which static state or subscriptions survive a second Play Mode entry? - surfaced 2026-12-16 - context: [[unity-3d-and-realtime-vfx-patterns#Preparing for CoreCLR with Unity 6.7 LTS]], [capture](../../raw/2026-12-16-rss-unity-6-7-lts.md).
 - At realistic object counts, does centralized dispatch save frame time after registration churn while ticking each active object exactly once? - surfaced 2026-12-16 - context: [[unity-3d-and-realtime-vfx-patterns#Measuring Update dispatch in a Mono player]], [capture](../../raw/2026-12-16-rss-unity-update-manager-benchmark.md).
+
+## 2026-12-17
+
+- Does the supporting hand stay planted as the other hand changes grip at every permitted camera angle? - surfaced 2026-12-17 - context: [[technical-art-community-and-talent-signals#Polishing a grip through a camera orbit]], [capture](../../raw/2026-12-17-rss-80lv-motion-capture-animation.md).
+- Can the previous tagged build start with the current settings, and which configuration changes must be reversed separately? - surfaced 2026-12-17 - context: [[azure-agent-automation-and-identity#What a Linux App Service rollback restores]], [capture](../../raw/2026-12-17-rss-azure-app-service-linux-rollback.md).
+- Which workloads still depend on global PATs, and can each replacement complete its least-privilege operation before the announced cutoff? - surfaced 2026-12-17 - context: [[azure-agent-automation-and-identity#Replacing global Azure DevOps PATs]], [capture](../../raw/2026-12-17-rss-azure-devops-pat-migration.md).
+- At what pan or tilt does a layered drawing first distort enough to require a redraw or a 3D replacement? - surfaced 2026-12-17 - context: [[technical-art-community-and-talent-signals#Finding the limits of a hybrid storyboard]], [capture](../../raw/2026-12-17-rss-blender-hybrid-storyboards.md).
+- After a stale ETag abort, does a write-region snapshot show only the independent change, and when do secondary readers converge? - surfaced 2026-12-17 - context: [[azure-agent-automation-and-identity#When a Cosmos DB write is final]], [capture](../../raw/2026-12-17-rss-cosmosdb-dotnet-distributed-transactions.md).
+- Can the grid switch to remote filtering without loading all rows or bypassing the server checks used for individual and bulk edits? - surfaced 2026-12-17 - context: [[dotnet-runtime-and-mobile-2026#Testing a component before the dataset grows]], [capture](../../raw/2026-12-17-rss-dotnet-application-design-for-growth.md).
+- If a second deployment intervenes, can the release record prove which version was evaluated, which served traffic and which was promoted? - surfaced 2026-12-17 - context: [[azure-agent-automation-and-identity#Pinning the Foundry version under test]], [capture](../../raw/2026-12-17-rss-foundry-prompt-agent-cicd.md).
+- Which scripts or HTTPS Git helpers retain copied credentials past expiry, and do they recover on the next authenticated operation? - surfaced 2026-12-17 - context: [[github-copilot-and-app-token-changes#Refreshing GitHub CLI credentials]], [capture](../../raw/2026-12-17-rss-github-cli-expiring-oauth-tokens.md).
+- Can each queued alert be traced to a reviewed change and a clean rescan, including when a session fixes only part of a batch? - surfaced 2026-12-17 - context: [[github-copilot-and-app-token-changes#Tracking a queued code scanning fix]], [capture](../../raw/2026-12-17-rss-github-code-scanning-autofix-api.md).
+- On unseen requests, how often does a model skip a needed skill, load it unnecessarily or give a wrong answer after reading it? - surfaced 2026-12-17 - context: [[agent-evaluation-and-benchmarks#Separating skill selection from answer quality]], [capture](../../raw/2026-12-17-rss-github-copilot-skill-evals.md).
+- Does a discoverable skill improve accuracy or cost when the control receives exactly the same rules in its prompt? - surfaced 2026-12-17 - context: [[agent-evaluation-and-benchmarks#Testing what a skill adds in Harbor]], [capture](../../raw/2026-12-17-rss-google-harbor-sandbox-agent-evals.md).
+- Which characters do viewers confuse at gameplay size in silhouette, in grayscale against the level and during movement? - surfaced 2026-12-17 - context: [[technical-art-community-and-talent-signals#Recognizing a character at gameplay size]], [capture](../../raw/2026-12-17-rss-unity-character-design.md).
+- On target devices, does releasing under an overlay stop movement and allow a fresh press without stealing a valid hold from another finger? - surfaced 2026-12-17 - context: [[unity-3d-and-realtime-vfx-patterns#Recovering a joystick after focus loss]], [capture](../../raw/2026-12-17-rss-unity-joystick-pointer-recovery.md).

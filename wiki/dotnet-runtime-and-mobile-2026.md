@@ -1936,3 +1936,11 @@ Entities: .NET 10 and 11 (projects), NuGet (project), package servicing (concept
 Check resolved package versions alongside runtime and build image inventories. The bulletin cannot establish deployment status.
 
 Three Microsoft publications place the end of .NET 8 and 9 support on November 10, 2026. The December bulletin confirms that servicing ended. This strengthens the lifecycle date only. confidence: 3 sources, last-confirmed 2026-12-15 (one publisher). [July notice](../raw/2026-07-04-web-net-8-and-net-9-will-reach-end-of-support-on-november-10-2026-net-blog.md) · [November release](../raw/2026-11-11-rss-announcing-net-11.md) · [December bulletin](../raw/2026-12-15-rss-dotnet-december-2026-servicing.md)
+
+## Testing a component before the dataset grows
+
+A Visual Studio article uses Blazor grids, invoice exports and booking calendars to illustrate three design choices. Test remote paging and filtering with realistic data, prepare report calculations once for multiple formats and enforce edit permissions and booking conflicts on the server. confidence: 1 source, last-confirmed 2026-12-17 (archived capture). [Source](../raw/2026-12-17-rss-dotnet-application-design-for-growth.md)
+
+Entities: Blazor (project), Syncfusion Blazor DataGrid (library), server-side validation (concept).
+
+Keep business rules fixed when changing the renderer. Compare totals across PDF and spreadsheet output and replay an unauthorized edit outside the grid. The article promotes a component vendor and supplies no comparative benchmark. See [[api-testing-and-verification]].

@@ -2,6 +2,10 @@
 
 Auto-maintained by the Ingest and Compile operations. Every file added to `raw/` gets an entry here once it has been ingested.
 
+## Compile coverage: 2026-12-17
+
+Ingested 15 captures into eight existing articles. Each of the 1,817 raw documents has one dated entry. The 13 query outputs added no new evidence.
+
 ## Compile coverage: 2026-12-16
 
 Ingested 15 captures into 11 existing articles. All 1,802 raw documents have one dated entry each. The 13 query outputs contributed no new evidence.
@@ -2307,3 +2311,21 @@ Per-source authority is not tracked here; it is judged at contradiction-resoluti
 - [Unity 6.7 LTS: The best Unity to date, and a bridge to Unity 7](../../raw/2026-12-16-rss-unity-6-7-lts.md) - Preparing for CoreCLR with Unity 6.7 LTS in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-16
 - [Automate 3D data prep with AI agents and pipelines: Four workflows from Unity experts](../../raw/2026-12-16-rss-unity-automated-3d-data-preparation.md) - Reviewing automated 3D conversion in [[ai-assisted-game-development-pipelines]]. - ingested 2026-12-16
 - [10,000 Update() calls in Unity: one manager loop was 2.8x faster, and even empty Updates cost more than the manager](../../raw/2026-12-16-rss-unity-update-manager-benchmark.md) - Measuring Update dispatch in a Mono player in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-16
+
+## 2026-12-17
+
+- [Crafting Moves That Feel Natural Using Motion Capture for Resonance: A Plague Tale Legacy](../../raw/2026-12-17-rss-80lv-motion-capture-animation.md) - Polishing a grip through a camera orbit in [[technical-art-community-and-talent-signals]]. - ingested 2026-12-17
+- [Evidence from scaling agents at Anthropic](../../raw/2026-12-17-rss-anthropic-scaling-agent-teams.md) - Measuring time to the same score in [[multi-agent-architectures]]. - ingested 2026-12-17
+- [Roll back a bad deployment in one click on Azure App Service for Linux](../../raw/2026-12-17-rss-azure-app-service-linux-rollback.md) - What a Linux App Service rollback restores in [[azure-agent-automation-and-identity]]. - ingested 2026-12-17
+- [Reduce PAT usage in Azure DevOps: 2026 refresh](../../raw/2026-12-17-rss-azure-devops-pat-migration.md) - Replacing global Azure DevOps PATs in [[azure-agent-automation-and-identity]]. - ingested 2026-12-17
+- [Story Tools: Hybrid Approach to Storyboards in Blender](../../raw/2026-12-17-rss-blender-hybrid-storyboards.md) - Finding the limits of a hybrid storyboard in [[technical-art-community-and-talent-signals]]. - ingested 2026-12-17
+- [All or nothing: distributed transactions in Azure Cosmos DB](../../raw/2026-12-17-rss-cosmosdb-dotnet-distributed-transactions.md) - When a Cosmos DB write is final in [[azure-agent-automation-and-identity]]. - ingested 2026-12-17
+- [Anticipating complexity without overengineering your .NET applications](../../raw/2026-12-17-rss-dotnet-application-design-for-growth.md) - Testing a component before the dataset grows in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-17
+- [CI/CD for prompt agents in Microsoft Foundry](../../raw/2026-12-17-rss-foundry-prompt-agent-cicd.md) - Pinning the Foundry version under test in [[azure-agent-automation-and-identity]]. - ingested 2026-12-17
+- [GitHub CLI: Expiring tokens by default for new sign-ins](../../raw/2026-12-17-rss-github-cli-expiring-oauth-tokens.md) - Refreshing GitHub CLI credentials in [[github-copilot-and-app-token-changes]]. - ingested 2026-12-17
+- [Assign code scanning alerts to agentic autofix via REST API](../../raw/2026-12-17-rss-github-code-scanning-autofix-api.md) - Tracking a queued code scanning fix in [[github-copilot-and-app-token-changes]]. - ingested 2026-12-17
+- [How to use evals to make GitHub Copilot more effective](../../raw/2026-12-17-rss-github-copilot-skill-evals.md) - Separating skill selection from answer quality in [[agent-evaluation-and-benchmarks]]. - ingested 2026-12-17
+- [Evaluating sandbox agents with Harbor on Gemini platform](../../raw/2026-12-17-rss-google-harbor-sandbox-agent-evals.md) - Testing what a skill adds in Harbor in [[agent-evaluation-and-benchmarks]]. - ingested 2026-12-17
+- [Scaling Git for Agents: Inside Cloudflare’s 40 Million Repository Architecture](../../raw/2026-12-17-rss-infoq-git-storage-at-scale.md) - Many small repositories or one busy repository in [[git-storage-and-version-control-infrastructure]]. - ingested 2026-12-17
+- [How to design a recognizable character for your video game](../../raw/2026-12-17-rss-unity-character-design.md) - Recognizing a character at gameplay size in [[technical-art-community-and-talent-signals]]. - ingested 2026-12-17
+- [When OnPointerUp never comes: fixing a virtual joystick that got stuck in Unity](../../raw/2026-12-17-rss-unity-joystick-pointer-recovery.md) - Recovering a joystick after focus loss in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-17

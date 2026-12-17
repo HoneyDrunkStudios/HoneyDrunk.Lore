@@ -2126,3 +2126,27 @@ Blender’s compiler uses a Light Iteration Zone for nodes between Material Ligh
 Entities: Blender EEVEE (project), Light Iteration Zone (concept), per-light shading (concept).
 
 First match the built-in diffuse result with two overlapping lights, then vary one ramp. The project calls the core feature complete and describes indirect lighting controls as future work. Treat this separately from the earlier [[technical-art-community-and-talent-signals#Framing the return to the castle|Blender 3.6 workflow]].
+
+## Polishing a grip through a camera orbit
+
+The Resonance team used reference video to animate untracked fingers in MotionBuilder. Differences between the recorded and virtual props changed the reach. In the boat sequence the player could orbit the character, exposing any slip as one hand released the pole and the other took the load. confidence: 1 source, last-confirmed 2026-12-17 (archived capture). [Source](../raw/2026-12-17-rss-80lv-motion-capture-animation.md)
+
+Entities: Resonance (project), MotionBuilder (project), hand contact (concept).
+
+The review uses the original acting as a timing reference. Inspect the plant, weight transfer and regrip from the full playable camera range. This interview gives no reliable estimate of labor per second of animation.
+
+## Finding the limits of a hybrid storyboard
+
+Blender Story Tools uses a Sequencer Edit Scene to assemble timed shots. Scene Time Synchronization keeps a shot aligned with the edit while an artist revises it. Grease Pencil poses can share a 3D set across views. A layered drawing can supply parallax until a wide pan or tilt exposes distortion. confidence: 1 source, last-confirmed 2026-12-17 (archived capture). [Source](../raw/2026-12-17-rss-blender-hybrid-storyboards.md)
+
+Entities: Blender Story Tools and Grease Pencil (projects), Edit Scene (concept).
+
+Block the widest camera move first. Redraw at the first visible distortion or move that layer into geometry. The project lists a dedicated Sequencer datablock and improved voiceover support as future work. See [[game-camera-systems]].
+
+## Recognizing a character at gameplay size
+
+Unity’s design guide uses a solid silhouette to check outline and negative space, then a grayscale scene to check separation from the background. It recommends consistent proportions and a distinctive walk or idle pose when adapting a shared model. confidence: 1 source, last-confirmed 2026-12-17 (archived capture). [Source](../raw/2026-12-17-rss-unity-character-design.md)
+
+Entities: Unity Spark (project), silhouette and value contrast (concepts).
+
+Show the cast at the intended camera distance with facial detail and color removed. Test a moving clip after the still. Treat suggested shape associations as design hypotheses until viewers identify the characters reliably.

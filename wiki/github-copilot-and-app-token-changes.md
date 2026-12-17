@@ -641,3 +641,21 @@ GitHub’s December 15 notice includes Copilot harness sessions in VS Code 1.149
 Entities: GitHub Copilot (project), VS Code 1.149 (project), on-demand review (concept).
 
 Check preview policy and opt-in state before interpreting a clean review. Keep history checks separate. The scheduled default remains a forecast, and the notice excludes Lite Copilot code reviews from secret scanning.
+
+## Refreshing GitHub CLI credentials
+
+GitHub CLI 2.108 requests expiring tokens by default for new browser device-flow OAuth sign-ins on GitHub.com, GHE.com and Enterprise Server 3.23 or later. Earlier servers fall back to non-expiring tokens. Existing credentials and user-supplied tokens stay unchanged. confidence: 1 source, last-confirmed 2026-12-17 (archived capture). [Source](../raw/2026-12-17-rss-github-cli-expiring-oauth-tokens.md)
+
+Entities: GitHub CLI (project), OAuth device flow and credential refresh (concepts).
+
+HTTPS Git can use the CLI as its credential helper. A script that caches a copy loses automatic refresh and should request the managed value when needed. Keep this separate from [[github-copilot-and-app-token-changes#User token expiry for new app registrations]].
+
+In October the CLI required an explicit opt-in for expiring OAuth tokens. superseded-by: [[github-copilot-and-app-token-changes#Refreshing GitHub CLI credentials]] · 2026-12-17T09:05:16-05:00 · GitHub’s December notice changes the default for eligible new sign-ins and deprecates the opt-in flag. [Publisher history](../raw/2026-12-17-rss-github-cli-expiring-oauth-tokens.md)
+
+## Tracking a queued code scanning fix
+
+GitHub’s REST API accepts up to 25 code scanning alerts from one repository per agentic autofix session. Assignment depends on repository write access, alert management permission and agentic autofix enabled for the repository. HTTP 202 confirms queueing. The notice covers eligible Code Security or Advanced Security customers on Enterprise Cloud, including data residency, and excludes Enterprise Server. confidence: 1 source, last-confirmed 2026-12-17 (archived capture). [Source](../raw/2026-12-17-rss-github-code-scanning-autofix-api.md)
+
+Entities: GitHub Code Security and Copilot (projects), agentic autofix (concept).
+
+Track each alert through review and a fresh scan of the resulting revision. A queue receipt alone leaves remediation unverified. See [[github-actions-platform-operations]].

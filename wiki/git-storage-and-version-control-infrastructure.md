@@ -120,3 +120,11 @@ Entities: Azure DevOps Enterprise Live Migrations (project), cutover (concept).
 Evidence limit: The announcement excludes standard GitHub Enterprise Cloud. A successful repository sync alone says nothing about builds or deployments after cutover.
 
 Preview behavior: customers scheduled a future cutover and processing could start later. superseded-by: [[git-storage-and-version-control-infrastructure#Live repository migration and cutover scope]] · 2026-12-04T15:47:09-05:00 · The GA announcement removes scheduled cutovers and allows customer initiation after initial sync.
+
+## Many small repositories or one busy repository
+
+InfoQ reports that Cloudflare Artifacts uses a Durable Object and SQLite per repository. A push stays hidden during verification. Git clients read compressed objects while direct queries use structured tables. The reported median repository size was 120 KB. The cited GitHub Rubicon test measured pushes to one repository. confidence: 1 source, last-confirmed 2026-12-17 (archived capture). [Source](../raw/2026-12-17-rss-infoq-git-storage-at-scale.md)
+
+Entities: Cloudflare Artifacts, Durable Objects and Project Rubicon (projects), write visibility (concept).
+
+Choose a benchmark by workload. Vary creation rate and idle time for disposable repositories, then vary contention on the same reference separately. Inspect visibility after an interrupted push. This secondary report cannot establish comparable capacity across providers.

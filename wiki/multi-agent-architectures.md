@@ -434,3 +434,11 @@ Hugging Face compared four agents on 60 held-out questions with a total generati
 Entities: HiddenBench (project), Qwen3-4B-Instruct-2507 (project), hidden-board control (concept).
 
 The shared case suggests that repeating a clue can help even when it adds no information. Compare against both voting and a single solver. The split case gives the solo solver only one seat’s private clues. Neither comparison establishes a wall-clock speedup.
+
+## Measuring time to the same score
+
+Anthropic compared teams of 10, 30 and 100 agents with equal total agent-hours across 14 internal tests. The target was the 100-agent team’s final score on each task. On average, reaching half that score took 100 agents about a quarter of the time and 2.5 times the output tokens of 10 agents. At 95% of the target, the larger team took about a tenth of the time and 1.14 times the output tokens. confidence: 1 source, last-confirmed 2026-12-17 (archived capture). [Source](../raw/2026-12-17-rss-anthropic-scaling-agent-teams.md)
+
+Entities: Claude Fable 5.2 (project), time to target (concept), team size (decision).
+
+The apparent return depends on where measurement stops. Set an acceptance threshold before comparing teams and include setup time, review and total cost. The internal study uses output tokens as a compute proxy. Its separate estimate of human work hours cannot establish a productivity multiplier. See [[agent-evaluation-and-benchmarks]].
