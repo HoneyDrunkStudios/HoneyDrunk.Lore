@@ -855,3 +855,13 @@ Xbox reports removing up-front concept approval and allowing ID@Xbox participant
 Entities: ID@Xbox and Xbox Playtest (projects), release certification (concept).
 
 Evidence limit: Platform announcement. The CLI is described as a public preview. Studio enrollment, hardware setup and release acceptance require separate evidence.
+
+## Diagnosing repeated failures in a playtest
+
+Unity recommends watching where a player fails and changing one variable at a time. An unseen hit suggests checking the warning. A late jump suggests testing an input grace period. A long return trip can make an otherwise manageable encounter feel punishing. Repeated use of one move can signal a dominant strategy.
+
+Entities: Unity Spark (project), attack telegraph (concept), checkpoint placement (decision).
+
+Hold damage constant and test a clearer warning, then restore the original and try a closer checkpoint. Record whether players anticipate the attack, how often they retry and how long retries take. Treat this as design guidance until playtests establish the cause. See [[unity-3d-and-realtime-vfx-patterns]].
+
+confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-unity-difficulty-and-balancing.md)

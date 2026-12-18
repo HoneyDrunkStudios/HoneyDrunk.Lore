@@ -2711,3 +2711,13 @@ In one mobile RPG, lifting a finger while focus was elsewhere left the joystick 
 Entities: Unity Input System (library), pointer ownership (concept), virtual joystick (concept).
 
 Reproduce those checks with the installed package, including a sustained hold and a second finger. The report gives no iOS result.
+
+## Building a Hangul atlas for older TextMeshPro
+
+A community patch for Black Future ’88 on Steam build 5740114 uses the game’s existing Noto Sans CJK font. It rasterizes the translated characters, converts glyphs to signed distance fields and registers a runtime fallback atlas. First dialogue pauses during construction and new characters can trigger another build. Legacy Text needed a separate fix for short boxes where truncation hid the entire line.
+
+Entities: TextMeshPro (library), BepInEx (library), KO.txt (file), glyph fallback (concept).
+
+Test a new nickname, a tagged item name and a number with different Korean particles. Check clipped lines separately from missing glyphs. Measure first display and rebuild cost. The plugin keeps its language preference outside the base save so removal leaves a supported language. The author reports testing only that build.
+
+confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-unity-runtime-textmeshpro-korean-atlas.md)

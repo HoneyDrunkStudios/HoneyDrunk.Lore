@@ -62,3 +62,13 @@ Migration placement depends-on supported OS dependencies, plan/region and valida
 ### Decision and quality notes
 
 Vendor modernization guidance, no subscription inventory or migration executed. This complements semantic modernization evidence without claiming equivalent AWS/Azure capabilities. Source-specific claims remain provisional; repeated captures and derived queries add no independent support. Open question: Which representative Windows web app validates installer/service/registry/share dependencies, identity, private networking, restart/scale recovery and rollback on the intended supported plan/region? See [[indexes/gaps]].
+
+## Stopping a stalled agent migration
+
+The InfoQ authors required repository evidence or an explicit unknown for each architecture finding. Their Propel-to-Eloquent migration uses a syntax tree to find references and checks each file with analysis and tests. Two consecutive identical errors stop the loop. Exhaustion or timeout restores the last passing file and records `FAILED_NEEDS_REVIEW`.
+
+Entities: Propel (library), Eloquent (library), migration manifest (file), repair budget (decision).
+
+Record approved exceptions before transforming code. Test interruption and recovery on a disposable change and verify behavior across files, including references resolved at runtime. The authors give three repair attempts as an example. The case supplies no universal retry limit. See [[ai-assisted-software-practice]].
+
+confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-infoq-evidence-based-agent-modernization.md)

@@ -442,3 +442,15 @@ Anthropic compared teams of 10, 30 and 100 agents with equal total agent-hours a
 Entities: Claude Fable 5.2 (project), time to target (concept), team size (decision).
 
 The apparent return depends on where measurement stops. Set an acceptance threshold before comparing teams and include setup time, review and total cost. The internal study uses output tokens as a compute proxy. Its separate estimate of human work hours cannot establish a productivity multiplier. See [[agent-evaluation-and-benchmarks]].
+
+## Comparing trained teammates with independent attempts
+
+Hugging Face trained Qwen3.5-9B on filtered interactions from four-agent teams. On AoPS Bench, four trained agents averaged 76.0% accuracy at 75,600 output tokens per problem. Sixteen base agents averaged 74.6% at about 360,000. Training on solo solutions improved solo accuracy but reduced four-agent accuracy from 69.8% to 60.6%.
+
+Entities: SmolSwarm-9B (project), AoPS Bench (project), self-distillation (concept).
+
+Team@k averages individual accuracy across teammates. A majority vote uses a different scoring rule. The reported latency comes from replay at fixed inference rates with measured tool times. For code tasks, compare one solver, independent votes and collaborating agents at matched budgets and measure elapsed time directly. See [[agent-evaluation-and-benchmarks]].
+
+confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-huggingface-smolswarm-agent-collaboration.md)
+
+Three experiments strengthen the case for reporting the scoring rule and resource budget together. HiddenBench scores solved questions under a generation cap, Anthropic measures time to a target under equal agent-hours, and SmolSwarm measures mean accuracy with token-matched controls. Their results cannot be pooled into one speedup. confidence: 3 sources, last-confirmed 2026-12-18 (two publishers, methodological support only). [HiddenBench](../raw/2026-12-16-rss-huggingface-agent-swarm-communication.md) · [Time to target](../raw/2026-12-17-rss-anthropic-scaling-agent-teams.md) · [SmolSwarm](../raw/2026-12-18-rss-huggingface-smolswarm-agent-collaboration.md)

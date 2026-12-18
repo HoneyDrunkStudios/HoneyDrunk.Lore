@@ -659,3 +659,17 @@ GitHub’s REST API accepts up to 25 code scanning alerts from one repository pe
 Entities: GitHub Code Security and Copilot (projects), agentic autofix (concept).
 
 Track each alert through review and a fresh scan of the resulting revision. A queue receipt alone leaves remediation unverified. See [[github-actions-platform-operations]].
+
+## Personal Copilot settings across cloud sessions
+
+GitHub’s December 17 announcement says cloud sessions can use personal skills, agents and instructions from `.copilot` in a selected dotfiles repository once sync is enabled. It reports availability on GitHub.com and Enterprise Cloud and describes Enterprise Server 3.25 as planned.
+
+Entities: GitHub Copilot (project), dotfiles repository (project), customization scope (concept).
+
+Keep personal settings free of secrets. Reproduce a session with sync off and on before attributing a result to repository instructions. The notice does not specify precedence when names collide.
+
+confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-github-copilot-cloud-dotfiles.md)
+
+Earlier scope · Personal files under the local home directory applied only on that machine. Cloud customizations came from each project repository.
+
+> superseded-by: [December 17 dotfiles announcement](../raw/2026-12-18-rss-github-copilot-cloud-dotfiles.md) · 2026-12-18T09:04:02-05:00 · GitHub explicitly extends personal settings to opted-in cloud sessions. Cloud sessions only receive the personal settings pushed to the selected repository with sync enabled.

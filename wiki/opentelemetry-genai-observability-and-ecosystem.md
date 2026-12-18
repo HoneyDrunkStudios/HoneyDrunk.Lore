@@ -1205,3 +1205,13 @@ OpenTelemetry reports stable Transform Processor support for traces, metrics and
 Entities: OpenTelemetry Collector Contrib (project), Transform Processor (library), OTTL (library), error handling (concept).
 
 A successful export count cannot prove a privacy transformation ran. Replay synthetic sensitive fields through a failing statement and inspect the exported payload and warnings. Debug logging can record the data before and after transformation.
+
+## Investigating a growing queue without assuming intent
+
+OpenTelemetry’s guide counts accepted and completed jobs once per logical job, tracks queue age and records authorization outcomes at the deciding service. A worker trace can continue the request or use a span link. Sampling can skew apparent failure rates. A trace ID supports correlation and carries no proof of identity.
+
+Entities: OpenTelemetry (project), span link (concept), authorization outcome (concept).
+
+Reconcile queued, running, canceled and failed jobs before inferring loss. Check delivery, compare operations over the same window and connect retained traces to policy decisions. Keep labels bounded and sensitive identifiers out of metrics. Use protected audit evidence to investigate intent. See [[cloud-security-monitoring-and-siem]].
+
+confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-opentelemetry-security-and-reliability.md)

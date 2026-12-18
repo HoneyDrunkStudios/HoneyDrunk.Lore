@@ -2,6 +2,13 @@
 
 Questions the wiki cannot currently answer. Populated by the Query operation when synthesis falls short, and by the Lint operation when entities are referenced but lack a backing page.
 
+## Compile status: 2026-12-18
+
+Added 13 questions and retained all 1,333 earlier entries for a total of 1,346. Two earlier questions gained evidence and remain open.
+
+- November 25 · [[legacy-modernization-and-ai-ready-systems#Stopping a stalled agent migration]] supplies a file-level rollback pattern. Cross-file behavior and reviewer effort still need measurement.
+- November 27 · [[multi-agent-architectures#Comparing trained teammates with independent attempts]] adds a mathematical comparison. A local task still needs equal information and measured latency.
+
 ## Compile status: 2026-12-17
 
 Added 13 questions and retained all 1,320 earlier entries for a total of 1,333. Two earlier questions gained evidence and remain open.
@@ -1784,3 +1791,19 @@ Reconciled 1034 dated gap entries alongside the current 67-page catalog at 2026-
 - Does a discoverable skill improve accuracy or cost when the control receives exactly the same rules in its prompt? - surfaced 2026-12-17 - context: [[agent-evaluation-and-benchmarks#Testing what a skill adds in Harbor]], [capture](../../raw/2026-12-17-rss-google-harbor-sandbox-agent-evals.md).
 - Which characters do viewers confuse at gameplay size in silhouette, in grayscale against the level and during movement? - surfaced 2026-12-17 - context: [[technical-art-community-and-talent-signals#Recognizing a character at gameplay size]], [capture](../../raw/2026-12-17-rss-unity-character-design.md).
 - On target devices, does releasing under an overlay stop movement and allow a fresh press without stealing a valid hold from another finger? - surfaced 2026-12-17 - context: [[unity-3d-and-realtime-vfx-patterns#Recovering a joystick after focus loss]], [capture](../../raw/2026-12-17-rss-unity-joystick-pointer-recovery.md).
+
+## 2026-12-18
+
+- Can viewers distinguish a mechanical movement from an external pull before the shot reveals the strings? - surfaced 2026-12-18 - context: [[technical-art-community-and-talent-signals#Making a miniature performance read at 24 fps]], [capture](../../raw/2026-12-18-rss-80lv-fool-stylized-animation-pipeline.md).
+- Which templates, feeds and skills can a fresh app resolve after accepting, declining and refreshing the same Aspire source? - surfaced 2026-12-18 - context: [[microsoft-dotnet-ai-stack#Reviewing an Aspire configuration source]], [capture](../../raw/2026-12-18-rss-aspire-configuration-sources.md).
+- Can two developers and CI provision independently, and which directory objects and grants survive teardown? - surfaced 2026-12-18 - context: [[azure-agent-automation-and-identity#Keeping Aspire development credentials out of production]], [capture](../../raw/2026-12-18-rss-aspire-entra-id-managed-identity.md).
+- Under concurrent imports and interactive reads, what cap keeps foreground latency acceptable after retries while meeting the import deadline? - surfaced 2026-12-18 - context: [[azure-agent-automation-and-identity#Diagnosing Cosmos DB bucket throttling]], [capture](../../raw/2026-12-18-rss-cosmosdb-throughput-buckets.md).
+- When a personal skill and a repository skill share a name, which revision does a new cloud session actually use? - surfaced 2026-12-18 - context: [[github-copilot-and-app-token-changes#Personal Copilot settings across cloud sessions]], [capture](../../raw/2026-12-18-rss-github-copilot-cloud-dotfiles.md).
+- Which proposed protections overlap active rulesets, and does a failing scan actually prevent a merge on the protected branch? - surfaced 2026-12-18 - context: [[github-actions-platform-operations#Previewing repository protections with gh secure]], [capture](../../raw/2026-12-18-rss-github-gh-secure-repository-settings.md).
+- Can the intended read-only identity retrieve a known finding in each state across page boundaries and distinguish denied access from an empty list? - surfaced 2026-12-18 - context: [[mcp-tool-governance-and-app-surfaces#Listing GitHub Code Quality findings]], [capture](../../raw/2026-12-18-rss-github-mcp-code-quality-findings.md).
+- Which incident windows match observed customer impact, and can we identify missing runs or stale locks before replaying a deployment? - surfaced 2026-12-18 - context: [[github-actions-platform-operations#Checking workflow state after an outage]], [capture](../../raw/2026-12-18-rss-github-november-availability-incidents.md).
+- After a restart with out-of-order completions, does replay produce the same records and shared metadata as a full rebuild? - surfaced 2026-12-18 - context: [[distributed-systems-patterns#Replaying coalesced DNS changes safely]], [capture](../../raw/2026-12-18-rss-infoq-cloudflare-targeted-dns-builds.md).
+- On previously reviewed changes, how many real defects survive verification or receive a low-risk rating despite affecting another service? - surfaced 2026-12-18 - context: [[ai-assisted-software-practice#Testing whether a review finding can be proved]], [capture](../../raw/2026-12-18-rss-openai-meesho-pull-request-review.md).
+- Can an investigator reconcile unique jobs across retries and correlate a retained worker trace with the policy decision when sampling drops other spans? - surfaced 2026-12-18 - context: [[opentelemetry-genai-observability-and-ecosystem#Investigating a growing queue without assuming intent]], [capture](../../raw/2026-12-18-rss-opentelemetry-security-and-reliability.md).
+- At the same encounter, does a clearer warning reduce missed dodges, or does a shorter return trip mainly change willingness to retry? - surfaced 2026-12-18 - context: [[gamedev-production-and-community-signals#Diagnosing repeated failures in a playtest]], [capture](../../raw/2026-12-18-rss-unity-difficulty-and-balancing.md).
+- On the target build, do new syllables stall rendering, do short labels and numeric particles display correctly after reload, and does removal restore a supported language? - surfaced 2026-12-18 - context: [[unity-3d-and-realtime-vfx-patterns#Building a Hangul atlas for older TextMeshPro]], [capture](../../raw/2026-12-18-rss-unity-runtime-textmeshpro-korean-atlas.md).

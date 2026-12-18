@@ -1647,3 +1647,13 @@ Delivery assessment uses flow and quality signals; interpretation depends-on sta
 ### Decision and quality notes
 
 First-party operating approach with external evidence summaries and a product promotion. No telemetry dashboard, targets or individual performance measures were introduced. Source-specific claims remain provisional; repeated reports, recaptures and derived queries add no independent support. Open question: Which stable delivery cohort pairs lead/recovery time, batch/review queues, severity/exposure counts and developer experience without treating PR volume as value or a target? See [[indexes/gaps]].
+
+## Testing whether a review finding can be proved
+
+Meesho’s mReview uses the Codex SDK. OpenAI’s case study describes separate agents for finding possible bugs and checking them against callers and dependent services. mReview filters unsupported claims, merges duplicates and posts blockers and warnings. Uncertainty raises risk. Automatic approval requires a low-risk rating and resolution of all comments.
+
+Entities: mReview (project), Codex SDK (library), review escalation (decision).
+
+In the reported test, identical prices would have hidden a swap between items. Assign distinct prices and assert each mapping, then deliberately swap two items to prove the test fails. Compare missed defects with resolved comments before changing review policy. The account provides no measured escape rate. See [[agent-evaluation-and-benchmarks]].
+
+confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-openai-meesho-pull-request-review.md)

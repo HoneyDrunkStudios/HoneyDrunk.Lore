@@ -2150,3 +2150,13 @@ Unity’s design guide uses a solid silhouette to check outline and negative spa
 Entities: Unity Spark (project), silhouette and value contrast (concepts).
 
 Show the cast at the intended camera distance with facial detail and color removed. Test a moving clip after the still. Treat suggested shape associations as design hypotheses until viewers identify the characters reliably.
+
+## Making a miniature performance read at 24 fps
+
+The FOOL team animated at 24 fps. The film uses dollhouse references for texture scale in a roughly 1:6 world. The team duplicated one Maya rig for the twins. One twin moved mechanically, while the other resisted an external pull. Framing usually hid their size until the filmmakers wanted the set to feel overwhelming.
+
+Entities: FOOL (project), Maya (project), perceived scale (concept).
+
+Try a short shot with a fixed frame rate. Vary the timing of the resistance and the camera distance separately. Ask viewers who controls the movement. The interview gives too little detail about its audience test to predict an emotional effect size.
+
+confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-80lv-fool-stylized-animation-pipeline.md)

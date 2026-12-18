@@ -2,6 +2,10 @@
 
 Auto-maintained by the Ingest and Compile operations. Every file added to `raw/` gets an entry here once it has been ingested.
 
+## Compile coverage: 2026-12-18
+
+Ingested 15 captures into 13 existing articles. All 1,832 raw documents have one dated entry each. The 13 query outputs supplied no new evidence.
+
 ## Compile coverage: 2026-12-17
 
 Ingested 15 captures into eight existing articles. Each of the 1,817 raw documents has one dated entry. The 13 query outputs added no new evidence.
@@ -2329,3 +2333,21 @@ Per-source authority is not tracked here; it is judged at contradiction-resoluti
 - [Scaling Git for Agents: Inside Cloudflare’s 40 Million Repository Architecture](../../raw/2026-12-17-rss-infoq-git-storage-at-scale.md) - Many small repositories or one busy repository in [[git-storage-and-version-control-infrastructure]]. - ingested 2026-12-17
 - [How to design a recognizable character for your video game](../../raw/2026-12-17-rss-unity-character-design.md) - Recognizing a character at gameplay size in [[technical-art-community-and-talent-signals]]. - ingested 2026-12-17
 - [When OnPointerUp never comes: fixing a virtual joystick that got stuck in Unity](../../raw/2026-12-17-rss-unity-joystick-pointer-recovery.md) - Recovering a joystick after focus loss in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-17
+
+## 2026-12-18
+
+- [Inside The Making Of Stop-Motion-Inspired 3D Animated Circus Short](../../raw/2026-12-18-rss-80lv-fool-stylized-animation-pipeline.md) - Making a miniature performance read at 24 fps in [[technical-art-community-and-talent-signals]]. - ingested 2026-12-18
+- [Give your team a paved path with Aspire configuration sources](../../raw/2026-12-18-rss-aspire-configuration-sources.md) - Reviewing an Aspire configuration source in [[microsoft-dotnet-ai-stack]]. - ingested 2026-12-18
+- [Microsoft Entra ID in Aspire 17: No secrets, no hard-coded redirect URIs](../../raw/2026-12-18-rss-aspire-entra-id-managed-identity.md) - Keeping Aspire development credentials out of production in [[azure-agent-automation-and-identity]]. - ingested 2026-12-18
+- [Generally available: Control shared workloads with throughput buckets in Azure Cosmos DB](../../raw/2026-12-18-rss-cosmosdb-throughput-buckets.md) - Diagnosing Cosmos DB bucket throttling in [[azure-agent-automation-and-identity]]. - ingested 2026-12-18
+- [Customize GitHub Copilot in the cloud with dotfiles](../../raw/2026-12-18-rss-github-copilot-cloud-dotfiles.md) - Personal Copilot settings across cloud sessions in [[github-copilot-and-app-token-changes]]. - ingested 2026-12-18
+- [Secure your repository in two minutes with gh secure](../../raw/2026-12-18-rss-github-gh-secure-repository-settings.md) - Previewing repository protections with gh secure in [[github-actions-platform-operations]]. - ingested 2026-12-18
+- [List GitHub Code Quality findings with the GitHub MCP server](../../raw/2026-12-18-rss-github-mcp-code-quality-findings.md) - Listing GitHub Code Quality findings in [[mcp-tool-governance-and-app-surfaces]]. - ingested 2026-12-18
+- [GitHub availability report: November 2026](../../raw/2026-12-18-rss-github-november-availability-incidents.md) - Checking workflow state after an outage in [[github-actions-platform-operations]]. - ingested 2026-12-18
+- [SmolSwarm: learning to collaborate through self-distillation](../../raw/2026-12-18-rss-huggingface-smolswarm-agent-collaboration.md) - Comparing trained teammates with independent attempts in [[multi-agent-architectures]]. - ingested 2026-12-18
+- [Cloudflare Cuts DNS Build Delay and Memory Use with Targeted Zone Builds](../../raw/2026-12-18-rss-infoq-cloudflare-targeted-dns-builds.md) - Replaying coalesced DNS changes safely in [[distributed-systems-patterns]]. - ingested 2026-12-18
+- [Engineering Trust into AI-Led Modernization: Evidence-Based Analysis, Explicit Standards and Bounded Agent Loops](../../raw/2026-12-18-rss-infoq-evidence-based-agent-modernization.md) - Stopping a stalled agent migration in [[legacy-modernization-and-ai-ready-systems]]. - ingested 2026-12-18
+- [How Meesho lets AI clear low-risk pull requests](../../raw/2026-12-18-rss-openai-meesho-pull-request-review.md) - Testing whether a review finding can be proved in [[ai-assisted-software-practice]]. - ingested 2026-12-18
+- [Reliability and Security Share More Signals Than We Think](../../raw/2026-12-18-rss-opentelemetry-security-and-reliability.md) - Investigating a growing queue without assuming intent in [[opentelemetry-genai-observability-and-ecosystem]]. - ingested 2026-12-18
+- [Difficulty and balancing in video games: What to change](../../raw/2026-12-18-rss-unity-difficulty-and-balancing.md) - Diagnosing repeated failures in a playtest in [[gamedev-production-and-community-signals]]. - ingested 2026-12-18
+- [Adding Korean to a Unity game without shipping a font (a runtime TextMeshPro atlas)](../../raw/2026-12-18-rss-unity-runtime-textmeshpro-korean-atlas.md) - Building a Hangul atlas for older TextMeshPro in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-18

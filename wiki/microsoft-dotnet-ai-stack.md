@@ -1353,3 +1353,13 @@ Route missing decisions explicitly. Never let a refusal become a zero score. Kee
 Three accounts describe the same pattern for closed choices. Supply the allowed labels up front and retain their probabilities so the application can decide when to escalate. Validate thresholds on labeled cases before automating a decision. The shared pattern gives no assurance of comparable calibration across models. confidence: 3 sources, last-confirmed 2026-12-16 (two Microsoft examples and a Thoughtworks experiment). [Document classification](../raw/2026-10-26-rss-evaluating-decision-models-for-document-categorization.md) · [Foundry agent](../raw/2026-12-02-rss-build-a-net-decision-agent-with-microsoft-agent-framework-and-foundry.md) · [Decision client](../raw/2026-12-16-rss-dotnet-idecisionclient.md)
 
 See [[agent-evaluation-and-benchmarks#2026-10-23: Decision-model thresholds and probability calibration require separate validation|threshold testing]].
+
+## Reviewing an Aspire configuration source
+
+Aspire 17 uses a Git-hosted configuration file to offer templates, integration feeds and agent skills during project setup. After acceptance, the app saves feed and skill settings locally. Built-in feeds remain enabled by default. The selected agent fetches skills through its own plugin system. Declining records an app-specific choice.
+
+Entities: Aspire 17 (project), aspire.config.json (file), source acceptance (decision).
+
+Review the repositories, package feeds and plugins behind the file. Try acceptance, refusal and refresh in disposable apps. Isolate the refresh diff because `aspire update --use-config-source` also performs ordinary project updates. See [[ai-coding-agent-security]].
+
+confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-aspire-configuration-sources.md)

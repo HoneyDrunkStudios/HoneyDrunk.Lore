@@ -1667,3 +1667,35 @@ GitHub’s December 15 public preview adds an opt-in Artifacts tab for Markdown 
 Entities: GitHub pull request artifacts (project), review provenance (concept).
 
 A screenshot can outlive the change it illustrates. Require a report to identify the reviewed commit and compare it with the current head before relying on it. Keep required check results separate.
+
+## Previewing repository protections with gh secure
+
+GitHub describes an administrator workflow for public repositories. The `gh secure` extension previews settings with `--dry-run` and can configure branch protection, private vulnerability reporting, push protection with secret scanning, Dependabot alerts and updates, and CodeQL. It warns when legacy branch protection could overlap active rulesets.
+
+Entities: gh secure (project), CodeQL (project), merge enforcement (decision).
+
+Compare the preview with effective branch rules. Verify separately whether a finding blocks a merge and whether maintainers have published reporting instructions. The extension leaves `SECURITY.md` to the maintainer. This account covers public repositories.
+
+confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-github-gh-secure-repository-settings.md)
+
+## Checking workflow state after an outage
+
+GitHub reports that on November 9, a change in how the new region counted requests left its rate limits too low for the migration. Retries amplified the load. Moving traffic back restored service, but some runs still held their concurrency groups. On November 10 a background job overloaded repository servers and some events needed retriggering. On November 11 a Cosmos DB outage left partial runs pending. GitHub canceled them and changed failed starts to report failure.
+
+Entities: GitHub Actions (project), Azure Cosmos DB (project), concurrency group (concept).
+
+Reconcile expected triggers, actual runs, required checks and held groups before replaying work. On November 25 a provider setting disrupted Copilot suggestions across regions. In a separate incident, a write pause exhausted a proxy’s connection pool and queued requests saturated its CPU. Failover reset its connections. Test shared dependencies as well as regional capacity. See [[distributed-systems-patterns]].
+
+confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-github-november-availability-incidents.md)
+
+GitHub gives two durations for each incident. All times below are UTC and both columns use minutes.
+
+| November incident | Heading | Approximate impact |
+| --- | ---: | ---: |
+| 9, 18:12 · Regional rate limits | 47 | 52 |
+| 10, 16:10 · Repeated background work | 105 | 180 |
+| 11, 20:48 · Cosmos DB outage | 33 | 57 |
+| 25, 00:08 · Copilot provider setting | 67 | 120 |
+| 25, 15:55 · Database proxy overload | 57 | 53 |
+
+> superseded-by: [Customer impact summaries](../raw/2026-12-18-rss-github-november-availability-incidents.md) · 2026-12-18T09:04:02-05:00 · For customer experience, the explicitly labeled impact estimates supersede the heading durations. Both come from the same report, which leaves the discrepancy unexplained. Neither series supports precise downtime calculations. confidence: 1 source, last-confirmed 2026-12-18 (scope judgment only).

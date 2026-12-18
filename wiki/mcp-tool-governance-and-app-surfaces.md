@@ -1604,3 +1604,13 @@ In the n8n 3.5.0+ preview, mentioning a workflow in a project skill exposes it a
 Entities: n8n (project), project skill (concept), caller attribution (concept).
 
 Test authorization before invocation and inspect the execution trace afterwards. A tool becoming available does not guarantee the agent will call it. A shared workflow change can affect several skills.
+
+## Listing GitHub Code Quality findings
+
+The December 17 notice adds `list_code_quality_findings` for paged, date-ordered discovery of open or dismissed findings. Detailed inspection uses `get_code_quality_finding`. Access depends on the `code_quality` toolset, repository enablement and viewer permissions. GitHub lists Team and Enterprise Cloud and excludes Enterprise Server.
+
+Entities: GitHub MCP server (project), code_quality toolset (concept), finding visibility (concept).
+
+Check access with a known finding, then enumerate both states through the last page. Record access failures separately from empty results. Listing evidence confers no authority to change code. See [[github-actions-platform-operations]].
+
+confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-github-mcp-code-quality-findings.md)

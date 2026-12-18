@@ -2428,3 +2428,23 @@ Microsoft’s prompt agent example uses GitHub Actions and the preview Azure Dev
 Entities: Foundry Agent Service and GitHub Actions (projects), azure.yaml (file), version pinning (concept).
 
 Pin production before deployment and confirm it stays pinned. Record the candidate ID, target it explicitly in regression tests and promote that same ID only after checking replies and tool calls. Retain the former ID for rollback. A successful sample run establishes deployment and invocation only. See [[agent-evaluation-and-benchmarks]].
+
+## Keeping Aspire development credentials out of production
+
+Microsoft’s preview lets AppHost manage an Entra registration. The local run can replace its certificate credentials, while Azure publication can establish trust in a user-assigned managed identity. Two runs using the same directory-wide name can overwrite each other’s callbacks and credentials even in separate resource groups. Noninteractive deployments default to no suffix.
+
+Entities: Aspire 17 (project), Aspire.Hosting.Azure.EntraId (library), Entra app registration (concept).
+
+Use separate registrations and set the tenant suffix explicitly in automation. For an externally managed registration, configure trust and redirects with its owner. Test route authorization and consent separately. Declaring permissions grants no consent. Removing an admin consent call may leave a grant behind. Deleting the resource group leaves the registration. See [[microsoft-dotnet-ai-stack]].
+
+confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-aspire-entra-id-managed-identity.md)
+
+## Diagnosing Cosmos DB bucket throttling
+
+Microsoft announced general availability for up to five throughput buckets on a container with dedicated provisioned throughput. Requests assigned to a bucket share its percentage ceiling across clients. Idle capacity stays shared. Unassigned traffic takes the container default if active. Serverless and shared database throughput are excluded.
+
+Entities: Azure Cosmos DB for NoSQL (project), throughput bucket (concept), workload cap (decision).
+
+Check the substatus before responding to HTTP 429. A workload hitting its cap gets `3212`. Changing configuration more than once in ten minutes gets `3213`. Compare foreground latency after retries with bulk progress, and check callers before deleting a bucket because its former valid ID can fall back to overall capacity. See [[distributed-systems-patterns]].
+
+confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-cosmosdb-throughput-buckets.md)

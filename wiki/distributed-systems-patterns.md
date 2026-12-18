@@ -915,3 +915,13 @@ Microsoft’s queue pattern buffers bursts but warns that scaling consumers sole
 Entities: Azure Service Bus and Azure Functions (projects), load leveling (concept).
 
 Monitor backlog age alongside dependency errors. Budget retries, handle duplicates idempotently and isolate poison messages. A synchronous caller may need a different design. See [[distributed-systems-patterns#Worker concurrency during dependency failures]] for an example of adaptive concurrency.
+
+## Replaying coalesced DNS changes safely
+
+InfoQ reports that Cloudflare uses changed fields to plan a smaller DNS build, then rereads current state before execution. The scheduler combines work by zone but tracks completion by Kafka partition. A later completion cannot advance the committed offset past a gap. Restart may repeat completed work.
+
+Entities: Cloudflare Zone Builder (project), Kafka (project), contiguous offset (concept).
+
+Check targeted output against a full build on identical input, then replay around a missing offset. Compare all affected keys, including shared metadata. The reported drop in the largest p99 delay spike from 14.6 to 1.21 minutes ends at the Quicksilver write. Global propagation lies outside that measurement.
+
+confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-infoq-cloudflare-targeted-dns-builds.md)
