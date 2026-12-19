@@ -2,6 +2,12 @@
 
 Questions the wiki cannot currently answer. Populated by the Query operation when synthesis falls short, and by the Lint operation when entities are referenced but lack a backing page.
 
+## Compile status: 2026-12-19
+
+Added 14 questions and retained the previous 1,346 for a total of 1,360. No local question closed.
+
+The November 27 question about batch size, rework and escaped defects remains open. [[ai-assisted-software-practice#Separating post-merge rework from confirmed defects]] adds a way to compare changes within the same repository and size band. A local sample still needs human review of the suspected defects.
+
 ## Compile status: 2026-12-18
 
 Added 13 questions and retained all 1,333 earlier entries for a total of 1,346. Two earlier questions gained evidence and remain open.
@@ -1807,3 +1813,20 @@ Reconciled 1034 dated gap entries alongside the current 67-page catalog at 2026-
 - Can an investigator reconcile unique jobs across retries and correlate a retained worker trace with the policy decision when sampling drops other spans? - surfaced 2026-12-18 - context: [[opentelemetry-genai-observability-and-ecosystem#Investigating a growing queue without assuming intent]], [capture](../../raw/2026-12-18-rss-opentelemetry-security-and-reliability.md).
 - At the same encounter, does a clearer warning reduce missed dodges, or does a shorter return trip mainly change willingness to retry? - surfaced 2026-12-18 - context: [[gamedev-production-and-community-signals#Diagnosing repeated failures in a playtest]], [capture](../../raw/2026-12-18-rss-unity-difficulty-and-balancing.md).
 - On the target build, do new syllables stall rendering, do short labels and numeric particles display correctly after reload, and does removal restore a supported language? - surfaced 2026-12-18 - context: [[unity-3d-and-realtime-vfx-patterns#Building a Hangul atlas for older TextMeshPro]], [capture](../../raw/2026-12-18-rss-unity-runtime-textmeshpro-korean-atlas.md).
+
+## 2026-12-19
+
+- Which retained logs and backups establish a clean cutoff, and how long does an isolated restore take through change feed reconciliation? - surfaced 2026-12-19 - context: [[azure-agent-automation-and-identity#Choosing a clean Cosmos DB recovery point]], [capture](../../raw/2026-12-19-rss-azure-cosmosdb-ransomware-recovery.md).
+- Can a controlled test distinguish a wrong endpoint address from failed platform sign-in using DNS answers and firewall records from the agent network? - surfaced 2026-12-19 - context: [[azure-agent-automation-and-identity#Tracing a Foundry agent list timeout]], [capture](../../raw/2026-12-19-rss-azure-foundry-hosted-agent-network-checks.md).
+- At the target scale and face budget, where do proxy boxes block a clear passage or miss an obstacle compared with the edited mesh? - surfaced 2026-12-19 - context: [[unity-3d-and-realtime-vfx-patterns#Checking collision on a converted splat]], [capture](../../raw/2026-12-19-rss-blender-unity-splat-to-glb.md).
+- After a reload, do duplicate-letter clues still constrain the next guess correctly and does a finished round increment the streak only once? - surfaced 2026-12-19 - context: [[gamedev-production-and-community-signals#Scoring repeated letters without double counting]], [capture](../../raw/2026-12-19-rss-gamedev-word-scoring-regression-tests.md).
+- Which same-organization workflows fit the policy limit, reject an untrusted branch or event and have no remaining dependency on the stored App key? - surfaced 2026-12-19 - context: [[github-copilot-and-app-token-changes#When an Actions workflow can use App federation]], [capture](../../raw/2026-12-19-rss-github-apps-actions-workload-federation.md).
+- On a fixed test rig, how often does the arm recover from a missed grasp across object poses, and what is the observed camera-to-motion delay? - surfaced 2026-12-19 - context: [[robotics-foundation-models-and-embodied-ai#What the Ash arm demonstrations establish]], [capture](../../raw/2026-12-19-rss-huggingface-ash-jetson-sim-to-real.md).
+- How long after parent cancellation can any worker still read, and does the report identify every service it could not check? - surfaced 2026-12-19 - context: [[ai-agent-identity-and-workload-auth#Checking a delegated read after cancellation]], [capture](../../raw/2026-12-19-rss-infoq-agent-identity-authorization.md).
+- At peak replication lag or during pin-store loss, which writes must stop and when can the final old-database pin safely expire? - surfaced 2026-12-19 - context: [[distributed-systems-patterns#Draining database pins before cutover]], [capture](../../raw/2026-12-19-rss-infoq-linkedin-database-pin-migrations.md).
+- When the custom check times out or a reviewer declines, does the tool remain untouched and what does the session record show? - surfaced 2026-12-19 - context: [[mcp-tool-governance-and-app-surfaces#Checking which n8n messages a rule covers]], [capture](../../raw/2026-12-19-rss-n8n-agent-guardrails.md).
+- Does recording an experiment change and its rationale before execution improve later recall and reduce unnoticed changes to the research question? - surfaced 2026-12-19 - context: [[ai-research-automation-and-recursive-self-improvement#Measuring recall of agent research decisions]], [capture](../../raw/2026-12-19-rss-openai-human-oversight-of-agent-research.md).
+- Does opening the script leave the scene unchanged, and do preview and graph checks together catch removed references and unwired additions? - surfaced 2026-12-19 - context: [[ai-assisted-game-development-pipelines#Previewing narration edits against a Unity scene]], [capture](../../raw/2026-12-19-rss-unity-vr-training-authoring-tools.md).
+- On a host with two runtimes, does the next step find the same image with native services running, stopped and with an explicit LocalRegistry? - surfaced 2026-12-19 - context: [[dotnet-runtime-and-mobile-2026#Locating an image after a local SDK publish]], [capture](../../raw/2026-12-19-web-dotnet-sdk-local-container-runtime.md).
+- Which test projects and extensions compile from clean output but fail discovery or collector startup, and which still reference removed communication APIs? - surfaced 2026-12-19 - context: [[dotnet-dependency-security-and-nuget#Diagnosing missing JSON assemblies in VSTest]], [capture](../../raw/2026-12-19-web-dotnet-vstest-newtonsoft-json.md).
+- Do identical inputs reproduce the same silhouette after a rebuild, and can players distinguish variants at town scale under moving light? - surfaced 2026-12-19 - context: [[technical-art-community-and-talent-signals#Keeping pixel buildings editable through geometry]], [capture](../../raw/2026-12-19-web-procedural-pixel-art-buildings.md).

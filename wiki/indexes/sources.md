@@ -2,6 +2,10 @@
 
 Auto-maintained by the Ingest and Compile operations. Every file added to `raw/` gets an entry here once it has been ingested.
 
+## Compile coverage: 2026-12-19
+
+Ingested 15 captures into 14 existing articles. Each of the 1,847 raw documents has one dated entry. All 13 query outputs repeat indexed evidence.
+
 ## Compile coverage: 2026-12-18
 
 Ingested 15 captures into 13 existing articles. All 1,832 raw documents have one dated entry each. The 13 query outputs supplied no new evidence.
@@ -2351,3 +2355,21 @@ Per-source authority is not tracked here; it is judged at contradiction-resoluti
 - [Reliability and Security Share More Signals Than We Think](../../raw/2026-12-18-rss-opentelemetry-security-and-reliability.md) - Investigating a growing queue without assuming intent in [[opentelemetry-genai-observability-and-ecosystem]]. - ingested 2026-12-18
 - [Difficulty and balancing in video games: What to change](../../raw/2026-12-18-rss-unity-difficulty-and-balancing.md) - Diagnosing repeated failures in a playtest in [[gamedev-production-and-community-signals]]. - ingested 2026-12-18
 - [Adding Korean to a Unity game without shipping a font (a runtime TextMeshPro atlas)](../../raw/2026-12-18-rss-unity-runtime-textmeshpro-korean-atlas.md) - Building a Hangul atlas for older TextMeshPro in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-18
+
+## 2026-12-19
+
+- [New ransomware recovery guidance for Azure Cosmos DB](../../raw/2026-12-19-rss-azure-cosmosdb-ransomware-recovery.md) - Choosing a clean Cosmos DB recovery point in [[azure-agent-automation-and-identity]]. - ingested 2026-12-19
+- [Hosted agents in your own virtual network: five checks when the Agents page times out](../../raw/2026-12-19-rss-azure-foundry-hosted-agent-network-checks.md) - Tracing a Foundry agent list timeout in [[azure-agent-automation-and-identity]]. - ingested 2026-12-19
+- [Gaussian splat to GLB: a Blender and Unity pipeline you can script](../../raw/2026-12-19-rss-blender-unity-splat-to-glb.md) - Checking collision on a converted splat in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-19
+- [Building a Word-Game Scorer: The Two-Pass Rule and the Tests That Keep It Honest](../../raw/2026-12-19-rss-gamedev-word-scoring-regression-tests.md) - Scoring repeated letters without double counting in [[gamedev-production-and-community-signals]]. - ingested 2026-12-19
+- [GitHub Apps now trust Actions workflows as credentials](../../raw/2026-12-19-rss-github-apps-actions-workload-federation.md) - When an Actions workflow can use App federation in [[github-copilot-and-app-token-changes]]. - ingested 2026-12-19
+- [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](../../raw/2026-12-19-rss-huggingface-ash-jetson-sim-to-real.md) - What the Ash arm demonstrations establish in [[robotics-foundation-models-and-embodied-ai]]. - ingested 2026-12-19
+- [QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production](../../raw/2026-12-19-rss-infoq-agent-identity-authorization.md) - Checking a delegated read after cancellation in [[ai-agent-identity-and-workload-auth]]. - ingested 2026-12-19
+- [LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations](../../raw/2026-12-19-rss-infoq-linkedin-database-pin-migrations.md) - Draining database pins before cutover in [[distributed-systems-patterns]]. - ingested 2026-12-19
+- [New in n8n Agents: Guardrails](../../raw/2026-12-19-rss-n8n-agent-guardrails.md) - Checking which n8n messages a rule covers in [[mcp-tool-governance-and-app-surfaces]]. - ingested 2026-12-19
+- [Staying in the loop: Measuring human oversight of agent-mediated AI research](../../raw/2026-12-19-rss-openai-human-oversight-of-agent-research.md) - Measuring recall of agent research decisions in [[ai-research-automation-and-recursive-self-improvement]]. - ingested 2026-12-19
+- [How Elm Park Labs used AI to put experts in charge of VR training](../../raw/2026-12-19-rss-unity-vr-training-authoring-tools.md) - Previewing narration edits against a Unity scene in [[ai-assisted-game-development-pipelines]]. - ingested 2026-12-19
+- [What happens after an agent pull request merges](../../raw/2026-12-19-web-agent-pull-requests-after-merge.md) - Separating post-merge rework from confirmed defects in [[ai-assisted-software-practice]]. - ingested 2026-12-19
+- [SDK local container runtime selection prefers platform-native tools](../../raw/2026-12-19-web-dotnet-sdk-local-container-runtime.md) - Locating an image after a local SDK publish in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-19
+- [VSTest removes dependency on Newtonsoft.Json](../../raw/2026-12-19-web-dotnet-vstest-newtonsoft-json.md) - Diagnosing missing JSON assemblies in VSTest in [[dotnet-dependency-security-and-nuget]]. - ingested 2026-12-19
+- [Pixel art for an incompetent artist](../../raw/2026-12-19-web-procedural-pixel-art-buildings.md) - Keeping pixel buildings editable through geometry in [[technical-art-community-and-talent-signals]]. - ingested 2026-12-19

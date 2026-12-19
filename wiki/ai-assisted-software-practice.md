@@ -1657,3 +1657,17 @@ Entities: mReview (project), Codex SDK (library), review escalation (decision).
 In the reported test, identical prices would have hidden a swap between items. Assign distinct prices and assert each mapping, then deliberately swap two items to prove the test fails. Compare missed defects with resolved comments before changing review policy. The account provides no measured escape rate. See [[agent-evaluation-and-benchmarks]].
 
 confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-openai-meesho-pull-request-review.md)
+
+## Separating post-merge rework from confirmed defects
+
+Across 84,589 merges in 200 public repositories, a study flagged 13.7% of agent-marked changes and 7.0% of its strict human comparison group for a revert or qualifying fix within 28 days. Comparing within repository and size band reduced the difference to 1.1 percentage points across 140 repositories (95% interval −0.2 to +2.4). Reverts alone were 0.2% in each group.
+
+Entities: agent-pr-studies (project), line overlap and rework (concepts).
+
+Two model raters classified roughly half of sampled flags as introduced defects. No human audited those labels. Retain check results at merge, link later fixes to the original change and manually sample both flagged and unflagged work. The study collected CI status later and cannot establish whether approval prevented defects.
+
+confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-web-agent-pull-requests-after-merge.md)
+
+Earlier claim · A section heading states that human review made no difference for agent pull requests.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-19-web-agent-pull-requests-after-merge.md) · 2026-12-19T09:07:20-05:00 · The same study’s within-repository estimate was −0.9 percentage points with a 95% interval from −3.8 to +2.1. The measured interval takes precedence over the categorical heading. The observational comparison leaves both benefit and harm possible.

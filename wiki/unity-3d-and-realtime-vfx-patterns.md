@@ -2721,3 +2721,13 @@ Entities: TextMeshPro (library), BepInEx (library), KO.txt (file), glyph fallbac
 Test a new nickname, a tagged item name and a number with different Korean particles. Check clipped lines separately from missing glyphs. Measure first display and rebuild cost. The plugin keeps its language preference outside the base save so removal leaves a supported language. The author reports testing only that build.
 
 confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-unity-runtime-textmeshpro-korean-atlas.md)
+
+## Checking collision on a converted splat
+
+An independent walkthrough converts a cropped Gaussian splat into a textured GLB. An optional second GLB carries upright boxes in the same coordinates. Unity uses glTFast to import the assets. The boxes approximate walls and furniture, while gaps in the original views can leave thin railings incomplete in the mesh.
+
+Entities: Atlas, Blender and Unity (projects), glTFast (library), collision proxy (concept).
+
+Check scale against a known door and align both roots before testing passage through the doorway. Inspect thin parts in Blender. Extra texture resolution cannot recover missing geometry. Keep the splat for visual comparison and test the collider separately. The walkthrough supplies no measured collision tolerance.
+
+confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-rss-blender-unity-splat-to-glb.md)

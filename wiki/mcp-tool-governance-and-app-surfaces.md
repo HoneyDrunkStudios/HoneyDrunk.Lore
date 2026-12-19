@@ -1614,3 +1614,13 @@ Entities: GitHub MCP server (project), code_quality toolset (concept), finding v
 Check access with a known finding, then enumerate both states through the last page. Record access failures separately from empty results. Listing evidence confers no authority to change code. See [[github-actions-platform-operations]].
 
 confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-github-mcp-code-quality-findings.md)
+
+## Checking which n8n messages a rule covers
+
+The n8n 3.7 announcement describes two defaults. Agents start with no guardrails. Once added, a rule covers all message directions and tools unless narrowed. A custom workflow check that fails or times out stops the call. A session budget stops spending in that session, while the monthly budget flags usage for review. Model checks also consume budget.
+
+Entities: n8n Agents (project), guardrail scope (concept), tool approval (decision).
+
+Exercise user input, replies, tool arguments and tool results separately with synthetic data. Inspect the session record for each block, redaction or review. Test tool approval independently of content classification. The announcement gives no detection rate for model checks.
+
+confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-rss-n8n-agent-guardrails.md)

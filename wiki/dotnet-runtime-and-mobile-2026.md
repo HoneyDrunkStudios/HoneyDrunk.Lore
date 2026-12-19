@@ -1944,3 +1944,17 @@ A Visual Studio article uses Blazor grids, invoice exports and booking calendars
 Entities: Blazor (project), Syncfusion Blazor DataGrid (library), server-side validation (concept).
 
 Keep business rules fixed when changing the renderer. Compare totals across PDF and spreadsheet output and replay an unauthorized edit outside the grid. The article promotes a component vendor and supplies no comparative benchmark. See [[api-testing-and-verification]].
+
+## Locating an image after a local SDK publish
+
+Microsoft’s .NET 11 compatibility note says automatic local container publishing probes `wslc` first on Windows and Apple’s `container` first on macOS. The native tool and service must be available. Docker and Podman remain fallbacks.
+
+Entities: .NET SDK (project), LocalRegistry (concept), local image destination (decision).
+
+If a successful build leaves the expected store empty, inspect the store selected by the SDK. Where a later step uses a particular runtime, set `LocalRegistry` explicitly to `Docker`, `Podman`, `Wslc` or `MacOSContainer` as appropriate. This change concerns loading local images.
+
+confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-web-dotnet-sdk-local-container-runtime.md)
+
+Earlier claim · With LocalRegistry unset, the SDK selected between Docker and Podman.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-19-web-dotnet-sdk-local-container-runtime.md) · 2026-12-19T09:07:20-05:00 · The .NET 11 compatibility note changes the automatic probe order on Windows and macOS when the native service is available.

@@ -2448,3 +2448,23 @@ Entities: Azure Cosmos DB for NoSQL (project), throughput bucket (concept), work
 Check the substatus before responding to HTTP 429. A workload hitting its cap gets `3212`. Changing configuration more than once in ten minutes gets `3213`. Compare foreground latency after retries with bulk progress, and check callers before deleting a bucket because its former valid ID can fall back to overall capacity. See [[distributed-systems-patterns]].
 
 confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-cosmosdb-throughput-buckets.md)
+
+## Choosing a clean Cosmos DB recovery point
+
+Replication carries destructive writes to other regions. Regional failover therefore leaves the damage in place. Microsoft recommends preserving evidence and available backups while reconstructing the earliest plausible compromise. The first visible deletion can come later. A point-in-time restore to a new account leaves out firewall rules, private endpoints and data-plane role assignments.
+
+Entities: Azure Cosmos DB (project), recovery cutoff (decision), change feed (concept).
+
+Contain compromised access before recovery. In isolation, rebuild those controls from a trusted baseline and check expiry settings, change feed consumers and downstream state before reconnecting. Time the drill through reconciliation. A successful restore command only measures part of the outage.
+
+confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-rss-azure-cosmosdb-ransomware-recovery.md)
+
+## Tracing a Foundry agent list timeout
+
+In Microsoft’s customer-managed network example, the project proxy uses the delegated agent subnet to sign in and read the Cosmos DB index. A successful deployment can still time out when listing agents. Peering supplies a route, but a private DNS zone linked only to the hub can leave the spoke without the right answer.
+
+Entities: Foundry Agent Service and Microsoft Entra ID (projects), private DNS (concept).
+
+Check that the account resolves to the approved endpoint address from the agent network. Then check platform sign-in separately. In the author’s test, registering the firewall CA for tool traffic did not cover managed identity. A targeted TLS inspection exception for identity traffic fixed the timeout. Confirm the failing path before changing firewall policy.
+
+confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-rss-azure-foundry-hosted-agent-network-checks.md)

@@ -925,3 +925,13 @@ Entities: Cloudflare Zone Builder (project), Kafka (project), contiguous offset 
 Check targeted output against a full build on identical input, then replay around a missing offset. Compare all affected keys, including shared metadata. The reported drop in the largest p99 delay spike from 14.6 to 1.21 minutes ends at the Quicksilver write. Global propagation lies outside that measurement.
 
 confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-infoq-cloudflare-targeted-dns-builds.md)
+
+## Draining database pins before cutover
+
+InfoQ reports that LinkedIn routes each entity to its pinned database ahead of the migration flag. A write refreshes the pin. After expiry the flag wins. Read-after-write consistency depends on visible pins and replication catching up before expiry. Strict mode rejects a write if the pin cannot persist. The reported fail-open fallback can expose stale reads during a store outage.
+
+Entities: LinkedIn Business Platform (project), Database Pin (concept), write admission (decision).
+
+Hold a recent write on the old database while advancing the flag. Check reads during lag and during a pin-store outage. At 100% rollout, count remaining old-database pins before declaring cutover. The secondary report gives no safe lifetime for another workload.
+
+confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-rss-infoq-linkedin-database-pin-migrations.md)

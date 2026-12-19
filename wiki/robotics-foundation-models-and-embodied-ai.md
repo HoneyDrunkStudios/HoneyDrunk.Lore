@@ -77,3 +77,13 @@ Task validation depends-on both asset properties and controller behavior; Isaac 
 ### Decision and quality notes
 
 Primary vendor walkthrough, not an independently reproduced task. Links labelled Robotiq 2F-140 point to 2F-85 asset paths while validation/example paths name 2F-140. Actual package identity is unresolved; neither gripper is assumed interchangeable. Source-specific claims remain provisional; related reports and derived outputs are not independent confirmation. Open question: Which pinned arm/gripper/can packages reconcile the 2F-140 versus 2F-85 links and verify profile checks, contact grasp, placement error and repeatability? See [[indexes/gaps]].
+
+## What the Ash arm demonstrations establish
+
+The Ash team reports placing a pen in a mug and handing over a snack bar at one desk with an SO-101 and an 8 GB Jetson Orin Nano Super. Task training uses calibrated MuJoCo scenes, scripted retries and re-rendered episodes. Earlier adaptation included public arm data. The team reports using no physical demonstrations of those two tasks for training.
+
+Entities: Ash-Droid and SO-101 (projects), MuJoCo (library), task transfer (concept).
+
+The reported 78 ms median came from an RTX 5080. The 230 ms Jetson figure comes from an earlier TensorRT benchmark and covers one movement sequence per decision. Neither figure measures grasp reliability. The capture lacks the tuned checkpoint and repeated physical trial counts.
+
+confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-rss-huggingface-ash-jetson-sim-to-real.md)

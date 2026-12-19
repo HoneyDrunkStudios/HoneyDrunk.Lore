@@ -1,6 +1,6 @@
 # Topics
 
-Auto-maintained catalog rebuilt from all concept pages on 2026-12-18. Each page appears once; follow its relationships for related topics.
+Auto-maintained catalog rebuilt from all concept pages on 2026-12-19. Each page appears once. Follow its relationships for related topics.
 
 Coverage: 67 concept pages. Counts below are distinct, explicitly named existing raw files cited anywhere on a page, including historical claims. Grouped date ranges and wildcard citations are excluded. These counts are retrieval metadata, not independent supporting-source counts for every claim. A large page bibliography does not strengthen an unrelated single-source claim.
 
@@ -10,25 +10,25 @@ The previous topic index is preserved verbatim in [topic history](../../output/t
 
 | Concept page | Explicit raw-file citations | Latest recorded confirmation |
 | --- | ---: | --- |
-| [[dotnet-dependency-security-and-nuget\|.NET Dependency Security and NuGet]] | 15 | 2026-12-15 |
-| [[dotnet-runtime-and-mobile-2026\|.NET Runtime and Mobile 2026]] | 97 | 2026-12-17 |
+| [[dotnet-dependency-security-and-nuget\|.NET Dependency Security and NuGet]] | 16 | 2026-12-19 |
+| [[dotnet-runtime-and-mobile-2026\|.NET Runtime and Mobile 2026]] | 98 | 2026-12-19 |
 | [[agent-context-management-and-session-continuity\|Agent Context Management and Session Continuity]] | 12 | 2026-11-30 |
 | [[agent-evaluation-and-benchmarks\|Agent Evaluation and Benchmarks]] | 138 | 2026-12-17 |
 | [[agentic-commerce-and-machine-payments\|Agentic Commerce and Machine Payments]] | 3 | 2026-10-16 |
 | [[agentic-retrieval-and-search\|Agentic Retrieval and Search]] | 16 | 2026-12-02 |
 | [[ai-agent-harnesses\|AI Agent Harnesses]] | 229 | 2026-12-02 |
-| [[ai-agent-identity-and-workload-auth\|AI Agent Identity and Workload Auth]] | 22 | 2026-11-25 |
+| [[ai-agent-identity-and-workload-auth\|AI Agent Identity and Workload Auth]] | 25 | 2026-12-19 |
 | [[ai-coding-agent-security\|AI Coding Agent Security]] | 234 | 2026-12-15 |
 | [[ai-for-financial-research-and-investment\|AI for Financial Research and Investment]] | 1 | 2026-08-22 |
 | [[ai-for-science-and-chemistry\|AI for Science and Chemistry]] | 3 | 2026-10-04 |
 | [[ai-hardware-and-companion-devices-2026\|AI Hardware and Companion Devices 2026]] | 2 | 2026-06-21 |
 | [[ai-policy-and-governance-2026\|AI Policy and Governance 2026]] | 9 | 2026-09-12 |
-| [[ai-research-automation-and-recursive-self-improvement\|AI Research Automation and Recursive Self-Improvement]] | 4 | 2026-11-09 |
-| [[ai-assisted-game-development-pipelines\|AI-Assisted Game Development Pipelines]] | 22 | 2026-12-16 |
-| [[ai-assisted-software-practice\|AI-Assisted Software Practice]] | 112 | 2026-12-18 |
+| [[ai-research-automation-and-recursive-self-improvement\|AI Research Automation and Recursive Self-Improvement]] | 5 | 2026-12-19 |
+| [[ai-assisted-game-development-pipelines\|AI-Assisted Game Development Pipelines]] | 23 | 2026-12-19 |
+| [[ai-assisted-software-practice\|AI-Assisted Software Practice]] | 113 | 2026-12-19 |
 | [[api-testing-and-verification\|API Testing and Verification]] | 11 | 2026-12-16 |
 | [[apple-platform-security-and-memory-safety\|Apple Platform Security and Memory Safety]] | 1 | 2026-05-26 |
-| [[azure-agent-automation-and-identity\|Azure Agent Automation and Identity]] | 129 | 2026-12-18 |
+| [[azure-agent-automation-and-identity\|Azure Agent Automation and Identity]] | 131 | 2026-12-19 |
 | [[azure-sdk-for-rust\|Azure SDK for Rust]] | 4 | 2026-11-01 |
 | [[azure-service-bus-and-functions-messaging\|Azure Service Bus and Azure Functions Messaging]] | 6 | 2026-12-02 |
 | [[browser-snapshot-source-quality\|Browser Snapshot Source Quality]] | 62 | 2026-08-24 |
@@ -43,24 +43,24 @@ The previous topic index is preserved verbatim in [topic history](../../output/t
 | [[creative-automation-and-firefly-services\|Creative Automation and Firefly Services]] | 5 | 2026-10-27 |
 | [[creative-tool-extension-packaging\|Creative Tool Extension Packaging]] | 6 | 2026-12-04 |
 | [[creator-business-models\|Creator Business Models]] | 2 | 2026-06-19 |
-| [[distributed-systems-patterns\|Distributed Systems Patterns]] | 47 | 2026-12-18 |
+| [[distributed-systems-patterns\|Distributed Systems Patterns]] | 48 | 2026-12-19 |
 | [[early-social-ai-agent-signals-2026\|Early Social AI Agent Signals 2026]] | 18 | 2026-06-20 |
 | [[edge-ai-and-ai-infrastructure-2026\|Edge AI and AI Infrastructure 2026]] | 94 | 2026-12-02 |
 | [[enterprise-agent-business-semantics\|Enterprise Agent Business Semantics]] | 11 | 2026-11-19 |
 | [[formal-methods-and-agent-verification\|Formal Methods and Agent Verification]] | 2 | 2026-12-04 |
 | [[game-camera-systems\|Game Camera Systems]] | 2 | 2026-09-22 |
-| [[gamedev-production-and-community-signals\|Gamedev Production and Community Signals]] | 52 | 2026-12-18 |
+| [[gamedev-production-and-community-signals\|Gamedev Production and Community Signals]] | 53 | 2026-12-19 |
 | [[generative-ui-and-a2ui\|Generative UI and A2UI]] | 6 | 2026-11-12 |
 | [[git-storage-and-version-control-infrastructure\|Git Storage and Version Control Infrastructure]] | 6 | 2026-12-17 |
 | [[github-actions-platform-operations\|GitHub Actions Platform Operations]] | 94 | 2026-12-18 |
-| [[github-copilot-and-app-token-changes\|GitHub Copilot and App Token Changes]] | 48 | 2026-12-18 |
+| [[github-copilot-and-app-token-changes\|GitHub Copilot and App Token Changes]] | 49 | 2026-12-19 |
 | [[godot-2026-mobile-and-4-7-cycle\|Godot 2026 Mobile and 4.7 Cycle]] | 16 | 2026-12-04 |
 | [[google-agent-platform-and-gemini-api-2026\|Google Agent Platform and Gemini API 2026]] | 30 | 2026-11-28 |
 | [[kubernetes-platform-governance-and-cicd\|Kubernetes Platform Governance and CI/CD]] | 12 | 2026-12-15 |
 | [[legacy-modernization-and-ai-ready-systems\|Legacy Modernization and AI-Ready Systems]] | 3 | 2026-12-18 |
 | [[llm-wiki-and-knowledge-formats\|LLM Wiki and Knowledge Formats]] | 17 | 2026-11-19 |
 | [[malware-infrastructure-and-resilient-c2\|Malware Infrastructure and Resilient C2]] | 2 | 2026-08-20 |
-| [[mcp-tool-governance-and-app-surfaces\|MCP Tool Governance and App Surfaces]] | 118 | 2026-12-18 |
+| [[mcp-tool-governance-and-app-surfaces\|MCP Tool Governance and App Surfaces]] | 119 | 2026-12-19 |
 | [[microsoft-dotnet-ai-stack\|Microsoft .NET AI Stack]] | 92 | 2026-12-18 |
 | [[mobile-ai-and-react-native-2026\|Mobile AI and React Native 2026]] | 3 | 2026-12-15 |
 | [[multi-agent-architectures\|Multi-Agent Architectures]] | 23 | 2026-12-18 |
@@ -71,9 +71,9 @@ The previous topic index is preserved verbatim in [topic history](../../output/t
 | [[procedural-world-persistence\|Procedural World Persistence]] | 11 | 2026-11-30 |
 | [[realtime-chat-service-contracts\|Realtime Chat Service Contracts]] | 1 | 2026-09-22 |
 | [[realtime-game-network-protocol-design\|Realtime Game Network Protocol Design]] | 13 | 2026-12-04 |
-| [[robotics-foundation-models-and-embodied-ai\|Robotics Foundation Models and Embodied AI]] | 3 | 2026-11-19 |
-| [[technical-art-community-and-talent-signals\|Technical Art Community and Talent Signals]] | 127 | 2026-12-18 |
-| [[unity-3d-and-realtime-vfx-patterns\|Unity 3D and Realtime VFX Patterns]] | 152 | 2026-12-18 |
+| [[robotics-foundation-models-and-embodied-ai\|Robotics Foundation Models and Embodied AI]] | 4 | 2026-12-19 |
+| [[technical-art-community-and-talent-signals\|Technical Art Community and Talent Signals]] | 128 | 2026-12-19 |
+| [[unity-3d-and-realtime-vfx-patterns\|Unity 3D and Realtime VFX Patterns]] | 153 | 2026-12-19 |
 | [[voice-agent-platforms-2026\|Voice Agent Platforms 2026]] | 9 | 2026-12-04 |
 | [[web-3d-runtime-tradeoffs\|Web 3D Runtime Tradeoffs]] | 4 | 2026-11-09 |
 | [[windows-component-registration-and-service-boundaries\|Windows Component Registration and Service Boundaries]] | 1 | 2026-09-22 |

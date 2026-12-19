@@ -382,3 +382,13 @@ Entities: Unity Industry AI Workflows (project), Asset Transformer SDK (library)
 Compare motion, scale, UVs and silhouettes from every supported camera before reusing a conversion script. Treat the MCP plugins as experimental. The demonstrations supply examples of inspection criteria without establishing a transferable time saving.
 
 Unity consistently describes Pipeline Automation as a way to trigger repeatable processing of 3D assets. The December workflow adds an agent interface to the existing pipeline model. These publications share a publisher and provide no independent performance comparison. confidence: 3 sources, last-confirmed 2026-12-16. [Overview](../raw/2026-06-04-rss-unity-blog-what-is-unity-pipeline-automation.md) · [Pipeline concepts](../raw/2026-06-07-web-basic-concepts-unity-pipeline-automation.md) · [Conversion examples](../raw/2026-12-16-rss-unity-automated-3d-data-preparation.md)
+
+## Previewing narration edits against a Unity scene
+
+Elm Park Labs reports that experts and developers use one versioned script for narration, questions and dialogue. Opening it in Unity produces a change plan that flags removed steps still referenced by the scene. Apply writes the changes. A separate graph check finds steps without scene references.
+
+Entities: AptiveXR and Unity (projects), module script (file), applying a scene edit (decision).
+
+Use a fixture with one deleted wired step and one new unwired step. Review both before applying, then replay the sequence in each training mode. The guest post describes a team workflow. It gives no independent estimate of time saved or missed references. See [[unity-3d-and-realtime-vfx-patterns]].
+
+confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-rss-unity-vr-training-authoring-tools.md)

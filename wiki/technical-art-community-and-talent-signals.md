@@ -2160,3 +2160,13 @@ Entities: FOOL (project), Maya (project), perceived scale (concept).
 Try a short shot with a fixed frame rate. Vary the timing of the resistance and the camera distance separately. Ask viewers who controls the movement. The interview gives too little detail about its audience test to predict an emotional effect size.
 
 confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-80lv-fool-stylized-animation-pipeline.md)
+
+## Keeping pixel buildings editable through geometry
+
+In a prototype, Lua functions assemble buildings from reusable shapes. The renderer voxelizes the geometry and uses material and surface direction to shade pixels, add shadows and edges, then quantize lighting before applying color. Retained height and direction information lets a moving light affect the rendered town.
+
+Entities: Martian tycoon prototype (project), Lua building definition (file), voxelization (concept).
+
+Change one building input at a time, such as a roof setback. Compare the silhouette at play scale and check the moving light across the changed edge. The author describes a prototype without timing data or a cross-build reproducibility test. See [[procedural-world-persistence]].
+
+confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-web-procedural-pixel-art-buildings.md)

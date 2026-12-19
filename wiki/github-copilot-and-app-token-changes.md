@@ -673,3 +673,17 @@ confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../
 Earlier scope · Personal files under the local home directory applied only on that machine. Cloud customizations came from each project repository.
 
 > superseded-by: [December 17 dotfiles announcement](../raw/2026-12-18-rss-github-copilot-cloud-dotfiles.md) · 2026-12-18T09:04:02-05:00 · GitHub explicitly extends personal settings to opted-in cloud sessions. Cloud sessions only receive the personal settings pushed to the selected repository with sync enabled.
+
+## When an Actions workflow can use App federation
+
+GitHub’s December 18 preview lets an eligible workflow exchange its OIDC token for a short-lived installation token. It covers private Apps installable only on their owning organization and workflows in that organization. Each of up to ten policies per App names one repository, workflow file and branch, plus allowed events. The installation still limits repositories and permissions.
+
+Entities: GitHub Apps and Actions (projects), workload federation (concept), credential migration (decision).
+
+Inventory every key consumer first. The announced flow uses `actions/create-github-app-token` v3.5.0 or later with the client ID and `id-token: write`, omitting the private key. Verify the allowed run and a denied branch or event before retiring the shared secret. The preview leaves existing signing keys in force. See [[github-actions-platform-operations]].
+
+confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-rss-github-apps-actions-workload-federation.md)
+
+Earlier claim · Workflows accessing other repositories through a GitHub App had to store and rotate its private key.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-19-rss-github-apps-actions-workload-federation.md) · 2026-12-19T09:07:20-05:00 · GitHub adds an alternative for matching private App workflows. The notice leaves other issuers and cross-organization workflows outside the preview.

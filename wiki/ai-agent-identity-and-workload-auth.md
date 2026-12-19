@@ -421,3 +421,19 @@ OAuth continuity depends-on durable rotated-token writes, serialized refresh and
 ### Decision and quality notes
 
 Provider-operator retrospective dated August 6, newly captured November 25; not a current provider matrix. Registry/API counts use differing snapshots and are not pooled. No credentials or operational connection identities copied, requested or tested. Source-specific claims remain provisional; related vendor captures and derived queries add no independent support. Open question: Which synthetic rotating-token adapter tests verify atomic persistence, refresh locking, lost-response recovery, provider expiry buffers and HTTP-200 error/empty-data handling? See [[indexes/gaps]].
+
+## Checking a delegated read after cancellation
+
+In InfoQ’s keynote account, each service authorizes its own worker for a named investigation. A child grant can narrow access. Checking a still-valid signature alone can allow a read after the requester cancels the investigation. A worker that checks the parent grant can reject it immediately. The rollout check starts from the service inventory so inaccessible services stay visible as unknowns. A separate release check compares commit IDs, since counts can match even when revisions differ.
+
+Entities: delegated grant and service inventory (concepts), release approval (decision).
+
+Trace one read back to its request, cancel the parent and retry before the child expires. For an action tied to a revision, change the revision and verify that the old authorization fails. These are proposed checks from a talk, with no measured revocation delay.
+
+confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-rss-infoq-agent-identity-authorization.md)
+
+### What to verify before a tool acts
+
+Three sources reinforce a review question. Which component can stop the next action if the request falls outside its scope? The keynote places that decision with the service, GitHub checks the workflow before issuing an installation token, and n8n can stop a tool call when a check fails. Test each boundary separately. Only the keynote example addresses cancellation of an existing parent grant.
+
+confidence: 3 sources, last-confirmed 2026-12-19 (shared design principle). [Service grants](../raw/2026-12-19-rss-infoq-agent-identity-authorization.md), [workflow federation](../raw/2026-12-19-rss-github-apps-actions-workload-federation.md) and [tool checks](../raw/2026-12-19-rss-n8n-agent-guardrails.md). See [[github-copilot-and-app-token-changes#When an Actions workflow can use App federation]] and [[mcp-tool-governance-and-app-surfaces#Checking which n8n messages a rule covers]].

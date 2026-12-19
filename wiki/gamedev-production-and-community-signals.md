@@ -865,3 +865,13 @@ Entities: Unity Spark (project), attack telegraph (concept), checkpoint placemen
 Hold damage constant and test a clearer warning, then restore the original and try a closer checkpoint. Record whether players anticipate the attack, how often they retry and how long retries take. Treat this as design guidance until playtests establish the cause. See [[unity-3d-and-realtime-vfx-patterns]].
 
 confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-unity-difficulty-and-balancing.md)
+
+## Scoring repeated letters without double counting
+
+The teaching example reserves exact matches first. The second pass uses the remaining answer counts from left to right, consuming one copy per misplaced match. For each letter, the number of exact and misplaced clues together cannot exceed its count in the answer.
+
+Entities: Infinite Wardle (project), two-pass scoring and clue history (concepts).
+
+Try `EERIE` against `CRANE`. Only the final E gets credit among the three Es, even though the earlier copies are visited first. Pair that regression with a true double and a guess of five identical letters. Derive stricter mode checks from the saved clues and count each completed round once across reloads.
+
+confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-rss-gamedev-word-scoring-regression-tests.md)

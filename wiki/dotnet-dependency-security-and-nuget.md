@@ -284,3 +284,17 @@ The compatibility note places the Linux lock directory change at SDK 11.0.200. N
 Entities: NuGet (project), shared cache locks (concept).
 
 Coordination depends on all writers resolving the same lock directory. Check the SDK running restore separately from the project target framework.
+
+## Diagnosing missing JSON assemblies in VSTest
+
+Microsoft’s .NET 11 notice documents removal of the transitive Newtonsoft.Json dependency from Microsoft.NET.Test.SDK. A project that used the undeclared types can fail at compile time. An adapter or collector that relied on the runner’s copy can compile and then fail on load. VSTest uses System.Text.Json on .NET and JSONite on .NET Framework.
+
+Entities: VSTest (project), Microsoft.NET.Test.SDK and Newtonsoft.Json (libraries), runtime assets (concept).
+
+Declare the dependency in the project or extension that uses it and include its runtime assets. Test discovery and collector startup from clean output. The notice also removes public communication APIs including `Message.Payload`. Restoring a package cannot recreate those APIs. See [[dotnet-runtime-and-mobile-2026]].
+
+confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-web-dotnet-vstest-newtonsoft-json.md)
+
+Earlier claim · Test projects could use the copy of Newtonsoft.Json supplied by the test SDK without declaring it.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-19-web-dotnet-vstest-newtonsoft-json.md) · 2026-12-19T09:07:20-05:00 · Microsoft documents the removal in .NET 11. Check both compile-time references and packaged runtime assets when moving to the affected toolchain.

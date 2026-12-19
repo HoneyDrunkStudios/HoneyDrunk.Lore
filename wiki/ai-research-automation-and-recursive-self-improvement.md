@@ -112,3 +112,13 @@ Long-horizon autonomy depends-on enforced scope, monitoring and independent eval
 ### Decision and quality notes
 
 Primary vendor account, not independent safety acceptance. No bypass mechanics or executable task transcript was copied. One announcement remains one source across multiple wiki pages. Source-specific claims remain provisional; repeated reports and derived queries add no independent support.
+
+## Measuring recall of agent research decisions
+
+OpenAI reports 540 comprehension questions across 94 researchers about recent Codex sessions. Researchers answered 45% of 266 attempted questions correctly after excluding skips, uncertainty and misunderstanding. For decisions rated most important, accuracy was 51% of attempts. Separately, researchers objected to about 6% of methodological or higher-level decisions in the October–November analysis.
+
+Entities: Codex (project), research design (concept), experiment approval (decision).
+
+An objection requires noticing the choice. Ask reviewers to reconstruct a consequential exclusion or reward change from the run record before approving an expensive repeat. Measure omissions as well as wrong answers. Delayed recall in one organization cannot establish what a researcher knew during execution. See [[agent-evaluation-and-benchmarks]].
+
+confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-rss-openai-human-oversight-of-agent-research.md)

@@ -1,41 +1,44 @@
-# Lore daily ingest and compile · 2026-12-18
+# Lore daily ingest and compile · 2026-12-19
 
-2026-12-18T09:04:02-05:00 · Codex ran the Honeyclaw workflow on the existing daily ingest branch.
+2026-12-19T09:07:20-05:00 · Codex ran the Honeyclaw workflow on the existing daily ingest branch.
 
-**Coverage.** Ingested 15 raw documents into 13 existing articles. No articles needed creation or merging. Rebuilt [sources](../wiki/indexes/sources.md), [topics](../wiki/indexes/topics.md) and [gaps](../wiki/indexes/gaps.md) and extended the [audit trail](../wiki/indexes/audit.md). The catalog covers 1,832 documents and 67 topics.
-
-**Crystallization.** Reviewed 13 unchanged May queries. All 75 distinct named raw citations already appear in concept pages. The summaries added no new durable facts.
+Compiled 15 captures into 14 existing articles. The two Azure sources share one article. No new articles, merges or full rewrites were needed. Rebuilt [sources](../wiki/indexes/sources.md), [topics](../wiki/indexes/topics.md) and [gaps](../wiki/indexes/gaps.md) and updated the [audit trail](../wiki/indexes/audit.md). Coverage is 1,847 documents and 67 concept pages.
 
 ## Evidence decisions
 
-- [[github-actions-platform-operations#Checking workflow state after an outage]] preserves five conflicting pairs of durations. Use the approximate impact summaries for customer experience. Exact downtime needs independent timestamps.
-- [[github-copilot-and-app-token-changes#Personal Copilot settings across cloud sessions]] preserves the former local-only scope. The December 17 notice extends personal settings to cloud sessions with sync enabled.
-- [[multi-agent-architectures#Comparing trained teammates with independent attempts]] compares three experiments. Report scoring rules and budgets together. The math results and simulated inference times cannot predict a coding team’s speed.
+- [[github-copilot-and-app-token-changes#When an Actions workflow can use App federation]] preserves the prior private-key requirement. GitHub’s preview adds an alternative only for eligible same-organization workflows.
+- [[dotnet-runtime-and-mobile-2026#Locating an image after a local SDK publish]] preserves the earlier Docker and Podman default. The .NET 11 SDK can load a local image into a native runtime first.
+- [[dotnet-dependency-security-and-nuget#Diagnosing missing JSON assemblies in VSTest]] records the loss of an implicit dependency. Check compilation and extension loading separately.
+- [[ai-assisted-software-practice#Separating post-merge rework from confirmed defects]] flags a section heading’s claim of no review effect. The reported interval includes both benefit and harm. Count follow-up edits separately from confirmed defects.
+
+Each section retains the earlier claim with a dated supersession note. No other conflicts surfaced.
 
 ## Gaps and quality
 
-Logged [13 new questions](../wiki/indexes/gaps.md#2026-12-18), bringing the total to 1,346. Reused the November 25 migration and November 27 team comparison questions. No local evidence gap closed.
+Logged [14 new questions](../wiki/indexes/gaps.md#2026-12-19) for 1,360 total. Reused the November 27 question about rework and escaped defects. No local question closed.
 
-No whole pages needed rewriting. Flagged the incident durations for limited use. Single-source details remain provisional, particularly the FOOL audience response, the one-build Hangul patch and Meesho’s review outcomes. For deployment reviews, check whether development and production share a directory registration. For throttling, distinguish workload limits from configuration changes. This pass evaluated archived sources only. No provider, deployment or device behavior was tested.
+All 13 May query outputs repeated compiled evidence. Their 75 distinct named raw citations already appear in concept pages. No query warranted crystallization.
 
-**Privacy and integrity.** All 1,832 raw documents matched their starting SHA-256 hashes. No redactions were required. Wiki additions omit personal examples, contributor lists and credential-handling code.
+Three sources support [[ai-agent-identity-and-workload-auth#What to verify before a tool acts|checking where an action can be denied]]. Product details remain provisional. Flagged the review study’s model-only defect labels, the robot demonstration’s missing trial counts and the research survey’s reliance on later recall. These sources can guide tests. This pass did not verify live services, deployments or devices.
+
+**Privacy and integrity.** All 1,847 raw documents matched their starting hashes. The VSTest capture already contained a redaction marker. No additional redactions were needed. Wiki additions omit author details, personal examples and credential-handling snippets.
 
 **Blockers.** None.
 
 ## Sources and updated articles
 
-- [2026-12-18-rss-80lv-fool-stylized-animation-pipeline.md](../raw/2026-12-18-rss-80lv-fool-stylized-animation-pipeline.md) → [[technical-art-community-and-talent-signals#Making a miniature performance read at 24 fps]]
-- [2026-12-18-rss-aspire-configuration-sources.md](../raw/2026-12-18-rss-aspire-configuration-sources.md) → [[microsoft-dotnet-ai-stack#Reviewing an Aspire configuration source]]
-- [2026-12-18-rss-aspire-entra-id-managed-identity.md](../raw/2026-12-18-rss-aspire-entra-id-managed-identity.md) → [[azure-agent-automation-and-identity#Keeping Aspire development credentials out of production]]
-- [2026-12-18-rss-cosmosdb-throughput-buckets.md](../raw/2026-12-18-rss-cosmosdb-throughput-buckets.md) → [[azure-agent-automation-and-identity#Diagnosing Cosmos DB bucket throttling]]
-- [2026-12-18-rss-github-copilot-cloud-dotfiles.md](../raw/2026-12-18-rss-github-copilot-cloud-dotfiles.md) → [[github-copilot-and-app-token-changes#Personal Copilot settings across cloud sessions]]
-- [2026-12-18-rss-github-gh-secure-repository-settings.md](../raw/2026-12-18-rss-github-gh-secure-repository-settings.md) → [[github-actions-platform-operations#Previewing repository protections with gh secure]]
-- [2026-12-18-rss-github-mcp-code-quality-findings.md](../raw/2026-12-18-rss-github-mcp-code-quality-findings.md) → [[mcp-tool-governance-and-app-surfaces#Listing GitHub Code Quality findings]]
-- [2026-12-18-rss-github-november-availability-incidents.md](../raw/2026-12-18-rss-github-november-availability-incidents.md) → [[github-actions-platform-operations#Checking workflow state after an outage]]
-- [2026-12-18-rss-huggingface-smolswarm-agent-collaboration.md](../raw/2026-12-18-rss-huggingface-smolswarm-agent-collaboration.md) → [[multi-agent-architectures#Comparing trained teammates with independent attempts]]
-- [2026-12-18-rss-infoq-cloudflare-targeted-dns-builds.md](../raw/2026-12-18-rss-infoq-cloudflare-targeted-dns-builds.md) → [[distributed-systems-patterns#Replaying coalesced DNS changes safely]]
-- [2026-12-18-rss-infoq-evidence-based-agent-modernization.md](../raw/2026-12-18-rss-infoq-evidence-based-agent-modernization.md) → [[legacy-modernization-and-ai-ready-systems#Stopping a stalled agent migration]]
-- [2026-12-18-rss-openai-meesho-pull-request-review.md](../raw/2026-12-18-rss-openai-meesho-pull-request-review.md) → [[ai-assisted-software-practice#Testing whether a review finding can be proved]]
-- [2026-12-18-rss-opentelemetry-security-and-reliability.md](../raw/2026-12-18-rss-opentelemetry-security-and-reliability.md) → [[opentelemetry-genai-observability-and-ecosystem#Investigating a growing queue without assuming intent]]
-- [2026-12-18-rss-unity-difficulty-and-balancing.md](../raw/2026-12-18-rss-unity-difficulty-and-balancing.md) → [[gamedev-production-and-community-signals#Diagnosing repeated failures in a playtest]]
-- [2026-12-18-rss-unity-runtime-textmeshpro-korean-atlas.md](../raw/2026-12-18-rss-unity-runtime-textmeshpro-korean-atlas.md) → [[unity-3d-and-realtime-vfx-patterns#Building a Hangul atlas for older TextMeshPro]]
+- [2026-12-19-rss-azure-cosmosdb-ransomware-recovery.md](../raw/2026-12-19-rss-azure-cosmosdb-ransomware-recovery.md) → [[azure-agent-automation-and-identity#Choosing a clean Cosmos DB recovery point]]
+- [2026-12-19-rss-azure-foundry-hosted-agent-network-checks.md](../raw/2026-12-19-rss-azure-foundry-hosted-agent-network-checks.md) → [[azure-agent-automation-and-identity#Tracing a Foundry agent list timeout]]
+- [2026-12-19-rss-blender-unity-splat-to-glb.md](../raw/2026-12-19-rss-blender-unity-splat-to-glb.md) → [[unity-3d-and-realtime-vfx-patterns#Checking collision on a converted splat]]
+- [2026-12-19-rss-gamedev-word-scoring-regression-tests.md](../raw/2026-12-19-rss-gamedev-word-scoring-regression-tests.md) → [[gamedev-production-and-community-signals#Scoring repeated letters without double counting]]
+- [2026-12-19-rss-github-apps-actions-workload-federation.md](../raw/2026-12-19-rss-github-apps-actions-workload-federation.md) → [[github-copilot-and-app-token-changes#When an Actions workflow can use App federation]]
+- [2026-12-19-rss-huggingface-ash-jetson-sim-to-real.md](../raw/2026-12-19-rss-huggingface-ash-jetson-sim-to-real.md) → [[robotics-foundation-models-and-embodied-ai#What the Ash arm demonstrations establish]]
+- [2026-12-19-rss-infoq-agent-identity-authorization.md](../raw/2026-12-19-rss-infoq-agent-identity-authorization.md) → [[ai-agent-identity-and-workload-auth#Checking a delegated read after cancellation]]
+- [2026-12-19-rss-infoq-linkedin-database-pin-migrations.md](../raw/2026-12-19-rss-infoq-linkedin-database-pin-migrations.md) → [[distributed-systems-patterns#Draining database pins before cutover]]
+- [2026-12-19-rss-n8n-agent-guardrails.md](../raw/2026-12-19-rss-n8n-agent-guardrails.md) → [[mcp-tool-governance-and-app-surfaces#Checking which n8n messages a rule covers]]
+- [2026-12-19-rss-openai-human-oversight-of-agent-research.md](../raw/2026-12-19-rss-openai-human-oversight-of-agent-research.md) → [[ai-research-automation-and-recursive-self-improvement#Measuring recall of agent research decisions]]
+- [2026-12-19-rss-unity-vr-training-authoring-tools.md](../raw/2026-12-19-rss-unity-vr-training-authoring-tools.md) → [[ai-assisted-game-development-pipelines#Previewing narration edits against a Unity scene]]
+- [2026-12-19-web-agent-pull-requests-after-merge.md](../raw/2026-12-19-web-agent-pull-requests-after-merge.md) → [[ai-assisted-software-practice#Separating post-merge rework from confirmed defects]]
+- [2026-12-19-web-dotnet-sdk-local-container-runtime.md](../raw/2026-12-19-web-dotnet-sdk-local-container-runtime.md) → [[dotnet-runtime-and-mobile-2026#Locating an image after a local SDK publish]]
+- [2026-12-19-web-dotnet-vstest-newtonsoft-json.md](../raw/2026-12-19-web-dotnet-vstest-newtonsoft-json.md) → [[dotnet-dependency-security-and-nuget#Diagnosing missing JSON assemblies in VSTest]]
+- [2026-12-19-web-procedural-pixel-art-buildings.md](../raw/2026-12-19-web-procedural-pixel-art-buildings.md) → [[technical-art-community-and-talent-signals#Keeping pixel buildings editable through geometry]]
