@@ -1,44 +1,47 @@
-# Lore daily ingest and compile · 2026-12-19
+# Lore daily ingest and compile · 2026-12-20
 
-2026-12-19T09:07:20-05:00 · Codex ran the Honeyclaw workflow on the existing daily ingest branch.
+2026-12-20T09:05:30-05:00 · Codex ran the Honeyclaw workflow on the existing daily ingest branch.
 
-Compiled 15 captures into 14 existing articles. The two Azure sources share one article. No new articles, merges or full rewrites were needed. Rebuilt [sources](../wiki/indexes/sources.md), [topics](../wiki/indexes/topics.md) and [gaps](../wiki/indexes/gaps.md) and updated the [audit trail](../wiki/indexes/audit.md). Coverage is 1,847 documents and 67 concept pages.
+Compiled 15 raw captures into 13 existing articles. No new articles, duplicate pages to merge or full rewrites. Rebuilt [sources](../wiki/indexes/sources.md), [topics](../wiki/indexes/topics.md) and [gaps](../wiki/indexes/gaps.md) and updated the [audit trail](../wiki/indexes/audit.md). Coverage is 1,862 raw documents and 67 concept pages.
 
-## Evidence decisions
+## Reconciled claims
 
-- [[github-copilot-and-app-token-changes#When an Actions workflow can use App federation]] preserves the prior private-key requirement. GitHub’s preview adds an alternative only for eligible same-organization workflows.
-- [[dotnet-runtime-and-mobile-2026#Locating an image after a local SDK publish]] preserves the earlier Docker and Podman default. The .NET 11 SDK can load a local image into a native runtime first.
-- [[dotnet-dependency-security-and-nuget#Diagnosing missing JSON assemblies in VSTest]] records the loss of an implicit dependency. Check compilation and extension loading separately.
-- [[ai-assisted-software-practice#Separating post-merge rework from confirmed defects]] flags a section heading’s claim of no review effect. The reported interval includes both benefit and harm. Count follow-up edits separately from confirmed defects.
+- Aspire 17 replaces copied skills with agent-managed updates. OpenCode uses a catalog. Claude Code and Copilot use plugins.
+- Foundry’s connected AKS preview adds a hosting option. The earlier managed hosting release remains generally available in the cited account.
+- ASP.NET Core 11 RC 2 adds validation of signed authentication time when an age limit is requested. The .NET 11 mobile note confirms the earlier removal of the Mono fallback and specifies the build error.
+- The Claude Code sample counts failures before testing whether the count exceeds three. With an empty counter, it stops retrying on the fourth failure.
+- Meta’s explicit risk categories include groups of exactly 100 in the higher-risk category. The prose omits that boundary.
 
-Each section retains the earlier claim with a dated supersession note. No other conflicts surfaced.
+Each affected section retains the earlier wording or meaning with a dated supersession note. No other conflicts surfaced.
 
 ## Gaps and quality
 
-Logged [14 new questions](../wiki/indexes/gaps.md#2026-12-19) for 1,360 total. Reused the November 27 question about rework and escaped defects. No local question closed.
+Logged [13 new questions](../wiki/indexes/gaps.md#2026-12-20) for 1,373 total. Reused the November 7 Windows sandbox question and the November 27 delivery experiment. No local question closed.
 
-All 13 May query outputs repeated compiled evidence. Their 75 distinct named raw citations already appear in concept pages. No query warranted crystallization.
+All 13 query files summarize May research. Their 75 distinct named raw sources already appear in concept pages. No new durable finding warranted crystallization.
 
-Three sources support [[ai-agent-identity-and-workload-auth#What to verify before a tool acts|checking where an action can be denied]]. Product details remain provisional. Flagged the review study’s model-only defect labels, the robot demonstration’s missing trial counts and the research survey’s reliance on later recall. These sources can guide tests. This pass did not verify live services, deployments or devices.
+Three accounts support [[ai-assisted-software-practice#Who verifies a generated change|independent verification]]. Three Azure guides from the same publisher support [[distributed-systems-patterns#When a replay can repeat a write|testing replay after a lost acknowledgment]]. Single-source details remain provisional.
 
-**Privacy and integrity.** All 1,847 raw documents matched their starting hashes. The VSTest capture already contained a redaction marker. No additional redactions were needed. Wiki additions omit author details, personal examples and credential-handling snippets.
+Flagged the rig and balance reports for limited evidence. The facial tests used different inputs, and the simulation lacks raw runs. The other rig example and the balance account disclose autonomous generation. Snyk’s observational metrics cannot establish causation. Use the new questions to design checks. This pass did not test devices, services or deployment settings.
+
+**Privacy and integrity.** All 1,862 raw documents matched their starting hashes. The capture filter found no credentials requiring redaction. Wiki additions omit personal examples, contact details, sample credentials and embedded setup prompts.
 
 **Blockers.** None.
 
 ## Sources and updated articles
 
-- [2026-12-19-rss-azure-cosmosdb-ransomware-recovery.md](../raw/2026-12-19-rss-azure-cosmosdb-ransomware-recovery.md) → [[azure-agent-automation-and-identity#Choosing a clean Cosmos DB recovery point]]
-- [2026-12-19-rss-azure-foundry-hosted-agent-network-checks.md](../raw/2026-12-19-rss-azure-foundry-hosted-agent-network-checks.md) → [[azure-agent-automation-and-identity#Tracing a Foundry agent list timeout]]
-- [2026-12-19-rss-blender-unity-splat-to-glb.md](../raw/2026-12-19-rss-blender-unity-splat-to-glb.md) → [[unity-3d-and-realtime-vfx-patterns#Checking collision on a converted splat]]
-- [2026-12-19-rss-gamedev-word-scoring-regression-tests.md](../raw/2026-12-19-rss-gamedev-word-scoring-regression-tests.md) → [[gamedev-production-and-community-signals#Scoring repeated letters without double counting]]
-- [2026-12-19-rss-github-apps-actions-workload-federation.md](../raw/2026-12-19-rss-github-apps-actions-workload-federation.md) → [[github-copilot-and-app-token-changes#When an Actions workflow can use App federation]]
-- [2026-12-19-rss-huggingface-ash-jetson-sim-to-real.md](../raw/2026-12-19-rss-huggingface-ash-jetson-sim-to-real.md) → [[robotics-foundation-models-and-embodied-ai#What the Ash arm demonstrations establish]]
-- [2026-12-19-rss-infoq-agent-identity-authorization.md](../raw/2026-12-19-rss-infoq-agent-identity-authorization.md) → [[ai-agent-identity-and-workload-auth#Checking a delegated read after cancellation]]
-- [2026-12-19-rss-infoq-linkedin-database-pin-migrations.md](../raw/2026-12-19-rss-infoq-linkedin-database-pin-migrations.md) → [[distributed-systems-patterns#Draining database pins before cutover]]
-- [2026-12-19-rss-n8n-agent-guardrails.md](../raw/2026-12-19-rss-n8n-agent-guardrails.md) → [[mcp-tool-governance-and-app-surfaces#Checking which n8n messages a rule covers]]
-- [2026-12-19-rss-openai-human-oversight-of-agent-research.md](../raw/2026-12-19-rss-openai-human-oversight-of-agent-research.md) → [[ai-research-automation-and-recursive-self-improvement#Measuring recall of agent research decisions]]
-- [2026-12-19-rss-unity-vr-training-authoring-tools.md](../raw/2026-12-19-rss-unity-vr-training-authoring-tools.md) → [[ai-assisted-game-development-pipelines#Previewing narration edits against a Unity scene]]
-- [2026-12-19-web-agent-pull-requests-after-merge.md](../raw/2026-12-19-web-agent-pull-requests-after-merge.md) → [[ai-assisted-software-practice#Separating post-merge rework from confirmed defects]]
-- [2026-12-19-web-dotnet-sdk-local-container-runtime.md](../raw/2026-12-19-web-dotnet-sdk-local-container-runtime.md) → [[dotnet-runtime-and-mobile-2026#Locating an image after a local SDK publish]]
-- [2026-12-19-web-dotnet-vstest-newtonsoft-json.md](../raw/2026-12-19-web-dotnet-vstest-newtonsoft-json.md) → [[dotnet-dependency-security-and-nuget#Diagnosing missing JSON assemblies in VSTest]]
-- [2026-12-19-web-procedural-pixel-art-buildings.md](../raw/2026-12-19-web-procedural-pixel-art-buildings.md) → [[technical-art-community-and-talent-signals#Keeping pixel buildings editable through geometry]]
+- [2026-12-20-rss-aspire-agent-skills-plugin.md](../raw/2026-12-20-rss-aspire-agent-skills-plugin.md) → [[microsoft-dotnet-ai-stack#Migrating copied Aspire skills]]
+- [2026-12-20-rss-azure-foundry-hosted-agents-on-aks.md](../raw/2026-12-20-rss-azure-foundry-hosted-agents-on-aks.md) → [[azure-agent-automation-and-identity#Sizing Foundry sessions on a connected AKS cluster]]
+- [2026-12-20-rss-docker-cline-sandbox-isolation.md](../raw/2026-12-20-rss-docker-cline-sandbox-isolation.md) → [[ai-coding-agent-security#Recovering work from a Cline sandbox]]
+- [2026-12-20-rss-game-sfx-seeded-variations.md](../raw/2026-12-20-rss-game-sfx-seeded-variations.md) → [[gamedev-production-and-community-signals#Rebuilding a family of sound effects]]
+- [2026-12-20-rss-glb-face-rig-export-testing.md](../raw/2026-12-20-rss-glb-face-rig-export-testing.md) → [[technical-art-community-and-talent-signals#Checking a blink after GLB export]]
+- [2026-12-20-rss-godot-unity-rig-basis-conversion.md](../raw/2026-12-20-rss-godot-unity-rig-basis-conversion.md) → [[unity-3d-and-realtime-vfx-patterns#Checking handedness on an animated rig]]
+- [2026-12-20-rss-unity-balance-bot-simulation-bias.md](../raw/2026-12-20-rss-unity-balance-bot-simulation-bias.md) → [[gamedev-production-and-community-signals#Checking a balance bot before tuning a level]]
+- [2026-12-20-web-aspnet-oidc-authentication-freshness.md](../raw/2026-12-20-web-aspnet-oidc-authentication-freshness.md) → [[dotnet-runtime-and-mobile-2026#Validating sign-in age in ASP.NET Core 11]]
+- [2026-12-20-web-azure-idempotent-message-consumers.md](../raw/2026-12-20-web-azure-idempotent-message-consumers.md) → [[distributed-systems-patterns#Handling a conflict after message redelivery]]
+- [2026-12-20-web-claude-code-long-running-sessions.md](../raw/2026-12-20-web-claude-code-long-running-sessions.md) → [[claude-platform-2026#Checking which Claude Code sessions run a hook]]
+- [2026-12-20-web-cncf-agent-authorization-evidence.md](../raw/2026-12-20-web-cncf-agent-authorization-evidence.md) → [[ai-agent-identity-and-workload-auth#Reconstructing an approval after a denial]]
+- [2026-12-20-web-dotnet-mobile-coreclr-migration.md](../raw/2026-12-20-web-dotnet-mobile-coreclr-migration.md) → [[dotnet-runtime-and-mobile-2026#Finding initialization assumptions after a mobile upgrade]]
+- [2026-12-20-web-github-agent-host-protocol.md](../raw/2026-12-20-web-github-agent-host-protocol.md) → [[ai-agent-harnesses#Reconciling an agent session across devices]]
+- [2026-12-20-web-meta-anonymizing-unstructured-data.md](../raw/2026-12-20-web-meta-anonymizing-unstructured-data.md) → [[ai-policy-and-governance-2026#Measuring residual identification risk in text]]
+- [2026-12-20-web-snyk-agent-development-workflow.md](../raw/2026-12-20-web-snyk-agent-development-workflow.md) → [[ai-assisted-software-practice#Comparing dependency failures with later reverts]]

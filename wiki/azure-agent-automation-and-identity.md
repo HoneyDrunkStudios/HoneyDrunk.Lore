@@ -2468,3 +2468,17 @@ Entities: Foundry Agent Service and Microsoft Entra ID (projects), private DNS (
 Check that the account resolves to the approved endpoint address from the agent network. Then check platform sign-in separately. In the author’s test, registering the firewall CA for tool traffic did not cover managed identity. A targeted TLS inspection exception for identity traffic fixed the timeout. Confirm the failing path before changing firewall policy.
 
 confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-rss-azure-foundry-hosted-agent-network-checks.md)
+
+## Sizing Foundry sessions on a connected AKS cluster
+
+Foundry’s December preview keeps deployment orchestration and authenticated routing with Microsoft. Each session uses a pod in a lightweight VM on a dedicated pool. The operator owns cluster upgrades, networking, identities, images and capacity. The preview takes container images and lacks memory snapshots.
+
+Entities: Foundry Agent Service (project), Azure Kubernetes Service (project), hosting choice (decision).
+
+Estimate concurrency from available pool capacity and measure cold starts. Check the installation identity separately from the agent identity. Some installation paths require cluster administration. Confirm subscription eligibility and both billing components before budgeting. See [[kubernetes-platform-governance-and-cicd]].
+
+confidence: 1 source, last-confirmed 2026-12-20 (public preview). [Source](../raw/2026-12-20-rss-azure-foundry-hosted-agents-on-aks.md)
+
+Earlier claim · The [September roundup](../raw/2026-09-13-rss-microsoft-foundry-what-s-new-in-microsoft-foundry-july-and-august-2026.md) described managed hosting for Foundry Hosted Agents.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-20-rss-azure-foundry-hosted-agents-on-aks.md) · 2026-12-20T09:05:30-05:00 · The December announcement expands the hosting options to include connected AKS in preview. The earlier general availability statement still applies to managed hosting.

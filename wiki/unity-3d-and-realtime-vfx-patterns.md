@@ -2731,3 +2731,13 @@ Entities: Atlas, Blender and Unity (projects), glTFast (library), collision prox
 Check scale against a known door and align both roots before testing passage through the doorway. Inspect thin parts in Blender. Extra texture resolution cannot recover missing geometry. Keep the splat for visual comparison and test the collider separately. The walkthrough supplies no measured collision tolerance.
 
 confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-rss-blender-unity-splat-to-glb.md)
+
+## Checking handedness on an animated rig
+
+The Small Hours exporter uses one X reflection when converting right-handed glTF data for Unity. It transforms the mesh, bone offsets and motion keys together, reverses triangle winding and rebuilds bind poses from the converted rest hierarchy. A second reflection can undo an importer’s conversion.
+
+Entities: Godot (project), Unity (project), bind pose (concept), coordinate conversion (decision).
+
+Freeze an asymmetric attack in both engines and compare the weapon hand and planted foot from both sides. If idle matches but the swing crosses the torso, check the rotation keys. If faces disappear from outside, inspect winding. The author’s example covers one exporter convention.
+
+confidence: 1 source, last-confirmed 2026-12-20 (self-reported exporter example). [Source](../raw/2026-12-20-rss-godot-unity-rig-basis-conversion.md)

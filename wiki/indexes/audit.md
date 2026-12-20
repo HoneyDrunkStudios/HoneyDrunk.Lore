@@ -602,3 +602,7 @@ Operator: Codex executing the authorized Honeyclaw workflow. Read and ingested 4
 ## 2026-12-19 daily compile
 
 2026-12-19T09:07:20-05:00 · Codex ran the Honeyclaw workflow. Added 15 captures to 14 existing articles. Reconciled 1,847 sources, 67 topics and 1,360 questions, including 14 new ones. Recorded scope changes for GitHub App credentials and two .NET 11 defaults. Qualified a claim about human review against the study’s own interval. No new query evidence or additional redactions. See the [December 18 receipt](https://github.com/HoneyDrunkStudios/HoneyDrunk.Lore/blob/b071902152931ae04e1052dcb9152b05af72cad1/output/lore-ingest-last-run.md) and [current receipt](../../output/lore-ingest-last-run.md).
+
+## 2026-12-20 daily compile
+
+2026-12-20T09:05:30-05:00 · Codex ran the Honeyclaw workflow. Compiled 15 captures into 13 existing articles. Reconciled 1,862 sources, 67 topics and 1,373 dated questions, including 13 new ones. Preserved Aspire, Foundry and .NET version boundaries and resolved discrepancies in a retry example and an identifiability threshold. No new query evidence or required redactions. See the [December 19 receipt](https://github.com/HoneyDrunkStudios/HoneyDrunk.Lore/blob/4177c10a3a0e90cbab4af15f0db5b265423149d8/output/lore-ingest-last-run.md) and [current receipt](../../output/lore-ingest-last-run.md).

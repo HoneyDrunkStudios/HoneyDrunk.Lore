@@ -2,6 +2,12 @@
 
 Questions the wiki cannot currently answer. Populated by the Query operation when synthesis falls short, and by the Lint operation when entities are referenced but lack a backing page.
 
+## Compile status: 2026-12-20
+
+Added 13 questions and retained 1,360 for a total of 1,373. No local question closed.
+
+The November 7 Windows sandbox question remains open because [[ai-coding-agent-security#Recovering work from a Cline sandbox]] covers macOS. The November 27 question about queues, rework and escaped defects still needs local data. [[ai-assisted-software-practice#Comparing dependency failures with later reverts]] separates two measures for that comparison.
+
 ## Compile status: 2026-12-19
 
 Added 14 questions and retained the previous 1,346 for a total of 1,360. No local question closed.
@@ -1830,3 +1836,19 @@ Reconciled 1034 dated gap entries alongside the current 67-page catalog at 2026-
 - On a host with two runtimes, does the next step find the same image with native services running, stopped and with an explicit LocalRegistry? - surfaced 2026-12-19 - context: [[dotnet-runtime-and-mobile-2026#Locating an image after a local SDK publish]], [capture](../../raw/2026-12-19-web-dotnet-sdk-local-container-runtime.md).
 - Which test projects and extensions compile from clean output but fail discovery or collector startup, and which still reference removed communication APIs? - surfaced 2026-12-19 - context: [[dotnet-dependency-security-and-nuget#Diagnosing missing JSON assemblies in VSTest]], [capture](../../raw/2026-12-19-web-dotnet-vstest-newtonsoft-json.md).
 - Do identical inputs reproduce the same silhouette after a rebuild, and can players distinguish variants at town scale under moving light? - surfaced 2026-12-19 - context: [[technical-art-community-and-talent-signals#Keeping pixel buildings editable through geometry]], [capture](../../raw/2026-12-19-web-procedural-pixel-art-buildings.md).
+
+## 2026-12-20
+
+- Which copied skills contain local edits, and can each selected agent load their replacements after a settings conflict? - surfaced 2026-12-20 - context: [[microsoft-dotnet-ai-stack#Migrating copied Aspire skills]], [capture](../../raw/2026-12-20-rss-aspire-agent-skills-plugin.md).
+- At pool saturation, how many sessions start within the latency target, and which installation privileges does the subscription require? - surfaced 2026-12-20 - context: [[azure-agent-automation-and-identity#Sizing Foundry sessions on a connected AKS cluster]], [capture](../../raw/2026-12-20-rss-azure-foundry-hosted-agents-on-aks.md).
+- With the same preset and seed, do exported samples match after a clean rebuild, and which repeated cues become hard to distinguish under music? - surfaced 2026-12-20 - context: [[gamedev-production-and-community-signals#Rebuilding a family of sound effects]], [capture](../../raw/2026-12-20-rss-game-sfx-seeded-variations.md).
+- Which target importers preserve a keyed blink and a held smile without visible seams at portrait distance? - surfaced 2026-12-20 - context: [[technical-art-community-and-talent-signals#Checking a blink after GLB export]], [capture](../../raw/2026-12-20-rss-glb-face-rig-export-testing.md).
+- Where does each import path change handedness, and do the weapon hand, planted foot and front faces agree during motion? - surfaced 2026-12-20 - context: [[unity-3d-and-realtime-vfx-patterns#Checking handedness on an animated rig]], [capture](../../raw/2026-12-20-rss-godot-unity-rig-basis-conversion.md).
+- How closely do simulated openings and equipment choices match novice play, and does the estimated delay persist across paired seeds? - surfaced 2026-12-20 - context: [[gamedev-production-and-community-signals#Checking a balance bot before tuning a level]], [capture](../../raw/2026-12-20-rss-unity-balance-bot-simulation-bias.md).
+- Does each provider return a valid signed time on both hybrid tokens, and are exact skew boundaries accepted while adjacent invalid times fail? - surfaced 2026-12-20 - context: [[dotnet-runtime-and-mobile-2026#Validating sign-in age in ASP.NET Core 11]], [capture](../../raw/2026-12-20-web-aspnet-oidc-authentication-freshness.md).
+- After a lost acknowledgment, can two workers converge on one write while a reused key with different content raises an alert? - surfaced 2026-12-20 - context: [[distributed-systems-patterns#Handling a conflict after message redelivery]], [capture](../../raw/2026-12-20-web-azure-idempotent-message-consumers.md).
+- Which execution modes actually run the hook, and can a failing acceptance test still block merge after the hook gives up? - surfaced 2026-12-20 - context: [[claude-platform-2026#Checking which Claude Code sessions run a hook]], [capture](../../raw/2026-12-20-web-claude-code-long-running-sessions.md).
+- Can an investigator recover the verified human approver and historical policy after a configuration change and detect a missing decision record? - surfaced 2026-12-20 - context: [[ai-agent-identity-and-workload-auth#Reconstructing an approval after a denial]], [capture](../../raw/2026-12-20-web-cncf-agent-authorization-evidence.md).
+- Which startup paths depend on a static field initializer before the first field read, and can diagnostics still identify the runtime on each target? - surfaced 2026-12-20 - context: [[dotnet-runtime-and-mobile-2026#Finding initialization assumptions after a mobile upgrade]], [capture](../../raw/2026-12-20-web-dotnet-mobile-coreclr-migration.md).
+- After a disconnect during approval, do both clients converge on the host’s decision without repeating the side effect? - surfaced 2026-12-20 - context: [[ai-agent-harnesses#Reconciling an agent session across devices]], [capture](../../raw/2026-12-20-web-github-agent-host-protocol.md).
+- On a labeled multilingual sample, which combinations remain identifying after redaction, and which transformations alter the meaning? - surfaced 2026-12-20 - context: [[ai-policy-and-governance-2026#Measuring residual identification risk in text]], [capture](../../raw/2026-12-20-web-meta-anonymizing-unstructured-data.md).

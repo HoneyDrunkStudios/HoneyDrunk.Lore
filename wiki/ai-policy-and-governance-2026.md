@@ -220,3 +220,17 @@ Dario Amodei's June 2026 policy essay argues that frontier AI has crossed from o
 
 ### Quality notes
 - Primary provider source; still vendor-authored and preliminary pending Anthropic's deeper analysis/METR review. Privacy/safety filter applied: operational internet-action details and prompt examples were not promoted.
+
+## Measuring residual identification risk in text
+
+Meta describes stripping account metadata, assessing combinations of direct and indirect identifiers, transforming risky spans and checking samples with a model calibrated against human labels. Its risk estimate uses assumptions about random search and limited verification effort. Meta uses a ceiling of 1% for the modeled share of documents an intruder could identify. The model excludes targeted searches and writing-style inference.
+
+Entities: PriNER (project), residual identifiability (concept), data access (decision).
+
+Measure missed identifiers and changes to meaning separately. Check whether permissions or joins reconnect transformed records to originals. Meta’s threshold is specific to its model and gives no assurance for Lore captures. Keep ambiguous combinations out of published summaries.
+
+confidence: 1 source, last-confirmed 2026-12-20 (vendor methodology). [Source](../raw/2026-12-20-web-meta-anonymizing-unstructured-data.md)
+
+Earlier claim · The prose calls for removal when a combination narrows the group to fewer than 100 people.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-20-web-meta-anonymizing-unstructured-data.md) · 2026-12-20T09:05:30-05:00 · The explicit high-risk classification includes exactly 100 and pairs it with a low-risk class above 100. Use that complete partition when interpreting the example. Group sizes are estimates.

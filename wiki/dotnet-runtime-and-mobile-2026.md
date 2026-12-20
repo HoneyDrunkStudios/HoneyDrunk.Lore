@@ -1958,3 +1958,31 @@ confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../
 Earlier claim · With LocalRegistry unset, the SDK selected between Docker and Podman.
 
 > superseded-by: [Detailed evidence](../raw/2026-12-19-web-dotnet-sdk-local-container-runtime.md) · 2026-12-19T09:07:20-05:00 · The .NET 11 compatibility note changes the automatic probe order on Windows and macOS when the native service is available.
+
+## Validating sign-in age in ASP.NET Core 11
+
+Starting in .NET 11 RC 2 the OpenID Connect handler uses the effective `max_age` after `OnRedirectToIdentityProvider` to check signed `auth_time` in every applicable ID token. Missing, fractional or string values fail. The handler accepts an age up to `max_age` plus clock skew and a future time up to the skew allowance, including both boundaries. Requests without `max_age` gain no new check.
+
+Entities: ASP.NET Core (project), OpenID Connect (concept), authentication freshness (concept).
+
+Test both tokens in hybrid flows, including times just inside and outside each boundary. For pushed requests, set the age before the push. The check trusts the provider’s assertion and leaves refresh redemption and local cookie lifetime unchanged.
+
+confidence: 1 source, last-confirmed 2026-12-20 (archived capture). [Source](../raw/2026-12-20-web-aspnet-oidc-authentication-freshness.md)
+
+Earlier claim · The handler forwarded `max_age` without comparing it with the returned authentication time.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-20-web-aspnet-oidc-authentication-freshness.md) · 2026-12-20T09:05:30-05:00 · The compatibility note dates the new check to RC 2 and limits it to requests that include an age limit.
+
+## Finding initialization assumptions after a mobile upgrade
+
+Microsoft’s .NET 11 note specifies that mobile development uses CoreCLR on Android, iOS, tvOS and Mac Catalyst. Setting `UseMonoRuntime=true` causes NETSDK1242. Tools that look for Mono in packages, diagnostic events or stack frames may miss CoreCLR. The [Preview 6 note](../raw/2026-09-20-web-dotnet-maui-coreclr-migration-validation.md) already retired the earlier MAUI fallback.
+
+Entities: CoreCLR (project), Mono (project), static initialization (concept).
+
+For a type marked `beforefieldinit`, creating an instance can leave a static initializer pending until field access. `readonly` does not force earlier execution. Where construction requires that side effect, test the first instance in a fresh process and consider an explicit static constructor. An earlier static reference may still initialize the type first.
+
+confidence: 1 source, last-confirmed 2026-12-20 (archived capture). [Source](../raw/2026-12-20-web-dotnet-mobile-coreclr-migration.md)
+
+Earlier claim · Supported .NET 10 mobile projects used Mono by default and could select it explicitly.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-20-web-dotnet-mobile-coreclr-migration.md) · 2026-12-20T09:05:30-05:00 · The release compatibility note specifies a build error for that setting on the four listed .NET 11 targets. The .NET 10 behavior remains historical.

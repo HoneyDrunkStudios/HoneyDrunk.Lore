@@ -2614,3 +2614,13 @@ Confidence in a harness change depends-on versioned inputs and observable task o
 ### Decision and quality notes
 
 Stronger support for this narrow evaluation principle only. The sources do not corroborate each other's numerical gains or prove a universal configuration. Every source-specific result above remains single-source and provisional; repeated vendor roundups and query summaries do not increase support counts.
+
+## Reconciling an agent session across devices
+
+GitHub’s Agent Host Protocol uses URI-addressed channels with server-authoritative state. Root, session and chat are required. Terminal, MCP and telemetry support are optional. After reconnecting, clients submit queued actions and wait for the host to reconcile and acknowledge them.
+
+Entities: Agent Host Protocol (project), channel state (concept), pending action (concept).
+
+Show an offline submission as pending. Test a second client changing the session before the first reconnects. GitHub reports that a client assumed a particular URI structure when connecting to another implementation. Treat host identifiers as opaque and test optional capabilities separately. See [[agent-context-management-and-session-continuity]].
+
+confidence: 1 source, last-confirmed 2026-12-20 (implementation account). [Source](../raw/2026-12-20-web-github-agent-host-protocol.md)

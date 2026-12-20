@@ -935,3 +935,19 @@ Entities: LinkedIn Business Platform (project), Database Pin (concept), write ad
 Hold a recent write on the old database while advancing the flag. Check reads during lag and during a pin-store outage. At 100% rollout, count remaining old-database pins before declaring cutover. The secondary report gives no safe lifetime for another workload.
 
 confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-rss-infoq-linkedin-database-pin-migrations.md)
+
+## Handling a conflict after message redelivery
+
+Azure’s example uses the order ID as both Cosmos DB document ID and partition key for order creation. A conflicting create calls for comparing immutable fields or a request hash. A match permits acknowledgment. Different content under the same key goes to dead-letter handling with an alert.
+
+Entities: Azure Service Bus (project), Cosmos DB (project), transactional inbox (concept).
+
+Scope a shared inbox key to the consumer and logical operation. Commit the unique marker with the local write before acknowledging. For an external call left in progress, reconcile the outcome before retrying. Size retention for operator replays as well as broker retries. See [[azure-service-bus-and-functions-messaging]].
+
+confidence: 1 source, last-confirmed 2026-12-20 (archived capture). [Source](../raw/2026-12-20-web-azure-idempotent-message-consumers.md)
+
+### When a replay can repeat a write
+
+Three Microsoft guides agree that consumers must tolerate repeated delivery. When duplicate detection is enabled, Service Bus filters repeated sends for a limited time. A worker can still commit and lose its acknowledgment. Replay that failure and check the resulting business state, even when broker filtering is enabled.
+
+confidence: 3 sources, last-confirmed 2026-12-20 (shared guidance from one publisher). [Queue buffering](../raw/2026-12-15-web-azure-queue-based-load-leveling.md), [outbox replay](../raw/2026-12-03-web-implement-the-transactional-outbox-pattern-by-using-azure-cosmos-db.md) and [consumer recovery](../raw/2026-12-20-web-azure-idempotent-message-consumers.md).

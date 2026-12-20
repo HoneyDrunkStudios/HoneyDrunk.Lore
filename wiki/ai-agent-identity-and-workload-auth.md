@@ -437,3 +437,13 @@ confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../
 Three sources reinforce a review question. Which component can stop the next action if the request falls outside its scope? The keynote places that decision with the service, GitHub checks the workflow before issuing an installation token, and n8n can stop a tool call when a check fails. Test each boundary separately. Only the keynote example addresses cancellation of an existing parent grant.
 
 confidence: 3 sources, last-confirmed 2026-12-19 (shared design principle). [Service grants](../raw/2026-12-19-rss-infoq-agent-identity-authorization.md), [workflow federation](../raw/2026-12-19-rss-github-apps-actions-workload-federation.md) and [tool checks](../raw/2026-12-19-rss-n8n-agent-guardrails.md). See [[github-copilot-and-app-token-changes#When an Actions workflow can use App federation]] and [[mcp-tool-governance-and-app-surfaces#Checking which n8n messages a rule covers]].
+
+## Reconstructing an approval after a denial
+
+The CNCF demonstration uses SPIRE to attest the agent workload. A policy service records an over-limit refusal. A later approval has its own trace, joined by a span link and claim identifier. The demo authenticates the reviewer application while the person’s name comes from a form.
+
+Entities: SPIRE (project), OpenTelemetry (project), reviewer attribution (concept).
+
+Record the verified approver and policy version at decision time. Reconcile denials, approvals and completed transactions after simulated export loss. The demo omitted record-level authorization and Kubernetes audit policy. Its default network plugin silently dropped denied egress. Even recording every trace cannot prevent export loss. See [[opentelemetry-genai-observability-and-ecosystem]].
+
+confidence: 1 source, last-confirmed 2026-12-20 (demonstration). [Source](../raw/2026-12-20-web-cncf-agent-authorization-evidence.md)

@@ -580,3 +580,17 @@ Claude Ship uses separate reviewer and repair agents; merge authority depends-on
 ### Decision and quality notes
 
 First-party documentation snapshot; plan eligibility, policy interactions and billing require current verification. No service enabled, policy installed or reviewer selection changed. This is descriptive research, not a change to HoneyDrunk publishing rules. Source-specific claims remain provisional; related vendor captures and derived queries add no independent support. Open question: Which isolated Claude Ship pilot verifies required-check enforcement, observe mode, review coverage, repair permissions, spend limits and complete shutdown before any adoption? See [[indexes/gaps]].
+
+## Checking which Claude Code sessions run a hook
+
+Anthropic’s guide describes repository hooks and deny rules in a single-repository cloud session. A cloud Project thread reads root instructions but skips those repository settings. A local shell sandbox covers shell children while hooks, file tools and MCP servers run outside it.
+
+Entities: Claude Code (project), Stop hook (concept), merge policy (decision).
+
+A Stop hook uses exit 2 with diagnostics on standard error to request another attempt. Exit 1 can leave the check failed and the session finished. Run an intentionally failing case in each session type and require the acceptance check independently in CI. See [[ai-coding-agent-security]].
+
+confidence: 1 source, last-confirmed 2026-12-20 (vendor guide). [Source](../raw/2026-12-20-web-claude-code-long-running-sessions.md)
+
+Earlier claim · The example says the session may stop after three failed checks.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-20-web-claude-code-long-running-sessions.md) · 2026-12-20T09:05:30-05:00 · The script appends a failure before comparing the count with `> 3`. With a fresh counter it requests three retries and permits stopping on failure four. The condition determines behavior.

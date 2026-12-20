@@ -2170,3 +2170,13 @@ Entities: Martian tycoon prototype (project), Lua building definition (file), vo
 Change one building input at a time, such as a roof setback. Compare the silhouette at play scale and check the moving light across the changed edge. The author describes a prototype without timing data or a cross-build reproducibility test. See [[procedural-world-persistence]].
 
 confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-web-procedural-pixel-art-buildings.md)
+
+## Checking a blink after GLB export
+
+Motion Clerk uses Blender 4.5.3 to inspect exported GLB files. Its team reports 87 named shapes and six paired corrections in two exports. Only the first run fitted a bare mesh. The second used an existing face rig. Both held the smile through a blink, yet both showed lines under the eyelids.
+
+Entities: Rig Desk (project), Blender (project), GLB (file), close-up acceptance (decision).
+
+Reopen the exported file, hold the smile and key both lids through a full blink. Compare mouth movement and inspect the lid seam at shot scale. The vendor’s agent tested engineering builds with different inputs. The scores cannot establish an improvement in fitting or compatibility with other importers.
+
+confidence: 1 source, last-confirmed 2026-12-20 (vendor test). [Source](../raw/2026-12-20-rss-glb-face-rig-export-testing.md)

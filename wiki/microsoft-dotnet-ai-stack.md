@@ -1363,3 +1363,17 @@ Entities: Aspire 17 (project), aspire.config.json (file), source acceptance (dec
 Review the repositories, package feeds and plugins behind the file. Try acceptance, refusal and refresh in disposable apps. Isolate the refresh diff because `aspire update --use-config-source` also performs ordinary project updates. See [[ai-coding-agent-security]].
 
 confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-aspire-configuration-sources.md)
+
+## Migrating copied Aspire skills
+
+Aspire 17 registers `aspire@aspire-skills` for Claude Code and GitHub Copilot. OpenCode uses a catalog URL. Each agent fetches updates independently of the CLI. Project scope is the default. A disabled plugin or a conflicting marketplace can prevent registration.
+
+Entities: Aspire CLI (project), aspire.config.json (file), plugin source (decision).
+
+Compare local edits with the upstream skills before accepting cleanup. Confirm that each selected agent can load its skills at the chosen scope. Review the repository and revision of each custom source in `skillSources` because a plugin can execute code. See [[microsoft-dotnet-ai-stack#Reviewing an Aspire configuration source]].
+
+confidence: 1 source, last-confirmed 2026-12-20 (archived capture). [Source](../raw/2026-12-20-rss-aspire-agent-skills-plugin.md)
+
+Earlier claim · Before 17, `aspire agent init` copied bundled skills into the repository. The [December 18 summary](#reviewing-an-aspire-configuration-source) describes skill delivery through a plugin system in 17.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-20-rss-aspire-agent-skills-plugin.md) · 2026-12-20T09:05:30-05:00 · Microsoft’s detailed 17.0 announcement supersedes the copy workflow and narrows the [general description](../raw/2026-12-18-rss-aspire-configuration-sources.md) for OpenCode, which uses a catalog.

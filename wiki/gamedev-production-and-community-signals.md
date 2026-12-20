@@ -875,3 +875,23 @@ Entities: Infinite Wardle (project), two-pass scoring and clue history (concepts
 Try `EERIE` against `CRANE`. Only the final E gets credit among the three Es, even though the earlier copies are visited first. Pair that regression with a true double and a guess of five identical letters. Derive stricter mode checks from the saved clues and count each completed round once across reloads.
 
 confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-rss-gamedev-word-scoring-regression-tests.md)
+
+## Rebuilding a family of sound effects
+
+The SFXForge walkthrough uses one base sound per event family, small seeded changes to pitch and timing, and a JSON manifest for the WAV files with category, name, seed and variation index. The engine chooses a clip separately at playback.
+
+Entities: SFXForge (project), JSON manifest (file), seeded synthesis (concept).
+
+Keep the preset and renderer version alongside the seed. Compare a second render with the first, then play repeated events under music at game volume. A repeatable export can still produce distracting repeats. The suggested eight variants are a starting point.
+
+confidence: 1 source, last-confirmed 2026-12-20 (tool walkthrough). [Source](../raw/2026-12-20-rss-game-sfx-seeded-variations.md)
+
+## Checking a balance bot before tuning a level
+
+The Dofarming simulation uses a bot to model novice play. Changing placement to follow the tutorial raised one reported clear rate from 14.5% to 45% with the game rules held fixed. A separate estimate of time stuck changed direction with more seeds. Only players who got stuck contributed to that estimate.
+
+Entities: Dofarming (project), paired simulation (concept), difficulty adjustment (decision).
+
+Inspect a saved loadout and the first few moves. Compare the same seeds across builds and report how many runs entered the subgroup, alongside the uncertainty. Validate the bot against observed play before changing difficulty. The source provides one developer’s account without the underlying runs.
+
+confidence: 1 source, last-confirmed 2026-12-20 (self-reported simulation). [Source](../raw/2026-12-20-rss-unity-balance-bot-simulation-bias.md)

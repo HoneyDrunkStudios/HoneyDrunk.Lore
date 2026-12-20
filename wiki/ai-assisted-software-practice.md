@@ -1671,3 +1671,19 @@ confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../
 Earlier claim · A section heading states that human review made no difference for agent pull requests.
 
 > superseded-by: [Detailed evidence](../raw/2026-12-19-web-agent-pull-requests-after-merge.md) · 2026-12-19T09:07:20-05:00 · The same study’s within-repository estimate was −0.9 percentage points with a 95% interval from −3.8 to +2.1. The measured interval takes precedence over the categorical heading. The observational comparison leaves both benefit and harm possible.
+
+## Comparing dependency failures with later reverts
+
+Snyk reports dependency check failures on 2.7% of pull requests with an AI-signed commit and 1.7% of the rest. It reports equal 30-day revert rates across those groups. Snyk uses isolated environments and independent checks, then sends Forge pull requests to people for review. The team says review capacity became a constraint.
+
+Entities: Forge (project), dependency check (concept), review capacity (concept).
+
+Keep the first check result, waiting time and subsequent reverts as separate measures. A signature is a proxy for involvement. The vendor comparison cannot show how many defects a check prevented. The [28-day study](#separating-post-merge-rework-from-confirmed-defects) includes follow-up fixes, so its rates should stay separate.
+
+confidence: 1 source, last-confirmed 2026-12-20 (vendor retrospective). [Source](../raw/2026-12-20-web-snyk-agent-development-workflow.md)
+
+### Who verifies a generated change
+
+Three accounts support checking a change independently of its author. Meesho follows findings into callers, Anthropic describes a separate review session and Snyk reports dependency checks. Keep the verification evidence with the change. The accounts do not measure a common reduction in escaped defects.
+
+confidence: 3 sources, last-confirmed 2026-12-20 (shared practice). [Meesho](../raw/2026-12-18-rss-openai-meesho-pull-request-review.md), [Claude Code](../raw/2026-12-20-web-claude-code-long-running-sessions.md) and [Snyk](../raw/2026-12-20-web-snyk-agent-development-workflow.md).

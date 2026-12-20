@@ -3352,3 +3352,13 @@ GitHub’s December 14 notice supersedes the npm-only scope by extending the Ent
 Entities: GitHub package firewall and PyPI (projects), registry routing (concept).
 
 Enforcement depends on the actual download path. The notice gives no evidence of NuGet coverage or of local enforcement.
+
+## Recovering work from a Cline sandbox
+
+Docker’s Apple silicon walkthrough uses Cline CLI in a Shell sandbox. In clone mode the agent edits a private checkout while the original project remains readable, including ignored files. Auto-approval affects tool prompts. Network policy and available credentials determine what can leave the guest.
+
+Entities: Docker Sandboxes (project), Cline CLI (project), checkout mode (decision).
+
+Fetch while the sandbox runs. Inspect the diff and assertions, then save the reviewed commit on a named host branch before removal. Stopping preserved the clone in the walkthrough. Removal discards private work. The walkthrough leaves Windows behavior unverified.
+
+confidence: 1 source, last-confirmed 2026-12-20 (macOS walkthrough). [Source](../raw/2026-12-20-rss-docker-cline-sandbox-isolation.md)

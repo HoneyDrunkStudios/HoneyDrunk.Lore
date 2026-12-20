@@ -2,6 +2,10 @@
 
 Auto-maintained by the Ingest and Compile operations. Every file added to `raw/` gets an entry here once it has been ingested.
 
+## Compile coverage: 2026-12-20
+
+Compiled 15 captures into 13 existing articles. All 1,862 raw documents have a dated entry. The 13 query outputs repeat evidence already cited in the wiki.
+
 ## Compile coverage: 2026-12-19
 
 Ingested 15 captures into 14 existing articles. Each of the 1,847 raw documents has one dated entry. All 13 query outputs repeat indexed evidence.
@@ -2373,3 +2377,21 @@ Per-source authority is not tracked here; it is judged at contradiction-resoluti
 - [SDK local container runtime selection prefers platform-native tools](../../raw/2026-12-19-web-dotnet-sdk-local-container-runtime.md) - Locating an image after a local SDK publish in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-19
 - [VSTest removes dependency on Newtonsoft.Json](../../raw/2026-12-19-web-dotnet-vstest-newtonsoft-json.md) - Diagnosing missing JSON assemblies in VSTest in [[dotnet-dependency-security-and-nuget]]. - ingested 2026-12-19
 - [Pixel art for an incompetent artist](../../raw/2026-12-19-web-procedural-pixel-art-buildings.md) - Keeping pixel buildings editable through geometry in [[technical-art-community-and-talent-signals]]. - ingested 2026-12-19
+
+## 2026-12-20
+
+- [Aspire skills are now an agent plugin](../../raw/2026-12-20-rss-aspire-agent-skills-plugin.md) - Migrating copied Aspire skills in [[microsoft-dotnet-ai-stack]]. - ingested 2026-12-20
+- [Hosted agents on your own AKS cluster, in public preview](../../raw/2026-12-20-rss-azure-foundry-hosted-agents-on-aks.md) - Sizing Foundry sessions on a connected AKS cluster in [[azure-agent-automation-and-identity]]. - ingested 2026-12-20
+- [How to Use Docker Sandboxes with Cline](../../raw/2026-12-20-rss-docker-cline-sandbox-isolation.md) - Recovering work from a Cline sandbox in [[ai-coding-agent-security]]. - ingested 2026-12-20
+- [A Practical Workflow for Game SFX & UI Sound Packs: Procedural Synthesis, Seeded Variations, Batch WAV Export](../../raw/2026-12-20-rss-game-sfx-seeded-variations.md) - Rebuilding a family of sound effects in [[gamedev-production-and-community-signals]]. - ingested 2026-12-20
+- [We Had GPT-6.3 Astra Test Our Auto Face Rig. It Gave Us 3.5 Stars.](../../raw/2026-12-20-rss-glb-face-rig-export-testing.md) - Checking a blink after GLB export in [[technical-art-community-and-talent-signals]]. - ingested 2026-12-20
+- [Building 15-Bone Rigged & Animated Low-Poly RPG Characters for Godot 4 & Unity 6 URP (Free MIT Starter Included)](../../raw/2026-12-20-rss-godot-unity-rig-basis-conversion.md) - Checking handedness on an animated rig in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-20
+- [My balance bots fooled me four times](../../raw/2026-12-20-rss-unity-balance-bot-simulation-bias.md) - Checking a balance bot before tuning a level in [[gamedev-production-and-community-signals]]. - ingested 2026-12-20
+- [OpenID Connect max_age validates auth_time](../../raw/2026-12-20-web-aspnet-oidc-authentication-freshness.md) - Validating sign-in age in ASP.NET Core 11 in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-20
+- [Idempotent Consumer pattern](../../raw/2026-12-20-web-azure-idempotent-message-consumers.md) - Handling a conflict after message redelivery in [[distributed-systems-patterns]]. - ingested 2026-12-20
+- [Rethinking Claude Code best practices](../../raw/2026-12-20-web-claude-code-long-running-sessions.md) - Checking which Claude Code sessions run a hook in [[claude-platform-2026]]. - ingested 2026-12-20
+- [The platform must account for what its agents do](../../raw/2026-12-20-web-cncf-agent-authorization-evidence.md) - Reconstructing an approval after a denial in [[ai-agent-identity-and-workload-auth]]. - ingested 2026-12-20
+- [CoreCLR replaces Mono runtime for .NET mobile apps](../../raw/2026-12-20-web-dotnet-mobile-coreclr-migration.md) - Finding initialization assumptions after a mobile upgrade in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-20
+- [Building the Agent Host Protocol for sessions that continue across devices](../../raw/2026-12-20-web-github-agent-host-protocol.md) - Reconciling an agent session across devices in [[ai-agent-harnesses]]. - ingested 2026-12-20
+- [A Framework for Anonymizing Unstructured Data](../../raw/2026-12-20-web-meta-anonymizing-unstructured-data.md) - Measuring residual identification risk in text in [[ai-policy-and-governance-2026]]. - ingested 2026-12-20
+- [What Building the Snyk Software Factory Taught Us](../../raw/2026-12-20-web-snyk-agent-development-workflow.md) - Comparing dependency failures with later reverts in [[ai-assisted-software-practice]]. - ingested 2026-12-20
