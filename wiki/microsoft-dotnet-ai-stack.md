@@ -1377,3 +1377,13 @@ confidence: 1 source, last-confirmed 2026-12-20 (archived capture). [Source](../
 Earlier claim · Before 17, `aspire agent init` copied bundled skills into the repository. The [December 18 summary](#reviewing-an-aspire-configuration-source) describes skill delivery through a plugin system in 17.
 
 > superseded-by: [Detailed evidence](../raw/2026-12-20-rss-aspire-agent-skills-plugin.md) · 2026-12-20T09:05:30-05:00 · Microsoft’s detailed 17.0 announcement supersedes the copy workflow and narrows the [general description](../raw/2026-12-18-rss-aspire-configuration-sources.md) for OpenCode, which uses a catalog.
+
+## Checking approval before a tool runs in .NET 11
+
+Microsoft describes stable approval support in .NET 11. A wrapped function uses `ApprovalRequiredAIFunction` to return a `ToolApprovalRequestContent` before execution. The caller responds through `CreateResponse`. The application configures `ApprovalMode` separately on `HostedMcpServerTool`. An approval request can indicate whether human confirmation is required. The release moves Semantic Kernel vector connectors to `CommunityToolkit.VectorData.*` and removes experimental tool reduction. Check the replacement package and namespace for each provider.
+
+Entities: Microsoft.Extensions.AI (library), hosted MCP (concept), tool authorization (decision).
+
+Test a denial on each path and observe the downstream effect. Keep server authorization independent of UI confirmation. The release also marks routing and failover as experimental. Ordered failover stops once output starts, and an invalid evaluation score fails the metric. Check those failure cases separately.
+
+confidence: 1 source, last-confirmed 2026-12-23 (Microsoft release overview). [Source](../raw/2026-12-23-rss-dotnet-11-ai-tool-approvals.md)

@@ -895,3 +895,17 @@ Entities: Dofarming (project), paired simulation (concept), difficulty adjustmen
 Inspect a saved loadout and the first few moves. Compare the same seeds across builds and report how many runs entered the subgroup, alongside the uncertainty. Validate the bot against observed play before changing difficulty. The source provides one developer’s account without the underlying runs.
 
 confidence: 1 source, last-confirmed 2026-12-20 (self-reported simulation). [Source](../raw/2026-12-20-rss-unity-balance-bot-simulation-bias.md)
+
+## Separating a warm phone slowdown from a frame spike
+
+The proposed test uses an unplugged phone at fixed brightness in the same demanding scene. Record frame time, memory and temperature at minutes 1, 10, 20 and 30. At 60 FPS the interval is about 16.7 ms. Report the share of frames within budget and the worst spike outside loading alongside the change from minute 1 to 30.
+
+Entities: frame pacing (concept), thermal status (concept), performance budget (decision).
+
+Record the actual refresh cap, build, device and OS. Check the OS thermal state and profiler trace before attributing a slowdown to throttling. Battery temperature alone cannot identify the cause. Set limits for the target game before comparing builds.
+
+confidence: 1 source, last-confirmed 2026-12-23 (QA vendor procedure with illustrative thresholds). [Source](../raw/2026-12-23-rss-game-frame-time-thermal-testing.md)
+
+Earlier claim · The procedure attributes rising frame time in an unchanged scene to throttling.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-23-rss-game-frame-time-thermal-testing.md) · 2026-12-23T09:05:05-05:00 · The procedure also asks for thermal status, memory and profiler traces. The timing trend alone cannot distinguish heat from growing memory pressure or other work. Keep throttling as a hypothesis until those measurements agree.

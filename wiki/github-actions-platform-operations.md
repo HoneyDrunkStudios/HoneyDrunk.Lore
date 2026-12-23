@@ -1699,3 +1699,13 @@ GitHub gives two durations for each incident. All times below are UTC and both c
 | 25, 15:55 · Database proxy overload | 57 | 53 |
 
 > superseded-by: [Customer impact summaries](../raw/2026-12-18-rss-github-november-availability-incidents.md) · 2026-12-18T09:04:02-05:00 · For customer experience, the explicitly labeled impact estimates supersede the heading durations. Both come from the same report, which leaves the discrepancy unexplained. Neither series supports precise downtime calculations. confidence: 1 source, last-confirmed 2026-12-18 (scope judgment only).
+
+## Distinguishing a completed SARIF upload from a successful analysis
+
+GitHub.com’s public preview uses the `completed` action of `code_scanning_analysis` for both success and failure. A success supplies an API URL for the upload’s analyses. A failure supplies sanitized errors. Uploads from Actions also carry run details.
+
+Entities: GitHub code scanning (project), SARIF (concept), completion webhook (concept).
+
+Correlate the upload with its originating run when available. Check the processing outcome before retrieving alerts. A failure with no alerts leaves coverage unknown. Test a failed upload as well as a successful upload with zero findings.
+
+confidence: 1 source, last-confirmed 2026-12-23 (GitHub changelog). [Source](../raw/2026-12-23-rss-github-sarif-completion-webhook.md)

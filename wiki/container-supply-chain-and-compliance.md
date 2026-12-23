@@ -371,3 +371,13 @@ Container performance depends-on backend, host filesystem placement and workload
 ### Decision and quality notes
 
 First-party performance report; hardware-specific figures stay provisional. No backend changed. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which pinned host/backend fixture compares equivalent source placement, cold/warm I/O, memory reclamation, integration tests and denied host access? See [[indexes/gaps]].
+
+## Checking the Python packages in a running deployment
+
+In the Linux Python preview, Secure Build uses the latest deployment’s package inventory to report critical advisories. Affected packages and advisory counts measure different things. One package can account for several findings. The CLI can return a cached report, and its table shows at most 20 findings.
+
+Entities: Azure App Service (project), GitHub Advisory Database (project), requirements.txt (file).
+
+Match deployment ID and scan time before acting. After an advisory or a redeploy, request a fresh scan and inspect the full JSON. Keep broader severity checks in CI. If the report lists no fix, verify the advisory before choosing mitigation or replacement.
+
+confidence: 1 source, last-confirmed 2026-12-23 (Microsoft preview notice). [Source](../raw/2026-12-23-rss-azure-app-service-secure-build-python.md)

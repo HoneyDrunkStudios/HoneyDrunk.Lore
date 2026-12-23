@@ -1687,3 +1687,19 @@ confidence: 1 source, last-confirmed 2026-12-20 (vendor retrospective). [Source]
 Three accounts support checking a change independently of its author. Meesho follows findings into callers, Anthropic describes a separate review session and Snyk reports dependency checks. Keep the verification evidence with the change. The accounts do not measure a common reduction in escaped defects.
 
 confidence: 3 sources, last-confirmed 2026-12-20 (shared practice). [Meesho](../raw/2026-12-18-rss-openai-meesho-pull-request-review.md), [Claude Code](../raw/2026-12-20-web-claude-code-long-running-sessions.md) and [Snyk](../raw/2026-12-20-web-snyk-agent-development-workflow.md).
+
+## Making an acceptance test catch the wrong fix
+
+The guide uses a strict discount threshold to show how generated code and tests can agree on the wrong boundary. Supply examples at and above the cutoff, then reproduce the failure before changing the code. A property such as a nonnegative total also admits a function that always returns zero. Pair it with an independently computed undiscounted total.
+
+Entities: acceptance test (concept), property-based testing (concept), expected outcome (decision).
+
+For a purchase, check both the confirmation and persisted history with isolated seed data. Deliberately break one outcome to verify the test detects it. Run the protected checks in CI because an editor hook only covers the tools it intercepts.
+
+confidence: 1 source, last-confirmed 2026-12-23 (practitioner guidance). [Source](../raw/2026-12-23-web-addy-osmani-testing-coding-agents.md)
+
+### Independent checks for generated changes
+
+The [earlier review evidence](#who-verifies-a-generated-change) now has a fourth source. Review a caller, a dependency or an expected result independently of the implementation. A boundary case chosen in advance gives the reviewer a way to detect a mistaken interpretation shared by the code and its tests.
+
+confidence: 4 sources, last-confirmed 2026-12-23 (shared practice, no common effect size). [Meesho](../raw/2026-12-18-rss-openai-meesho-pull-request-review.md), [Claude Code](../raw/2026-12-20-web-claude-code-long-running-sessions.md), [Snyk](../raw/2026-12-20-web-snyk-agent-development-workflow.md) and [testing guide](../raw/2026-12-23-web-addy-osmani-testing-coding-agents.md).

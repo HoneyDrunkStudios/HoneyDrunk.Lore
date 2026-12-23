@@ -2482,3 +2482,13 @@ confidence: 1 source, last-confirmed 2026-12-20 (public preview). [Source](../ra
 Earlier claim · The [September roundup](../raw/2026-09-13-rss-microsoft-foundry-what-s-new-in-microsoft-foundry-july-and-august-2026.md) described managed hosting for Foundry Hosted Agents.
 
 > superseded-by: [Detailed evidence](../raw/2026-12-20-rss-azure-foundry-hosted-agents-on-aks.md) · 2026-12-20T09:05:30-05:00 · The December announcement expands the hosting options to include connected AKS in preview. The earlier general availability statement still applies to managed hosting.
+
+## Blocking preview requests at the Foundry project endpoint
+
+The project gateway uses `DISABLE_PREVIEW_FEATURES=true` set directly on the parent AIServices account. Inherited and project tags do not enable enforcement. The older `AZML_DISABLE_PREVIEW_FEATURE` hides portal controls only. With enforcement on, an `api-version` containing `preview` or a `Foundry-Features` assignment with a value ending in `Preview` triggers HTTP 403 with `PreviewFeaturesDisabled`, even for a generally available operation.
+
+Entities: Microsoft Foundry (project), preview enforcement (decision), request classification (concept).
+
+On a test resource compare the actual SDK headers for a blocked call with a normal request to the same operation. Check management APIs, Azure OpenAI, Speech, Language and external search endpoints separately. The project gateway does not cover them.
+
+confidence: 1 source, last-confirmed 2026-12-23 (Microsoft scope and rollout guidance). [Source](../raw/2026-12-23-rss-azure-foundry-block-preview-api-calls.md)

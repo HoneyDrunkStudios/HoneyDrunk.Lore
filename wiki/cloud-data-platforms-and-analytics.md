@@ -437,3 +437,13 @@ Safe resharding depends-on authoritative routing and write handoff; cross-shard 
 ### Decision and quality notes
 
 Vendor argument using an illustrative marketplace, consistent with the existing Neki colocation caveat. No schema design, sharding decision, provider comparison or migration was executed; no universal need to shard early inferred. Source-specific claims remain provisional; repeated reports, recaptures and derived queries add no independent support. Open question: Which workload and recovery evidence justify sharding, and which stale-router, GSI, hot-tenant, outbox-duplicate, partial-DDL and failover tests verify the selected boundary? See [[indexes/gaps]].
+
+## Testing one detection rule across live events and replay
+
+InfoQ reports that Pinterest’s Guardian V2 uses a shared GSQL interface with separate execution paths. StarRocks serves investigations. FlinkSQL evaluates live streams and replays up to 30 days of Iceberg history. Splitting enriched events by family reduces the fields downstream jobs must handle. The reported drop from roughly 20,000 to 1,000 columns concerns indexed data.
+
+Entities: Guardian V2 (project), StarRocks (project), Apache Flink (project), Apache Iceberg (project).
+
+Compare matching event IDs across engines on the same time window, including late events and schema changes. Isolate replay outputs before comparing actions. The reported subsecond results cover selected discovery queries and give no general latency guarantee.
+
+confidence: 1 source, last-confirmed 2026-12-23 (secondary account of one deployment). [Source](../raw/2026-12-23-rss-infoq-pinterest-guardian-event-processing.md)

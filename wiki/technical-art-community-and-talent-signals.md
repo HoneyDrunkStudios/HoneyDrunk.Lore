@@ -2180,3 +2180,13 @@ Entities: Rig Desk (project), Blender (project), GLB (file), close-up acceptance
 Reopen the exported file, hold the smile and key both lids through a full blink. Compare mouth movement and inspect the lid seam at shot scale. The vendor’s agent tested engineering builds with different inputs. The scores cannot establish an improvement in fitting or compatibility with other importers.
 
 confidence: 1 source, last-confirmed 2026-12-20 (vendor test). [Source](../raw/2026-12-20-rss-glb-face-rig-export-testing.md)
+
+## Controlling a character outline without changing the sculpt
+
+The artist uses a linear texture for each UV map and a shared multiplier to vary the distance of a duplicate surface along its normals. The graph flips the duplicate’s faces, assigns the outline material and joins it to the original. The artist reports that including the outline in cloth simulation caused unwanted self-collisions. The artist posed the garment manually.
+
+Entities: Blender (project), Geometry Nodes (concept), outline width (decision).
+
+Try a separate collision mesh and inspect tight folds in motion at gameplay scale. The interview describes a posed still. It leaves cloth simulation and runtime cost open.
+
+confidence: 1 source, last-confirmed 2026-12-23 (artist interview). [Source](../raw/2026-12-23-rss-blender-procedural-character-outlines.md)

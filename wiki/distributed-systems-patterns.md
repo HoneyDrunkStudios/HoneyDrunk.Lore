@@ -951,3 +951,23 @@ confidence: 1 source, last-confirmed 2026-12-20 (archived capture). [Source](../
 Three Microsoft guides agree that consumers must tolerate repeated delivery. When duplicate detection is enabled, Service Bus filters repeated sends for a limited time. A worker can still commit and lose its acknowledgment. Replay that failure and check the resulting business state, even when broker filtering is enabled.
 
 confidence: 3 sources, last-confirmed 2026-12-20 (shared guidance from one publisher). [Queue buffering](../raw/2026-12-15-web-azure-queue-based-load-leveling.md), [outbox replay](../raw/2026-12-03-web-implement-the-transactional-outbox-pattern-by-using-azure-cosmos-db.md) and [consumer recovery](../raw/2026-12-20-web-azure-idempotent-message-consumers.md).
+
+## Recovering an expired step without repeating its effect
+
+The scheduler records progress, a deadline and a total retry budget. The agent uses a stable operation ID across attempts. The supervisor requests recovery by conditionally claiming the expired attempt. In the Azure example, the attempt ID changes on retry and guards state updates. An expired worker can still finish an external write.
+
+Entities: Scheduler Agent Supervisor (concept), Durable Functions (project), recovery ownership (decision).
+
+Test a late response and two supervisors racing for the same step. Make the destination deduplicate the operation or reject stale attempts. Record partial and failed compensation separately so an operator can find unfinished work. The example specifies handling below and above the retry threshold but omits equality.
+
+confidence: 1 source, last-confirmed 2026-12-23 (Microsoft architecture pattern). [Source](../raw/2026-12-23-web-azure-scheduler-agent-supervisor.md)
+
+Earlier claim · The example attributes deduplication of orchestration events to duplicate detection on requests.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-23-web-azure-scheduler-agent-supervisor.md) · 2026-12-23T09:05:05-05:00 · The [consumer guide](../raw/2026-12-20-web-azure-idempotent-message-consumers.md) specifies the narrower guarantee. Service Bus filters repeated sends with the same message ID within a time window. That does not establish that a response handler delivers an event only once. Check event identity and business state on replay.
+
+### When a worker outlives its lease
+
+The [consumer and outbox evidence](#when-a-replay-can-repeat-a-write) also applies when a slow worker overlaps its replacement. Reproduce that ordering and inspect the destination for a second effect even if only one attempt can update the workflow record.
+
+confidence: 4 sources, last-confirmed 2026-12-23 (three Microsoft guides and one practitioner example). [Outbox](../raw/2026-12-03-web-implement-the-transactional-outbox-pattern-by-using-azure-cosmos-db.md), [consumer](../raw/2026-12-20-web-azure-idempotent-message-consumers.md), [supervisor](../raw/2026-12-23-web-azure-scheduler-agent-supervisor.md) and [queue model](../raw/2026-12-23-web-addy-osmani-testing-coding-agents.md).

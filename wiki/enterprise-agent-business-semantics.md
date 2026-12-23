@@ -248,3 +248,19 @@ Trusted data depends-on owned contracts and runtime quality evidence; access dep
 ### Decision and quality notes
 
 Practitioner/standard-participant article, not an adopted HoneyDrunk standard. Adoption forecasts and broad statements about how all agents behave are not established facts. SQL/YAML examples are not tested recipes; synthetic contacts and infrastructure identifiers omitted. Source-specific claims remain provisional; related/derived reports add no independent confirmation. Open question: Which owner-reviewed contract and independent runtime tests verify semantics, compatibility, freshness and purpose/time-bound access without treating AI guidance as enforcement? See [[indexes/gaps]].
+
+## Learning from queries that needed a retry
+
+GitHub’s Qubot uses a nightly library of successful human queries. It groups equivalent shapes, caps contributions by user and schema, and caches descriptions by engine, fingerprint, prompt version and model. A weekly review looks for recurring retries, checks the current repository and proposes a focused correction. This exposed a stale table path even though users eventually got answers.
+
+Entities: Qubot (project), query fingerprint (concept), catalog correction (decision).
+
+Treat a popular join as a candidate for review. GitHub reports an accuracy gain of about 20 percentage points on hard questions with the library enabled in its offline comparison. That result does not measure the weekly corrections. Evaluate them separately on held-out questions and first-attempt failures.
+
+confidence: 1 source, last-confirmed 2026-12-23 (GitHub internal experiment). [Source](../raw/2026-12-23-rss-github-qubot-learning-loops.md)
+
+### When a frequent query becomes a reference
+
+Qubot ranks examples by reuse. Thoughtworks separates discovered terms from approved definitions. The [[agent-evaluation-and-benchmarks#Grading an analytics answer that returned rows|incident.io evaluation]] shows why a query can execute successfully and answer a different question. Before promoting a query to a reference example, check its metric definition and compare its results with a reviewed answer.
+
+confidence: 3 sources, last-confirmed 2026-12-23 (practice synthesis). [GitHub](../raw/2026-12-23-rss-github-qubot-learning-loops.md), [Thoughtworks](../raw/2026-08-22-rss-thoughtworks-insights-agents-on-databricks-the-platform-is-ready-your-.md) and [incident.io](../raw/2026-12-23-web-incident-io-agent-evaluation-verdicts.md).

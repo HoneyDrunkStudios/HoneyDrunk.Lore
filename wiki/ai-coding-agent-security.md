@@ -3362,3 +3362,23 @@ Entities: Docker Sandboxes (project), Cline CLI (project), checkout mode (decisi
 Fetch while the sandbox runs. Inspect the diff and assertions, then save the reviewed commit on a named host branch before removal. Stopping preserved the clone in the walkthrough. Removal discards private work. The walkthrough leaves Windows behavior unverified.
 
 confidence: 1 source, last-confirmed 2026-12-20 (macOS walkthrough). [Source](../raw/2026-12-20-rss-docker-cline-sandbox-isolation.md)
+
+## What a Claude Code sandbox can still change
+
+Docker’s Claude Code kit uses a microVM for the shell, file tools, hooks and local MCP servers. Its private Docker daemon isolates container operations. The default project mount still lets the agent change host files. Clone mode redirects edits to a separate checkout. Background sessions sharing that checkout can still overwrite each other.
+
+Entities: Docker Sandboxes (project), Claude Code (project), checkout mode (decision).
+
+Use separate worktrees for concurrent edits. Check readable paths, brokered credentials and outbound requests independently. A private checkout alone gives no assurance about readable secrets. Compare [[claude-platform-2026#Checking which Claude Code sessions run a hook]] and [[ai-coding-agent-security#Recovering work from a Cline sandbox]].
+
+confidence: 1 source, last-confirmed 2026-12-23 (Docker product guide). [Source](../raw/2026-12-23-rss-docker-claude-code-sandbox-controls.md)
+
+Earlier claim · The comparison table labels a microVM safe for unattended use.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-23-rss-docker-claude-code-sandbox-controls.md) · 2026-12-23T09:05:05-05:00 · The same guide’s default mount permits writes to host project files. Its configuration details supersede the blanket assurance. Safety depends on what the session can read, change and send.
+
+### Checking the project mount separately
+
+Three Docker walkthroughs distinguish the guest environment from the files shared with it. Test an allowed write and a denied read with synthetic files in each checkout mode. The guides share a publisher and give no local Windows result.
+
+confidence: 3 sources, last-confirmed 2026-12-23 (correlated vendor guidance). [Zed](../raw/2026-12-07-rss-how-to-use-docker-sandboxes-with-zed-and-claude-code.md), [Cline](../raw/2026-12-20-rss-docker-cline-sandbox-isolation.md) and [Claude Code](../raw/2026-12-23-rss-docker-claude-code-sandbox-controls.md).

@@ -2080,3 +2080,13 @@ Entities: Harbor and Gemini evaluation service (projects), Agent Trajectory Inte
 Only the skill supplied the policy rules. To isolate the value of skill packaging, add a third condition with identical rules supplied directly. Keep the same inputs and grader. First verify that doing nothing fails and the reference solution passes.
 
 **Stronger support for testing skills across models.** GitHub proposes repeated comparisons, Google measures policy access and Hugging Face reports a smaller model mistaking documentation for an executable tool. Together they support tracking task success and skill use per model. The direction of the effect remains task-specific. confidence: 3 sources, last-confirmed 2026-12-17. [GitHub](../raw/2026-12-17-rss-github-copilot-skill-evals.md) · [Google](../raw/2026-12-17-rss-google-harbor-sandbox-agent-evals.md) · [Hugging Face](../raw/2026-06-19-web-huggingface-co-is-it-agentic-enough-benchmarking-open-models-on-your-own-tooling.md)
+
+## Grading an analytics answer that returned rows
+
+In incident.io’s sample, 202 of the 214 trials that failed against a known answer still returned rows. Its live grader uses session behavior without seeing the final answer. Offline tests compare results with a rerun reference query for clear questions, use a human-calibrated rubric for ambiguous ones and check for abstention when evidence is missing.
+
+Entities: incident.io data brain (project), reference query (concept), answerability (decision).
+
+Pair a proposed guidance fix with a failing case and compare repeated trials on the same cases and model. Inspect the reference definition when a schema changes. The full sweep changed both case mix and some reference answers, so its reported gain cannot isolate the effect of guidance.
+
+confidence: 1 source, last-confirmed 2026-12-23 (internal evaluation retrospective). [Source](../raw/2026-12-23-web-incident-io-agent-evaluation-verdicts.md)

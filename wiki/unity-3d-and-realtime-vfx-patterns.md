@@ -2741,3 +2741,17 @@ Entities: Godot (project), Unity (project), bind pose (concept), coordinate conv
 Freeze an asymmetric attack in both engines and compare the weapon hand and planted foot from both sides. If idle matches but the swing crosses the torso, check the rotation keys. If faces disappear from outside, inspect winding. The author’s example covers one exporter convention.
 
 confidence: 1 source, last-confirmed 2026-12-20 (self-reported exporter example). [Source](../raw/2026-12-20-rss-godot-unity-rig-basis-conversion.md)
+
+## Preserving sprite references when an atlas changes
+
+For unrotated, top-origin frames, the importer uses the source PNG height to compute `y = height - top - frameHeight`. The resized texture can have a different height. A normalized top-origin pivot needs custom alignment and `1 - pivotY`. The importer uses `ISpriteEditorDataProvider` and reuses the sprite ID for each unchanged name and updates the name-to-ID table with the rectangles.
+
+Entities: Unity (project), sprite identity (concept), texture .meta (file).
+
+Reimport a reordered atlas with an inserted frame in a copy of the project. Inspect the saved metadata, a scene and a clip. Reject ambiguous names and flag rotated frames. The reported 58 tests cover standalone logic and leave Editor persistence unverified.
+
+confidence: 1 source, last-confirmed 2026-12-23 (importer author with a related product). [Source](../raw/2026-12-23-rss-unity-sprite-sheet-json-import.md)
+
+Earlier claim · The introductory example generates a fresh ID for every frame. A later test expects X = 0 for a frame starting at X = 64.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-23-rss-unity-sprite-sheet-json-import.md) · 2026-12-23T09:05:05-05:00 · For reimports, the detailed name-matching algorithm supersedes the introductory loop. Only new names need new IDs. The stated conversion preserves X and flips only Y, so the test assertion contradicts the formula. For the given unrotated frame the formula yields (64, 48). The implementation was not run.

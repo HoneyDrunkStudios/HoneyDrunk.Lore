@@ -2,6 +2,10 @@
 
 Auto-maintained by the Ingest and Compile operations. Every file added to `raw/` gets an entry here once it has been ingested.
 
+## Compile coverage: 2026-12-23
+
+Added 15 captures to 15 existing articles. All 1,877 raw documents have dated entries. The 13 query outputs supplied no new evidence.
+
 ## Compile coverage: 2026-12-20
 
 Compiled 15 captures into 13 existing articles. All 1,862 raw documents have a dated entry. The 13 query outputs repeat evidence already cited in the wiki.
@@ -2395,3 +2399,21 @@ Per-source authority is not tracked here; it is judged at contradiction-resoluti
 - [Building the Agent Host Protocol for sessions that continue across devices](../../raw/2026-12-20-web-github-agent-host-protocol.md) - Reconciling an agent session across devices in [[ai-agent-harnesses]]. - ingested 2026-12-20
 - [A Framework for Anonymizing Unstructured Data](../../raw/2026-12-20-web-meta-anonymizing-unstructured-data.md) - Measuring residual identification risk in text in [[ai-policy-and-governance-2026]]. - ingested 2026-12-20
 - [What Building the Snyk Software Factory Taught Us](../../raw/2026-12-20-web-snyk-agent-development-workflow.md) - Comparing dependency failures with later reverts in [[ai-assisted-software-practice]]. - ingested 2026-12-20
+
+## 2026-12-23
+
+- [Find vulnerable Python packages in your app with Secure Build](../../raw/2026-12-23-rss-azure-app-service-secure-build-python.md) - Checking the Python packages in a running deployment in [[container-supply-chain-and-compliance]]. - ingested 2026-12-23
+- [Disable Preview Features on the Foundry Project API](../../raw/2026-12-23-rss-azure-foundry-block-preview-api-calls.md) - Blocking preview requests at the Foundry project endpoint in [[azure-agent-automation-and-identity]]. - ingested 2026-12-23
+- [Creating Stylized 3D Fan Art Of Mystique In Blender](../../raw/2026-12-23-rss-blender-procedural-character-outlines.md) - Controlling a character outline without changing the sculpt in [[technical-art-community-and-talent-signals]]. - ingested 2026-12-23
+- [How to Sandbox Claude Code: Run It Unattended, Safely](../../raw/2026-12-23-rss-docker-claude-code-sandbox-controls.md) - What a Claude Code sandbox can still change in [[ai-coding-agent-security]]. - ingested 2026-12-23
+- [What’s new for AI in .NET 11](../../raw/2026-12-23-rss-dotnet-11-ai-tool-approvals.md) - Checking approval before a tool runs in .NET 11 in [[microsoft-dotnet-ai-stack]]. - ingested 2026-12-23
+- [QR scanning, photo effects, and live filters in CameraView v9](../../raw/2026-12-23-rss-dotnet-maui-cameraview-frame-analysis.md) - Discarding camera results after a preview restarts in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-23
+- [Game Performance Testing: FPS, Frame Time and Heat](../../raw/2026-12-23-rss-game-frame-time-thermal-testing.md) - Separating a warm phone slowdown from a frame spike in [[gamedev-production-and-community-signals]]. - ingested 2026-12-23
+- [What if your data analytics agent can learn in between requests?](../../raw/2026-12-23-rss-github-qubot-learning-loops.md) - Learning from queries that needed a retry in [[enterprise-agent-business-semantics]]. - ingested 2026-12-23
+- [Code scanning webhook for completed SARIF uploads](../../raw/2026-12-23-rss-github-sarif-completion-webhook.md) - Distinguishing a completed SARIF upload from a successful analysis in [[github-actions-platform-operations]]. - ingested 2026-12-23
+- [AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apache OFBiz](../../raw/2026-12-23-rss-infoq-legacy-system-boundary-discovery.md) - Checking who writes a shared record before extraction in [[legacy-modernization-and-ai-ready-systems]]. - ingested 2026-12-23
+- [Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns](../../raw/2026-12-23-rss-infoq-pinterest-guardian-event-processing.md) - Testing one detection rule across live events and replay in [[cloud-data-platforms-and-analytics]]. - ingested 2026-12-23
+- [Slicing a Unity 2D sprite sheet from JSON with ISpriteEditorDataProvider](../../raw/2026-12-23-rss-unity-sprite-sheet-json-import.md) - Preserving sprite references when an atlas changes in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-23
+- [Testing for coding agents](../../raw/2026-12-23-web-addy-osmani-testing-coding-agents.md) - Making an acceptance test catch the wrong fix in [[ai-assisted-software-practice]]. - ingested 2026-12-23
+- [Scheduler Agent Supervisor pattern](../../raw/2026-12-23-web-azure-scheduler-agent-supervisor.md) - Recovering an expired step without repeating its effect in [[distributed-systems-patterns]]. - ingested 2026-12-23
+- [Trust verdicts not vibes: Evals for agentic data systems](../../raw/2026-12-23-web-incident-io-agent-evaluation-verdicts.md) - Grading an analytics answer that returned rows in [[agent-evaluation-and-benchmarks]]. - ingested 2026-12-23

@@ -1986,3 +1986,13 @@ confidence: 1 source, last-confirmed 2026-12-20 (archived capture). [Source](../
 Earlier claim · Supported .NET 10 mobile projects used Mono by default and could select it explicitly.
 
 > superseded-by: [Detailed evidence](../raw/2026-12-20-web-dotnet-mobile-coreclr-migration.md) · 2026-12-20T09:05:30-05:00 · The release compatibility note specifies a build error for that setting on the four listed .NET 11 targets. The .NET 10 behavior remains historical.
+
+## Discarding camera results after a preview restarts
+
+CameraView v9 requires Microsoft.Maui.Controls 11.0.10 or later. Shared analysis borrows one frame at a time on a background thread and can skip frames while busy. Stocktake copies luminance pixels and checks session identity again when the UI receives a decoded value. A changed scenario takes effect on the next session.
+
+Entities: CommunityToolkit.Maui.Camera (library), Stocktake (project), frame lifetime (concept).
+
+Restart the preview with a queued result and confirm it cannot select the previous item. Check the saved image separately. The viewfinder uses PreviewEffect, while PhotoEffect processes stills. The sample leaves EXIF-rotated photos unchanged even above its 1,024-pixel resize target.
+
+confidence: 1 source, last-confirmed 2026-12-23 (maintainer walkthrough). [Source](../raw/2026-12-23-rss-dotnet-maui-cameraview-frame-analysis.md)

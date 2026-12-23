@@ -72,3 +72,13 @@ Entities: Propel (library), Eloquent (library), migration manifest (file), repai
 Record approved exceptions before transforming code. Test interruption and recovery on a disposable change and verify behavior across files, including references resolved at runtime. The authors give three repair attempts as an example. The case supplies no universal retry limit. See [[ai-assisted-software-practice]].
 
 confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-infoq-evidence-based-agent-modernization.md)
+
+## Checking who writes a shared record before extraction
+
+The OFBiz study uses two scripts to map services, event rules and entities at revision `4f19231`. Of 363 configured service rule actions, 100 crossed component boundaries. Those are declarations, so runtime frequency remains unknown. Nine components referenced OrderHeader, and inspection showed that one apparent write was a lookup. Cancellation also triggers payment release through configuration.
+
+Entities: Apache OFBiz (project), secas.xml (file), data ownership (decision).
+
+Validate creation sites and indirect effects with domain owners. The authors propose running facility selection alongside the legacy decision while the legacy path retains inventory writes. That design keeps rollback to a routing change. The retailer and cutover are hypothetical.
+
+confidence: 1 source, last-confirmed 2026-12-23 (case study with a proposed migration). [Source](../raw/2026-12-23-rss-infoq-legacy-system-boundary-discovery.md)
