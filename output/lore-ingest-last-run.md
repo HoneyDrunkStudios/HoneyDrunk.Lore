@@ -1,46 +1,45 @@
-# Lore daily ingest and compile · 2026-12-23
+# Lore daily ingest and compile · 2026-12-24
 
-2026-12-23T09:05:05-05:00 · Codex ran the Honeyclaw workflow on the existing ingest branch.
+2026-12-24T09:05:05-05:00 · Codex ran the Honeyclaw workflow on the existing ingest branch.
 
-Ingested 15 raw sources into 15 existing articles, listed below. No new or duplicate articles, merges or full rewrites. Updated the [audit trail](../wiki/indexes/audit.md) and rebuilt the [source index](../wiki/indexes/sources.md) and [topic catalog](../wiki/indexes/topics.md). The wiki covers 1,877 raw documents and 67 concept pages.
+Compiled 15 raw documents into 15 existing articles. Two Unity examples share one article. The Anthropic study informs both retrieval and session memory. No new articles, duplicate pages, merges or full rewrites. Updated the [audit trail](../wiki/indexes/audit.md) and reconciled [1,892 sources](../wiki/indexes/sources.md) with [67 topics](../wiki/indexes/topics.md).
 
-## Conflicts resolved
+## Corrections and version changes
 
-- [[ai-coding-agent-security#What a Claude Code sandbox can still change]] preserves Docker’s general safety claim and narrows it to account for writable project files and network policy.
-- [[unity-3d-and-realtime-vfx-patterns#Preserving sprite references when an atlas changes]] preserves the fresh-ID sketch and inconsistent X assertion. The detailed algorithm reuses IDs by name, and the stated conversion gives X = 64 and Y = 48.
-- [[gamedev-production-and-community-signals#Separating a warm phone slowdown from a frame spike]] treats worsening frame time as a reason to check thermal and profiler data.
-- [[distributed-systems-patterns#Recovering an expired step without repeating its effect]] distinguishes duplicate request filtering from delivery of responses and downstream effects. The guide leaves the exact retry threshold unspecified.
+- [[git-storage-and-version-control-infrastructure#Choosing a Git connectivity check for small pushes]] — Git 2.98 restores the earlier default for following file history.
+- [[unity-3d-and-realtime-vfx-patterns#Keeping feet fixed when sprite frames are trimmed]] — Use a 13-pixel horizontal anchor in the cropped frame and 16 in the restored cell.
+- [[opentelemetry-genai-observability-and-ecosystem#Checking HTTP telemetry after an ASP.NET Core 11 upgrade]] — The old hosting defaults apply before version 11. Exception events still need filtering.
+- [[distributed-systems-patterns#Recovering a lost acceptance response]] — The sample waits total 127.5 seconds before storage latency, despite its one-minute estimate.
+- [[azure-agent-automation-and-identity#Separating registry push and pull permissions]] — The guide’s unique build tag recommendation takes precedence over the public image example.
 
-Each correction includes a timestamp, the earlier claim and the evidence for preferring the narrower interpretation.
+Each entry retains the earlier wording or interpretation with a dated correction and its evidence.
 
 ## Gaps and quality
 
-Logged [14 questions](../wiki/indexes/gaps.md#2026-12-23), bringing the total to 1,387. Reused the November 7 Windows sandbox question. No local evidence closed a gap.
+Logged [16 questions](../wiki/indexes/gaps.md#2026-12-24), bringing the total to 1,403. No local gap closed. Reviewed all 13 May query outputs. Their 75 distinct named raw sources already appear in the articles. The recaps and proposed tests added no new durable facts.
 
-Reviewed all 13 May query outputs. Their 75 distinct named raw sources already appear in concept pages. The summaries and proposed experiments added no new durable facts to crystallize.
+Three sources support checking permissions at execution. Three support checking submission retries separately from worker effects. These are design principles. The individual product details and study results remain provisional.
 
-Strengthened guidance on independent checks, analytics examples, shared files and replay safety. The three sandbox accounts come from Docker. Product and benchmark details with one source remain provisional. Use the new cases to test decisions before adoption. No service, engine or device behavior was reproduced.
+Flagged the atlas example, the incomplete polling sample and the dated deployment walkthrough. The water benchmark changed two things at once. The proposed Spotify configuration remains speculative. The Factory simulation shows why a separate verification task alone cannot establish reviewer independence. Use these cases to design tests. No engine, service or benchmark was run.
 
-Flagged the Unity importer example for its conflicting assertion, the supervisor example for its missing equality case and the phone test for unsupported causal attribution. The Guardian timings come from a secondary report. Qubot and incident.io used different evaluation sets, so their results cannot rank the systems.
-
-**Privacy and integrity.** The capture filter found no credential values requiring redaction. Wiki additions omit personal histories, profile links, setup prompts and sample credentials. All 1,877 raw documents retained their original hashes.
+**Privacy and integrity.** The capture filter found no credential values requiring redaction. The compiled notes omit personal biographies, profile links, mailing-list identifiers and credential examples. All 1,892 original documents retained their file hashes.
 
 **Blockers.** None.
 
 ## Sources and updated articles
 
-- [2026-12-23-rss-azure-app-service-secure-build-python.md](../raw/2026-12-23-rss-azure-app-service-secure-build-python.md) → [[container-supply-chain-and-compliance#Checking the Python packages in a running deployment]]
-- [2026-12-23-rss-azure-foundry-block-preview-api-calls.md](../raw/2026-12-23-rss-azure-foundry-block-preview-api-calls.md) → [[azure-agent-automation-and-identity#Blocking preview requests at the Foundry project endpoint]]
-- [2026-12-23-rss-blender-procedural-character-outlines.md](../raw/2026-12-23-rss-blender-procedural-character-outlines.md) → [[technical-art-community-and-talent-signals#Controlling a character outline without changing the sculpt]]
-- [2026-12-23-rss-docker-claude-code-sandbox-controls.md](../raw/2026-12-23-rss-docker-claude-code-sandbox-controls.md) → [[ai-coding-agent-security#What a Claude Code sandbox can still change]]
-- [2026-12-23-rss-dotnet-11-ai-tool-approvals.md](../raw/2026-12-23-rss-dotnet-11-ai-tool-approvals.md) → [[microsoft-dotnet-ai-stack#Checking approval before a tool runs in .NET 11]]
-- [2026-12-23-rss-dotnet-maui-cameraview-frame-analysis.md](../raw/2026-12-23-rss-dotnet-maui-cameraview-frame-analysis.md) → [[dotnet-runtime-and-mobile-2026#Discarding camera results after a preview restarts]]
-- [2026-12-23-rss-game-frame-time-thermal-testing.md](../raw/2026-12-23-rss-game-frame-time-thermal-testing.md) → [[gamedev-production-and-community-signals#Separating a warm phone slowdown from a frame spike]]
-- [2026-12-23-rss-github-qubot-learning-loops.md](../raw/2026-12-23-rss-github-qubot-learning-loops.md) → [[enterprise-agent-business-semantics#Learning from queries that needed a retry]]
-- [2026-12-23-rss-github-sarif-completion-webhook.md](../raw/2026-12-23-rss-github-sarif-completion-webhook.md) → [[github-actions-platform-operations#Distinguishing a completed SARIF upload from a successful analysis]]
-- [2026-12-23-rss-infoq-legacy-system-boundary-discovery.md](../raw/2026-12-23-rss-infoq-legacy-system-boundary-discovery.md) → [[legacy-modernization-and-ai-ready-systems#Checking who writes a shared record before extraction]]
-- [2026-12-23-rss-infoq-pinterest-guardian-event-processing.md](../raw/2026-12-23-rss-infoq-pinterest-guardian-event-processing.md) → [[cloud-data-platforms-and-analytics#Testing one detection rule across live events and replay]]
-- [2026-12-23-rss-unity-sprite-sheet-json-import.md](../raw/2026-12-23-rss-unity-sprite-sheet-json-import.md) → [[unity-3d-and-realtime-vfx-patterns#Preserving sprite references when an atlas changes]]
-- [2026-12-23-web-addy-osmani-testing-coding-agents.md](../raw/2026-12-23-web-addy-osmani-testing-coding-agents.md) → [[ai-assisted-software-practice#Making an acceptance test catch the wrong fix]]
-- [2026-12-23-web-azure-scheduler-agent-supervisor.md](../raw/2026-12-23-web-azure-scheduler-agent-supervisor.md) → [[distributed-systems-patterns#Recovering an expired step without repeating its effect]]
-- [2026-12-23-web-incident-io-agent-evaluation-verdicts.md](../raw/2026-12-23-web-incident-io-agent-evaluation-verdicts.md) → [[agent-evaluation-and-benchmarks#Grading an analytics answer that returned rows]]
+- [2026-12-24-rss-80lv-water-lilies-surfacing-lighting.md](../raw/2026-12-24-rss-80lv-water-lilies-surfacing-lighting.md) → [[technical-art-community-and-talent-signals#Relighting painted surfaces without losing brushwork]]
+- [2026-12-24-rss-github-copilot-reusable-skills.md](../raw/2026-12-24-rss-github-copilot-reusable-skills.md) → [[github-copilot-and-app-token-changes#Finding review pages beyond a changed snippet]]
+- [2026-12-24-rss-github-git-2-98.md](../raw/2026-12-24-rss-github-git-2-98.md) → [[git-storage-and-version-control-infrastructure#Choosing a Git connectivity check for small pushes]]
+- [2026-12-24-rss-infoq-architecture-trends-2026.md](../raw/2026-12-24-rss-infoq-architecture-trends-2026.md) → [[ai-agent-harnesses#Deciding which controls survive a model upgrade]]
+- [2026-12-24-rss-sprite-atlas-pivots-godot-unity-phaser.md](../raw/2026-12-24-rss-sprite-atlas-pivots-godot-unity-phaser.md) → [[unity-3d-and-realtime-vfx-patterns#Keeping feet fixed when sprite frames are trimmed]]
+- [2026-12-24-rss-unity-webgl-water-rendering.md](../raw/2026-12-24-rss-unity-webgl-water-rendering.md) → [[unity-3d-and-realtime-vfx-patterns#Measuring the cost of water reflections]]
+- [2026-12-24-web-anthropic-components-agent-memory.md](../raw/2026-12-24-web-anthropic-components-agent-memory.md) → [[llm-wiki-and-knowledge-formats#When a compiled wiki helps source search]] and [[agent-context-management-and-session-continuity#Checking a remembered rule before reuse]]
+- [2026-12-24-web-aspnet-core-11-otel-http-tags.md](../raw/2026-12-24-web-aspnet-core-11-otel-http-tags.md) → [[opentelemetry-genai-observability-and-ecosystem#Checking HTTP telemetry after an ASP.NET Core 11 upgrade]]
+- [2026-12-24-web-azure-asynchronous-request-reply.md](../raw/2026-12-24-web-azure-asynchronous-request-reply.md) → [[distributed-systems-patterns#Recovering a lost acceptance response]]
+- [2026-12-24-web-azure-container-apps-github-actions.md](../raw/2026-12-24-web-azure-container-apps-github-actions.md) → [[azure-agent-automation-and-identity#Separating registry push and pull permissions]]
+- [2026-12-24-web-deepmind-agent-action-oversight.md](../raw/2026-12-24-web-deepmind-agent-action-oversight.md) → [[ai-coding-agent-security#Measuring interruptions separately from unsafe actions]]
+- [2026-12-24-web-dotnet-ca1873-expensive-logging.md](../raw/2026-12-24-web-dotnet-ca1873-expensive-logging.md) → [[dotnet-runtime-and-mobile-2026#Avoiding work when a log level is disabled]]
+- [2026-12-24-web-harness-ci-egress-controls.md](../raw/2026-12-24-web-harness-ci-egress-controls.md) → [[github-actions-platform-operations#Restricting build traffic on shared hosts]]
+- [2026-12-24-web-jaana-dogan-agent-run-software-company.md](../raw/2026-12-24-web-jaana-dogan-agent-run-software-company.md) → [[multi-agent-architectures#Checking whether a reviewer also wrote the change]]
+- [2026-12-24-web-spotify-outage-kubernetes-controllers.md](../raw/2026-12-24-web-spotify-outage-kubernetes-controllers.md) → [[kubernetes-platform-governance-and-cicd#Protecting autoscaler decisions during a rollout migration]]

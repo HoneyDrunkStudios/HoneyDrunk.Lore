@@ -2624,3 +2624,21 @@ Entities: Agent Host Protocol (project), channel state (concept), pending action
 Show an offline submission as pending. Test a second client changing the session before the first reconnects. GitHub reports that a client assumed a particular URI structure when connecting to another implementation. Treat host identifiers as opaque and test optional capabilities separately. See [[agent-context-management-and-session-continuity]].
 
 confidence: 1 source, last-confirmed 2026-12-20 (implementation account). [Source](../raw/2026-12-20-web-github-agent-host-protocol.md)
+
+## Deciding which controls survive a model upgrade
+
+InfoQ separates model workarounds from application controls. A stronger model may make a prompt workaround redundant. A production workflow still depends on the application to enforce permissions, record decisions and recover after interruption. The editors classify bounded workflows separately from more speculative automation.
+
+Entities: InfoQ (project), harness engineering (concept), release gate (decision).
+
+Relationship: Release gate depends-on observed failure cases.
+
+Remove one workaround at a time in replay. Include changed retrieval results and changed tools even when application code is identical. Decide in advance which failures block release and which need human review. The report’s adoption categories reflect editorial judgment.
+
+confidence: 1 source, last-confirmed 2026-12-24 (editorial synthesis, weak evidence for adoption rates). [Source](../raw/2026-12-24-rss-infoq-architecture-trends-2026.md)
+
+### Where a tool decision takes effect
+
+GitHub separates skill instructions from permissions, InfoQ assigns enforcement to the application and DeepMind describes an action check. Together they strengthen the case for testing the actual effect of a denied operation. Confirm the destination stays unchanged even when a skill requests a write. See [[ai-coding-agent-security#Measuring interruptions separately from unsafe actions]].
+
+confidence: 3 sources, last-confirmed 2026-12-24 (shared design principle, no common safety rate). [GitHub](../raw/2026-12-24-rss-github-copilot-reusable-skills.md), [InfoQ](../raw/2026-12-24-rss-infoq-architecture-trends-2026.md) and [DeepMind](../raw/2026-12-24-web-deepmind-agent-action-oversight.md).

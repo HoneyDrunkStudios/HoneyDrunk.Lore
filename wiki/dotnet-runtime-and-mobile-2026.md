@@ -1996,3 +1996,15 @@ Entities: CommunityToolkit.Maui.Camera (library), Stocktake (project), frame lif
 Restart the preview with a queued result and confirm it cannot select the previous item. Check the saved image separately. The viewfinder uses PreviewEffect, while PhotoEffect processes stills. The sample leaves EXIF-rotated photos unchanged even above its 1,024-pixel resize target.
 
 confidence: 1 source, last-confirmed 2026-12-23 (maintainer walkthrough). [Source](../raw/2026-12-23-rss-dotnet-maui-cameraview-frame-analysis.md)
+
+## Avoiding work when a log level is disabled
+
+Microsoft lists CA1873 as a suggestion under the default .NET 10 and 11 analysis levels. A .NET 10 SDK project pinned to analysis level 8 or 9 can miss it. The caller evaluates arguments before the logger can check the level.
+
+Entities: CA1873 (concept), Microsoft.Extensions.Logging (library), log level guard (decision).
+
+Relationship: Log level guard uses IsEnabled.
+
+Guard an expensive join with `IsEnabled` at the matching level, or pass existing values to a generated logging method as the example does. Moving the join into the argument list of a generated method still evaluates it. Count calls with the level disabled, then enable it and compare the rendered event and structured fields.
+
+confidence: 1 source, last-confirmed 2026-12-24 (Microsoft analyzer reference, no local cost measurement). [Source](../raw/2026-12-24-web-dotnet-ca1873-expensive-logging.md)

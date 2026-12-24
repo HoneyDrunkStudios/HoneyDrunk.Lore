@@ -282,3 +282,15 @@ Useful context depends-on ownership, provenance, retrieval and measured feedback
 ### Decision and quality notes
 
 Practitioner synthesis, not a comparative benchmark or instruction to add infrastructure. Related Thoughtworks articles are not independent corroboration of performance. Source-specific observations remain provisional; repeated captures and derived queries add no independent support. Open question: Which representative session replays measure constraint retention, retrieval misses, cache effects, total cost and task accuracy before adopting compression, graphs or delegated context work? See [[indexes/gaps]].
+
+## Checking a remembered rule before reuse
+
+Anthropic distinguishes notes written during a task from later checks against the transcript. In its database exercise, some agents stored untested guesses. Others recorded a rule with the evidence that confirmed it. Instructions to save only failures reduced the measured benefit of memory for two tested models.
+
+Entities: Claude Managed Agents (project), offline consolidation (concept), evidence retention (decision).
+
+Relationship: Offline consolidation uses session transcripts.
+
+Keep the source event with a candidate rule and test it in a fresh session after the underlying state changes. Measure incorrect reuse as well as recall. An offline correction can help a later run but may arrive too late for the current one. See [[llm-wiki-and-knowledge-formats#When a compiled wiki helps source search]].
+
+confidence: 1 source, last-confirmed 2026-12-24 (vendor evaluation, task-specific effects). [Source](../raw/2026-12-24-web-anthropic-components-agent-memory.md)

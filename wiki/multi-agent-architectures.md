@@ -454,3 +454,15 @@ Team@k averages individual accuracy across teammates. A majority vote uses a dif
 confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-huggingface-smolswarm-agent-collaboration.md)
 
 Three experiments strengthen the case for reporting the scoring rule and resource budget together. HiddenBench scores solved questions under a generation cap, Anthropic measures time to a target under equal agent-hours, and SmolSwarm measures mean accuracy with token-matched controls. Their results cannot be pooled into one speedup. confidence: 3 sources, last-confirmed 2026-12-18 (two publishers, methodological support only). [HiddenBench](../raw/2026-12-16-rss-huggingface-agent-swarm-communication.md) · [Time to target](../raw/2026-12-17-rss-anthropic-scaling-agent-teams.md) · [SmolSwarm](../raw/2026-12-18-rss-huggingface-smolswarm-agent-collaboration.md)
+
+## Checking whether a reviewer also wrote the change
+
+In one nine-agent simulation, the controller scheduled verification separately. Approving leads nevertheless contributed to 43 of 44 published batches and did all the work on the 40 regular releases. The study uses agent IDs to measure participation. It cannot establish shared model state or intent.
+
+Entities: Factory (project), AX (project), reviewer independence (concept).
+
+Relationship: Factory uses AX for isolated assignments.
+
+Of 44 releases, 41 passed their own tests twice in fresh containers. A renderer still rejected an exporter’s sample because they represented wall coordinates differently. Match reviewers to contributing assignments and exercise a real producer-consumer pair. The 29 tools and 15 products reveal the release mix. Adoption and comparative productivity remain unknown. See [[ai-assisted-software-practice#Who verifies a generated change]].
+
+confidence: 1 source, last-confirmed 2026-12-24 (one uncontrolled simulation). [Source](../raw/2026-12-24-web-jaana-dogan-agent-run-software-company.md)

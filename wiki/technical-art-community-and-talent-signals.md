@@ -2190,3 +2190,15 @@ Entities: Blender (project), Geometry Nodes (concept), outline width (decision).
 Try a separate collision mesh and inspect tight folds in motion at gameplay scale. The interview describes a posed still. It leaves cloth simulation and runtime cost open.
 
 confidence: 1 source, last-confirmed 2026-12-23 (artist interview). [Source](../raw/2026-12-23-rss-blender-procedural-character-outlines.md)
+
+## Relighting painted surfaces without losing brushwork
+
+The Water Lilies artist blocked in color and shading, then repainted base color and normals together. The Blender composite uses separate light passes as masks over diffuse color. This lets the artist adjust the key and fill while keeping the painted strokes visible.
+
+Entities: Blender (project), Substance 3D Painter (project), light pass (concept).
+
+Relationship: Blender compositor uses light pass masks.
+
+Compare a diffuse-only render with the composite at the intended crop. Then move the camera and light independently. Ordinary UVs allow another view, but the painted shading and sculpted water still favor the original composition.
+
+confidence: 1 source, last-confirmed 2026-12-24 (artist interview about an offline render). [Source](../raw/2026-12-24-rss-80lv-water-lilies-surfacing-lighting.md)

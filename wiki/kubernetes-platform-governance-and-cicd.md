@@ -256,3 +256,15 @@ The example uses Istio weights to control exposure independently of replica coun
 Entities: Argo Rollouts, Istio and Datadog (projects), canary promotion (decision).
 
 Define what happens when the observation window has too few requests. Restoring traffic to stable leaves database changes and external effects in place.
+
+## Protecting autoscaler decisions during a rollout migration
+
+The analysis quotes Spotify reporting a reconciliation loop that repeatedly reduced capacity while login recovery traffic reached 200 times its prior level. The author suspects that an Argo CD rule for ignoring replica counts matched Deployments but missed Rollouts. The exact configuration and change order remain hypotheses.
+
+Entities: Argo CD (project), Argo Rollouts (project), replica ownership (concept).
+
+Relationship: Safe synchronization depends-on replica ownership.
+
+Test each workload kind with the autoscaler above its minimum. Run both comparison and synchronization, then observe who writes the replica count over several cycles. Recovery depends on removing competing writes and allowing room for queued demand. Treat the reported surge as one incident observation.
+
+confidence: 1 source, last-confirmed 2026-12-24 (secondary reconstruction quoting the incident report). [Source](../raw/2026-12-24-web-spotify-outage-kubernetes-controllers.md)

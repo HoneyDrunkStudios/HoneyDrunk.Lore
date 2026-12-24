@@ -2755,3 +2755,31 @@ confidence: 1 source, last-confirmed 2026-12-23 (importer author with a related 
 Earlier claim · The introductory example generates a fresh ID for every frame. A later test expects X = 0 for a frame starting at X = 64.
 
 > superseded-by: [Detailed evidence](../raw/2026-12-23-rss-unity-sprite-sheet-json-import.md) · 2026-12-23T09:05:05-05:00 · For reimports, the detailed name-matching algorithm supersedes the introductory loop. Only new names need new IDs. The stated conversion preserves X and flips only Y, so the test assertion contradicts the formula. For the given unrotated frame the formula yields (64, 48). The implementation was not run.
+
+## Keeping feet fixed when sprite frames are trimmed
+
+For the guide’s 32 × 32 cell, trimming three pixels from the left moves the foot anchor from source X = 16 to cropped X = 13. The 29-pixel crop uses a normalized X of 13/29. Unity’s bottom-origin Y is zero at the feet. This extends [[unity-3d-and-realtime-vfx-patterns#Preserving sprite references when an atlas changes]] with a separate placement check.
+
+Entities: Godot 4 (project), Unity 2D (project), Phaser 3 (project), trim offset (concept).
+
+Relationship: Foot placement depends-on trim offset.
+
+Measure the foot position on frames trimmed by different amounts. If the loader restores the original cell, test an origin of (0.5, 1) in top-origin coordinates. Applying the crop adjustment a second time would shift the feet. Check Phaser’s actual display bounds before selecting an origin.
+
+confidence: 1 source, last-confirmed 2026-12-24 (importer author, arithmetic checked, engine behavior untested). [Source](../raw/2026-12-24-rss-sprite-atlas-pivots-godot-unity-phaser.md)
+
+Earlier claim · The worked example gives the uncentered Godot sprite an offset of (−16, −32) while describing a bare 29 × 32 region.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-24-rss-sprite-atlas-pivots-godot-unity-phaser.md) · 2026-12-24T09:05:05-05:00 · The stated trim contradicts that offset for a region with no restored margin. Placing the feet at the node requires (−13, −32) because 16 − 3 = 13. Reserve (−16, −32) for the restored cell. The same distinction explains why 13/29 is off center in the crop.
+
+## Measuring the cost of water reflections
+
+The port uses a CPU-generated spectrum and GPU transforms for waves. A refracted grid concentrates light on the lake bed. At boat height, reflections depend on visible scene geometry, with a sky and tree fallback when the screen-space search misses.
+
+Entities: Clearwater (project), Unity (project), screen-space reflection (concept).
+
+Relationship: Unity port uses Clearwater wave techniques.
+
+Hold the camera and time of day fixed. Move a bright object off screen to expose the fallback. Measure waves, caustics and reflections independently. The reported 5.2 to 5.7 ms change on an RTX 3060 at 1080p includes another optimization, so the 0.5 ms difference measures the combined change.
+
+confidence: 1 source, last-confirmed 2026-12-24 (one development build with a confounding optimization). [Source](../raw/2026-12-24-rss-unity-webgl-water-rendering.md)

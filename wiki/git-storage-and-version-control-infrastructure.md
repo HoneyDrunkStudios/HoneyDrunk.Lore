@@ -128,3 +128,19 @@ InfoQ reports that Cloudflare Artifacts uses a Durable Object and SQLite per rep
 Entities: Cloudflare Artifacts, Durable Objects and Project Rubicon (projects), write visibility (concept).
 
 Choose a benchmark by workload. Vary creation rate and idle time for disposable repositories, then vary contention on the same reference separately. Inspect visibility after an interrupted push. This secondary report cannot establish comparable capacity across providers.
+
+## Choosing a Git connectivity check for small pushes
+
+GitHub reports that Git 2.98 adds an incremental option for `transfer.connectivityCheck` that compares parent trees and descends into changed entries. The stock default remains `full`. GitHub uses `auto`, which normally selects incremental for up to 1,000 incoming commits. Clones, pushes to empty repositories and fetches that change a shallow boundary still use the full check.
+
+Entities: Git (project), reftable (concept), connectivity check (decision).
+
+Relationship: Incremental verification uses parent tree comparisons.
+
+Benchmark small pushes separately from imports. Check history tools too. The report places new-repository SHA-256 and reftable defaults in the proposed 3.0 transition. It also describes a 2.98 fix that writes the reftable footer before syncing references when reference syncing is enabled.
+
+confidence: 1 source, last-confirmed 2026-12-24 (GitHub release account, timing and defaults scoped to the capture). [Source](../raw/2026-12-24-rss-github-git-2-98.md)
+
+Earlier claim · Git 2.56 tracked each merge parent under plain `git log --follow`.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-24-rss-github-git-2-98.md) · 2026-12-24T09:05:05-05:00 · The release account reports a performance regression and reverses that default in 2.98. Select `--follow=merges` for per-parent tracking on that version. Preserve the older behavior when interpreting historical measurements.

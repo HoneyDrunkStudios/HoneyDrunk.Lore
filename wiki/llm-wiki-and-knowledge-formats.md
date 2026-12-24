@@ -395,3 +395,15 @@ Structured bindings use model training; authorization depends-on external execut
 ### Decision and quality notes
 
 Primary research-team blog without independent replication. Adaptive multi-turn attacks remain open. No model downloaded or format adopted; benchmark improvements do not prove security. Source-specific claims remain provisional; related reports and derived outputs are not independent confirmation. Open question: Which pinned tokenizer/converter/model evaluation tests JSON round trips, unbound decoys, adaptive multi-turn injection and external authorization? See [[indexes/gaps]].
+
+## When a compiled wiki helps source search
+
+On 25 Stainless questions, Anthropic reports 53% of graded criteria met with search alone, 48% at best with the wiki alone and 61% with both after 128 build sessions. A separate legal task dominated by single-document lookups showed no clear gain. Each answer can meet some of the grading criteria and miss others.
+
+Entities: Claude Managed Agents (project), Stainless (project), retrieval evaluation (concept).
+
+Relationship: Concurrent editing caused lost contract facts.
+
+In a contract exercise, concurrent edits to a shared table lost facts. Assigning one writer per contract and preserving exact terms together raised coverage from 41/57 to 57/57. The experiment changed both variables. Compare single-document lookups with questions that span sources and include the cost of maintaining the wiki. See [[agent-context-management-and-session-continuity#Checking a remembered rule before reuse]].
+
+confidence: 1 source, last-confirmed 2026-12-24 (vendor experiments on selected corpora, no local replication). [Source](../raw/2026-12-24-web-anthropic-components-agent-memory.md)

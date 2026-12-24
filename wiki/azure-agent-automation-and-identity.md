@@ -2492,3 +2492,19 @@ Entities: Microsoft Foundry (project), preview enforcement (decision), request c
 On a test resource compare the actual SDK headers for a blocked call with a normal request to the same operation. Check management APIs, Azure OpenAI, Speech, Language and external search endpoints separately. The project gateway does not cover them.
 
 confidence: 1 source, last-confirmed 2026-12-23 (Microsoft scope and rollout guidance). [Source](../raw/2026-12-23-rss-azure-foundry-block-preview-api-calls.md)
+
+## Separating registry push and pull permissions
+
+Microsoft’s workflow uses the deployment login to push a build to Azure Container Registry. Starting a revision depends on the app’s own pull access. The guide configures the app’s managed identity for the registry and assigns `AcrPull`. A successful push alone leaves the runtime path untested.
+
+Entities: Azure Container Apps (project), GitHub Actions (project), managed identity (concept).
+
+Relationship: Registry pull uses managed identity.
+
+For a separate build, record the artifact digest, requested image and running revision. Verify a fresh pull with the app identity before moving traffic. Recheck action versions and authentication choices before adapting this May 2025 example. See [[github-actions-platform-operations]].
+
+confidence: 1 source, last-confirmed 2026-12-24 (dated Microsoft walkthrough). [Source](../raw/2026-12-24-web-azure-container-apps-github-actions.md)
+
+Earlier claim · The public registry example deploys a mutable `latest` tag.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-24-web-azure-container-apps-github-actions.md) · 2026-12-24T09:05:05-05:00 · For a separately built image, the guide’s explicit cache and revision guidance supersedes the illustrative tag. Use a unique build tag and verify the resolved digest. A tag alone does not establish immutable content.

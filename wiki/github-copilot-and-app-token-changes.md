@@ -687,3 +687,15 @@ confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../
 Earlier claim · Workflows accessing other repositories through a GitHub App had to store and rotate its private key.
 
 > superseded-by: [Detailed evidence](../raw/2026-12-19-rss-github-apps-actions-workload-federation.md) · 2026-12-19T09:07:20-05:00 · GitHub adds an alternative for matching private App workflows. The notice leaves other issuers and cross-organization workflows outside the preview.
+
+## Finding review pages beyond a changed snippet
+
+GitHub’s teaching example uses paths to distinguish articles from shared snippets and defers unfamiliar paths to a reviewer. The employee’s fuller skill also finds pages that include a changed snippet. The path classifier alone cannot discover those pages.
+
+Entities: GitHub Copilot (project), SKILL.md (file), manual review (decision).
+
+Relationship: Copilot uses SKILL.md for review instructions.
+
+Test with two known consumers and a file outside the convention. Verify the rendered pages and record inaccessible references separately. Access depends on tool permissions. A skill can prepare a review without authorizing a write. See [[ai-coding-agent-security]].
+
+confidence: 1 source, last-confirmed 2026-12-24 (first-party workflow examples). [Source](../raw/2026-12-24-rss-github-copilot-reusable-skills.md)

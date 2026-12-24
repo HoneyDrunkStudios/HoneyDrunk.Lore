@@ -2,6 +2,10 @@
 
 Auto-maintained by the Ingest and Compile operations. Every file added to `raw/` gets an entry here once it has been ingested.
 
+## Compile coverage: 2026-12-24
+
+Added 15 captures to 15 existing articles. All 1,892 raw documents have dated entries. The memory study informs two articles and counts once. No new evidence emerged from the 13 query outputs.
+
 ## Compile coverage: 2026-12-23
 
 Added 15 captures to 15 existing articles. All 1,877 raw documents have dated entries. The 13 query outputs supplied no new evidence.
@@ -2417,3 +2421,21 @@ Per-source authority is not tracked here; it is judged at contradiction-resoluti
 - [Testing for coding agents](../../raw/2026-12-23-web-addy-osmani-testing-coding-agents.md) - Making an acceptance test catch the wrong fix in [[ai-assisted-software-practice]]. - ingested 2026-12-23
 - [Scheduler Agent Supervisor pattern](../../raw/2026-12-23-web-azure-scheduler-agent-supervisor.md) - Recovering an expired step without repeating its effect in [[distributed-systems-patterns]]. - ingested 2026-12-23
 - [Trust verdicts not vibes: Evals for agentic data systems](../../raw/2026-12-23-web-incident-io-agent-evaluation-verdicts.md) - Grading an analytics answer that returned rows in [[agent-evaluation-and-benchmarks]]. - ingested 2026-12-23
+
+## 2026-12-24
+
+- [Shaping a Peaceful, Arcane-Style Scene with Witches in a Water Lily Pond](../../raw/2026-12-24-rss-80lv-water-lilies-surfacing-lighting.md) - Relighting painted surfaces without losing brushwork in [[technical-art-community-and-talent-signals]]. - ingested 2026-12-24
+- [These are the Copilot skills GitHub employees use every day](../../raw/2026-12-24-rss-github-copilot-reusable-skills.md) - Finding review pages beyond a changed snippet in [[github-copilot-and-app-token-changes]]. - ingested 2026-12-24
+- [Highlights from Git 2.98](../../raw/2026-12-24-rss-github-git-2-98.md) - Choosing a Git connectivity check for small pushes in [[git-storage-and-version-control-infrastructure]]. - ingested 2026-12-24
+- [InfoQ Software Architecture and Design Trends Report - 2026](../../raw/2026-12-24-rss-infoq-architecture-trends-2026.md) - Deciding which controls survive a model upgrade in [[ai-agent-harnesses]]. - ingested 2026-12-24
+- [Godot 4 vs Unity 2D vs Phaser 3: Coordinate Systems, Pivots & Atlas JSON Compared](../../raw/2026-12-24-rss-sprite-atlas-pivots-godot-unity-phaser.md) - Keeping feet fixed when sprite frames are trimmed in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-24
+- [I ported a WebGL water demo to Unity with Claude in about an hour. Here's what mattered.](../../raw/2026-12-24-rss-unity-webgl-water-rendering.md) - Measuring the cost of water reflections in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-24
+- [The components of agent memory](../../raw/2026-12-24-web-anthropic-components-agent-memory.md) - When a compiled wiki helps source search in [[llm-wiki-and-knowledge-formats]]. See also checking a remembered rule before reuse in [[agent-context-management-and-session-continuity]]. - ingested 2026-12-24
+- [ASP.NET Core hosting emits OpenTelemetry HTTP semantic-convention tags by default](../../raw/2026-12-24-web-aspnet-core-11-otel-http-tags.md) - Checking HTTP telemetry after an ASP.NET Core 11 upgrade in [[opentelemetry-genai-observability-and-ecosystem]]. - ingested 2026-12-24
+- [Asynchronous Request-Reply pattern](../../raw/2026-12-24-web-azure-asynchronous-request-reply.md) - Recovering a lost acceptance response in [[distributed-systems-patterns]]. - ingested 2026-12-24
+- [Deploy to Azure Container Apps with GitHub Actions](../../raw/2026-12-24-web-azure-container-apps-github-actions.md) - Separating registry push and pull permissions in [[azure-agent-automation-and-identity]]. - ingested 2026-12-24
+- [Bringing real-time security oversight to AI agents](../../raw/2026-12-24-web-deepmind-agent-action-oversight.md) - Measuring interruptions separately from unsafe actions in [[ai-coding-agent-security]]. - ingested 2026-12-24
+- [CA1873: Avoid potentially expensive logging](../../raw/2026-12-24-web-dotnet-ca1873-expensive-logging.md) - Avoiding work when a log level is disabled in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-24
+- [Your CI Build Can Reach the Entire Internet. It Shouldn't.](../../raw/2026-12-24-web-harness-ci-egress-controls.md) - Restricting build traffic on shared hosts in [[github-actions-platform-operations]]. - ingested 2026-12-24
+- [An agent-run software company](../../raw/2026-12-24-web-jaana-dogan-agent-run-software-company.md) - Checking whether a reviewer also wrote the change in [[multi-agent-architectures]]. - ingested 2026-12-24
+- [Spotify Incident – Sep 29, 2026](../../raw/2026-12-24-web-spotify-outage-kubernetes-controllers.md) - Protecting autoscaler decisions during a rollout migration in [[kubernetes-platform-governance-and-cicd]]. - ingested 2026-12-24

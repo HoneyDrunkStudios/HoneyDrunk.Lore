@@ -1215,3 +1215,19 @@ Entities: OpenTelemetry (project), span link (concept), authorization outcome (c
 Reconcile queued, running, canceled and failed jobs before inferring loss. Check delivery, compare operations over the same window and connect retained traces to policy decisions. Keep labels bounded and sensitive identifiers out of metrics. Use protected audit evidence to investigate intent. See [[cloud-security-monitoring-and-siem]].
 
 confidence: 1 source, last-confirmed 2026-12-18 (archived capture). [Source](../raw/2026-12-18-rss-opentelemetry-security-and-reliability.md)
+
+## Checking HTTP telemetry after an ASP.NET Core 11 upgrade
+
+Microsoft documents built-in HTTP span tags in ASP.NET Core 11. Conventional routing uses resolved controller and action names while leaving an optional ID as a placeholder. The duration metric gains an `error.type` dimension on 5xx responses. Exception events can still carry messages and stack traces.
+
+Entities: ASP.NET Core (project), OpenTelemetry.Instrumentation.AspNetCore (library), route cardinality (concept).
+
+Relationship: Conventional routing uses resolved action names.
+
+Compare two actions under one template and trigger a synthetic unhandled error. Inspect duplicate tags, series counts and exported event fields. Check instrumentation compatibility before changing enrichers. Suppressing the built-in tags cannot independently restore the old route or status description.
+
+confidence: 1 source, last-confirmed 2026-12-24 (Microsoft compatibility notice). [Source](../raw/2026-12-24-web-aspnet-core-11-otel-http-tags.md)
+
+Earlier claim · Pre-11 hosting defaults suppressed the semantic tags, kept the conventional template and copied an unhandled exception message to `Activity.StatusDescription`.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-24-web-aspnet-core-11-otel-http-tags.md) · 2026-12-24T09:05:05-05:00 · The versioned notice changes the suppression default to false in 11. Error status remains, but hosting leaves the description unset. Inspect the event separately before concluding that exception content is absent.

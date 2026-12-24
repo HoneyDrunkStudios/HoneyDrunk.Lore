@@ -971,3 +971,25 @@ Earlier claim · The example attributes deduplication of orchestration events to
 The [consumer and outbox evidence](#when-a-replay-can-repeat-a-write) also applies when a slow worker overlaps its replacement. Reproduce that ordering and inspect the destination for a second effect even if only one attempt can update the workflow record.
 
 confidence: 4 sources, last-confirmed 2026-12-23 (three Microsoft guides and one practitioner example). [Outbox](../raw/2026-12-03-web-implement-the-transactional-outbox-pattern-by-using-azure-cosmos-db.md), [consumer](../raw/2026-12-20-web-azure-idempotent-message-consumers.md), [supervisor](../raw/2026-12-23-web-azure-scheduler-agent-supervisor.md) and [queue model](../raw/2026-12-23-web-addy-osmani-testing-coding-agents.md).
+
+## Recovering a lost acceptance response
+
+Microsoft’s polling pattern validates a submission before returning 202 with `Location` and `Retry-After`. A pending poll returns 200 with state. Completion can use 303 to direct a GET to the result. For a repeated submission with the same key and request, return the existing operation and skip the second enqueue.
+
+Entities: Azure Functions (project), status resource (concept), idempotency key (concept).
+
+Relationship: Retry handling depends-on a stable idempotency key.
+
+The sample generates a fresh ID per POST and checks for a result blob. It shows neither key reuse nor a durable distinction between an unknown ID and unfinished work. Test a dropped 202, an unknown ID and an expired result. For cancellation, wait for worker acknowledgement and check any effects already committed.
+
+confidence: 1 source, last-confirmed 2026-12-24 (Microsoft design guidance, incomplete example). [Source](../raw/2026-12-24-web-azure-asynchronous-request-reply.md)
+
+Earlier claim · The sample describes its long poll as timing out after about a minute.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-24-web-azure-asynchronous-request-reply.md) · 2026-12-24T09:05:05-05:00 · The example doubles the delay before each wait. With the blob continuously absent, the waits run from 500 through 64,000 ms and total 127,500 ms before storage latency. Use an elapsed deadline when the actual budget is one minute.
+
+### Checking retries at two boundaries
+
+The HTTP key associates a repeated request with its original operation. The worker still needs to recognize an effect that succeeded just before a crash. Drop the acceptance response and separately interrupt the worker after its write. Inspect both the number of jobs and the number of business effects. See [[distributed-systems-patterns#Recovering an expired step without repeating its effect]].
+
+confidence: 3 sources, last-confirmed 2026-12-24 (reinforced design guidance from two publishers). [HTTP pattern](../raw/2026-12-24-web-azure-asynchronous-request-reply.md), [message consumers](../raw/2026-12-20-web-azure-idempotent-message-consumers.md) and [durable execution](../raw/2026-12-24-rss-infoq-architecture-trends-2026.md).

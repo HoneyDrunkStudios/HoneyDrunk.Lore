@@ -1709,3 +1709,15 @@ Entities: GitHub code scanning (project), SARIF (concept), completion webhook (c
 Correlate the upload with its originating run when available. Check the processing outcome before retrieving alerts. A failure with no alerts leaves coverage unknown. Test a failed upload as well as a successful upload with zero findings.
 
 confidence: 1 source, last-confirmed 2026-12-23 (GitHub changelog). [Source](../raw/2026-12-23-rss-github-sarif-completion-webhook.md)
+
+## Restricting build traffic on shared hosts
+
+Harness describes an external gateway that uses a trusted certificate authority to inspect HTTPS methods, hosts, paths and headers. Two buckets on one host can have different policies. The gateway excludes request bodies from inspection and reportedly denies traffic if policy evaluation is unavailable.
+
+Entities: Harness CI (project), Traceable (project), certificate trust (concept).
+
+Relationship: Harness CI uses Traceable for policy decisions.
+
+Inventory destinations first. Compare permitted and denied paths using synthetic data and verify trust separately in the host, container and language runtime. Review logs and allowed uploads separately. This account describes Harness Cloud and supplies no evidence of equivalent behavior on GitHub runners.
+
+confidence: 1 source, last-confirmed 2026-12-24 (vendor design account, enforcement unverified). [Source](../raw/2026-12-24-web-harness-ci-egress-controls.md)

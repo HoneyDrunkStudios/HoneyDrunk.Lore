@@ -3382,3 +3382,15 @@ Earlier claim · The comparison table labels a microVM safe for unattended use.
 Three Docker walkthroughs distinguish the guest environment from the files shared with it. Test an allowed write and a denied read with synthetic files in each checkout mode. The guides share a publisher and give no local Windows result.
 
 confidence: 3 sources, last-confirmed 2026-12-23 (correlated vendor guidance). [Zed](../raw/2026-12-07-rss-how-to-use-docker-sandboxes-with-zed-and-claude-code.md), [Cline](../raw/2026-12-20-rss-docker-cline-sandbox-isolation.md) and [Claude Code](../raw/2026-12-23-rss-docker-claude-code-sandbox-controls.md).
+
+## Measuring interruptions separately from unsafe actions
+
+DeepMind describes a pre-execution check that uses session provenance, deterministic rules and selective model judgment to allow, ask or deny. Nearly 99% of internal actions reportedly continued uninterrupted. That percentage measures friction. It cannot establish how many unsafe actions escaped.
+
+Entities: Google DeepMind (project), action provenance (concept), approval (decision).
+
+Relationship: Approval decision uses action provenance.
+
+Keep separate counts for harmful actions allowed, legitimate actions blocked and requests for human review. The reported comparisons with a model-only monitor and with existing safeguards use different baselines. Do not combine their reduction factors. See [[agent-evaluation-and-benchmarks]].
+
+confidence: 1 source, last-confirmed 2026-12-24 (vendor assessment, underlying evaluations not independently reviewed). [Source](../raw/2026-12-24-web-deepmind-agent-action-oversight.md)
