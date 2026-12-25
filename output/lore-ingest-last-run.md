@@ -1,45 +1,43 @@
-# Lore daily ingest and compile · 2026-12-24
+# Lore daily ingest and compile · 2026-12-25
 
-2026-12-24T09:05:05-05:00 · Codex ran the Honeyclaw workflow on the existing ingest branch.
+2026-12-25T09:06:08-05:00 · Codex ran the Honeyclaw workflow on the existing ingest branch.
 
-Compiled 15 raw documents into 15 existing articles. Two Unity examples share one article. The Anthropic study informs both retrieval and session memory. No new articles, duplicate pages, merges or full rewrites. Updated the [audit trail](../wiki/indexes/audit.md) and reconciled [1,892 sources](../wiki/indexes/sources.md) with [67 topics](../wiki/indexes/topics.md).
+Compiled **15 new captures into 11 existing articles**. Rebuilt the [source index](../wiki/indexes/sources.md) and [topic catalog](../wiki/indexes/topics.md) with 1,907 documents and 67 topics. Updated the [audit trail](../wiki/indexes/audit.md). No new articles, merges or full rewrites.
 
-## Corrections and version changes
+## Corrections
 
-- [[git-storage-and-version-control-infrastructure#Choosing a Git connectivity check for small pushes]] — Git 2.98 restores the earlier default for following file history.
-- [[unity-3d-and-realtime-vfx-patterns#Keeping feet fixed when sprite frames are trimmed]] — Use a 13-pixel horizontal anchor in the cropped frame and 16 in the restored cell.
-- [[opentelemetry-genai-observability-and-ecosystem#Checking HTTP telemetry after an ASP.NET Core 11 upgrade]] — The old hosting defaults apply before version 11. Exception events still need filtering.
-- [[distributed-systems-patterns#Recovering a lost acceptance response]] — The sample waits total 127.5 seconds before storage latency, despite its one-minute estimate.
-- [[azure-agent-automation-and-identity#Separating registry push and pull permissions]] — The guide’s unique build tag recommendation takes precedence over the public image example.
+- [[unity-3d-and-realtime-vfx-patterns#Separating interaction cost from retained textures]] — The developer found resident note textures despite expecting allocation only on display. The proposed change to Addressables has no measured result.
+- [[dotnet-runtime-and-mobile-2026#Checking redaction rules against emitted fields]] — The sample key falls short of the guide’s minimum. The custom mask also differs from the illustrated output.
+- [[ai-assisted-software-practice#Pinning the comparison for a pull request review]] — The review guide describes the default session first and permits a hosted sandbox in its customization section.
 
-Each entry retains the earlier wording or interpretation with a dated correction and its evidence.
+Each section preserves the earlier statement and gives dated evidence for the correction. Aspire startup and .NET SDK publishing have different runtime selection orders. Both descriptions stand.
 
 ## Gaps and quality
 
-Logged [16 questions](../wiki/indexes/gaps.md#2026-12-24), bringing the total to 1,403. No local gap closed. Reviewed all 13 May query outputs. Their 75 distinct named raw sources already appear in the articles. The recaps and proposed tests added no new durable facts.
+Logged [14 new questions](../wiki/indexes/gaps.md#2026-12-25), bringing the total to 1,417. The existing question about retiring model workarounds covers the video example. No local gap closed. All 13 May query reports revisit indexed evidence. Their 75 distinct named sources already appear in the articles. No additional durable claim qualified for crystallization.
 
-Three sources support checking permissions at execution. Three support checking submission retries separately from worker effects. These are design principles. The individual product details and study results remain provisional.
+Six accounts now support checking generated changes against independent evidence. Three sources support checking files, ports and database isolation separately. Three Microsoft guides support inspecting both exported logs and traces for sensitive content. Use these principles to choose tests. Specific product claims remain provisional.
 
-Flagged the atlas example, the incomplete polling sample and the dated deployment walkthrough. The water benchmark changed two things at once. The proposed Spotify configuration remains speculative. The Factory simulation shows why a separate verification task alone cannot establish reviewer independence. Use these cases to design tests. No engine, service or benchmark was run.
+Flagged the inconsistent samples above, the uncontrolled creative comparison, the promotional memory report and the platform limits of the Godot and touch tests. The broker results cover specific versions. The migration percentages measure different populations. No product, device or service was tested here.
 
-**Privacy and integrity.** The capture filter found no credential values requiring redaction. The compiled notes omit personal biographies, profile links, mailing-list identifiers and credential examples. All 1,892 original documents retained their file hashes.
+**Privacy and integrity.** The repository filters found no credentials requiring redaction. The compiled text omits sample keys, author identifiers and signed image paths. All 1,907 source files retained their original hashes.
 
 **Blockers.** None.
 
-## Sources and updated articles
+## Captures and updated articles
 
-- [2026-12-24-rss-80lv-water-lilies-surfacing-lighting.md](../raw/2026-12-24-rss-80lv-water-lilies-surfacing-lighting.md) → [[technical-art-community-and-talent-signals#Relighting painted surfaces without losing brushwork]]
-- [2026-12-24-rss-github-copilot-reusable-skills.md](../raw/2026-12-24-rss-github-copilot-reusable-skills.md) → [[github-copilot-and-app-token-changes#Finding review pages beyond a changed snippet]]
-- [2026-12-24-rss-github-git-2-98.md](../raw/2026-12-24-rss-github-git-2-98.md) → [[git-storage-and-version-control-infrastructure#Choosing a Git connectivity check for small pushes]]
-- [2026-12-24-rss-infoq-architecture-trends-2026.md](../raw/2026-12-24-rss-infoq-architecture-trends-2026.md) → [[ai-agent-harnesses#Deciding which controls survive a model upgrade]]
-- [2026-12-24-rss-sprite-atlas-pivots-godot-unity-phaser.md](../raw/2026-12-24-rss-sprite-atlas-pivots-godot-unity-phaser.md) → [[unity-3d-and-realtime-vfx-patterns#Keeping feet fixed when sprite frames are trimmed]]
-- [2026-12-24-rss-unity-webgl-water-rendering.md](../raw/2026-12-24-rss-unity-webgl-water-rendering.md) → [[unity-3d-and-realtime-vfx-patterns#Measuring the cost of water reflections]]
-- [2026-12-24-web-anthropic-components-agent-memory.md](../raw/2026-12-24-web-anthropic-components-agent-memory.md) → [[llm-wiki-and-knowledge-formats#When a compiled wiki helps source search]] and [[agent-context-management-and-session-continuity#Checking a remembered rule before reuse]]
-- [2026-12-24-web-aspnet-core-11-otel-http-tags.md](../raw/2026-12-24-web-aspnet-core-11-otel-http-tags.md) → [[opentelemetry-genai-observability-and-ecosystem#Checking HTTP telemetry after an ASP.NET Core 11 upgrade]]
-- [2026-12-24-web-azure-asynchronous-request-reply.md](../raw/2026-12-24-web-azure-asynchronous-request-reply.md) → [[distributed-systems-patterns#Recovering a lost acceptance response]]
-- [2026-12-24-web-azure-container-apps-github-actions.md](../raw/2026-12-24-web-azure-container-apps-github-actions.md) → [[azure-agent-automation-and-identity#Separating registry push and pull permissions]]
-- [2026-12-24-web-deepmind-agent-action-oversight.md](../raw/2026-12-24-web-deepmind-agent-action-oversight.md) → [[ai-coding-agent-security#Measuring interruptions separately from unsafe actions]]
-- [2026-12-24-web-dotnet-ca1873-expensive-logging.md](../raw/2026-12-24-web-dotnet-ca1873-expensive-logging.md) → [[dotnet-runtime-and-mobile-2026#Avoiding work when a log level is disabled]]
-- [2026-12-24-web-harness-ci-egress-controls.md](../raw/2026-12-24-web-harness-ci-egress-controls.md) → [[github-actions-platform-operations#Restricting build traffic on shared hosts]]
-- [2026-12-24-web-jaana-dogan-agent-run-software-company.md](../raw/2026-12-24-web-jaana-dogan-agent-run-software-company.md) → [[multi-agent-architectures#Checking whether a reviewer also wrote the change]]
-- [2026-12-24-web-spotify-outage-kubernetes-controllers.md](../raw/2026-12-24-web-spotify-outage-kubernetes-controllers.md) → [[kubernetes-platform-governance-and-cicd#Protecting autoscaler decisions during a rollout migration]]
+- [2026-12-25-rss-aspire-podman-wslc.md](../raw/2026-12-25-rss-aspire-podman-wslc.md) → [[dotnet-runtime-and-mobile-2026#Choosing the runtime that starts an Aspire container]]
+- [2026-12-25-rss-cosmos-db-emulator-branching.md](../raw/2026-12-25-rss-cosmos-db-emulator-branching.md) → [[cloud-data-platforms-and-analytics#Pairing an emulator fork with its code revision]]
+- [2026-12-25-rss-docker-local-cloud-agent-sandboxes.md](../raw/2026-12-25-rss-docker-local-cloud-agent-sandboxes.md) → [[ai-coding-agent-security#Moving a sandbox across machines]]
+- [2026-12-25-rss-godot-export-ci-checks.md](../raw/2026-12-25-rss-godot-export-ci-checks.md) → [[godot-2026-mobile-and-4-7-cycle#Checking resources against a Godot export preset]]
+- [2026-12-25-rss-unity-game-mechanic-texture-memory.md](../raw/2026-12-25-rss-unity-game-mechanic-texture-memory.md) → [[unity-3d-and-realtime-vfx-patterns#Separating interaction cost from retained textures]]
+- [2026-12-25-web-anthropic-verifying-api-migration.md](../raw/2026-12-25-web-anthropic-verifying-api-migration.md) → [[api-testing-and-verification#Comparing a migration around one model call]]
+- [2026-12-25-web-azure-claim-check.md](../raw/2026-12-25-web-azure-claim-check.md) → [[distributed-systems-patterns#Keeping a claim check valid through redelivery]]
+- [2026-12-25-web-cncf-opentelemetry-message-brokers.md](../raw/2026-12-25-web-cncf-opentelemetry-message-brokers.md) → [[opentelemetry-genai-observability-and-ecosystem#Checking the first outbound call after a broker]]
+- [2026-12-25-web-darrah-testing-claude-skills.md](../raw/2026-12-25-web-darrah-testing-claude-skills.md) → [[ai-agent-harnesses#Testing whether a skill constrains the result]]
+- [2026-12-25-web-dotnet-data-redaction.md](../raw/2026-12-25-web-dotnet-data-redaction.md) → [[dotnet-runtime-and-mobile-2026#Checking redaction rules against emitted fields]]
+- [2026-12-25-web-dotnet-http-client-logging.md](../raw/2026-12-25-web-dotnet-http-client-logging.md) → [[dotnet-runtime-and-mobile-2026#Auditing outgoing HTTP logs by client]]
+- [2026-12-25-web-game-double-tap-regression.md](../raw/2026-12-25-web-game-double-tap-regression.md) → [[ai-assisted-game-development-pipelines#Catching taps that cross a screen transition]]
+- [2026-12-25-web-openai-pull-request-review-agent.md](../raw/2026-12-25-web-openai-pull-request-review-agent.md) → [[ai-assisted-software-practice#Pinning the comparison for a pull request review]]
+- [2026-12-25-web-unity-shader-variant-stripping.md](../raw/2026-12-25-web-unity-shader-variant-stripping.md) → [[unity-3d-and-realtime-vfx-patterns#Detecting a stripped shader variant in a player build]]
+- [2026-12-25-web-unity-urp-render-graph-pass.md](../raw/2026-12-25-web-unity-urp-render-graph-pass.md) → [[unity-3d-and-realtime-vfx-patterns#Finding an unused render graph copy]]

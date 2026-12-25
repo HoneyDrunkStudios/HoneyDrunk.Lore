@@ -447,3 +447,15 @@ Entities: Guardian V2 (project), StarRocks (project), Apache Flink (project), Ap
 Compare matching event IDs across engines on the same time window, including late events and schema changes. Isolate replay outputs before comparing actions. The reported subsecond results cover selected discovery queries and give no general latency guarantee.
 
 confidence: 1 source, last-confirmed 2026-12-23 (secondary account of one deployment). [Source](../raw/2026-12-23-rss-infoq-pinterest-guardian-event-processing.md)
+
+## Pairing an emulator fork with its code revision
+
+In Microsoft’s Linux emulator preview, stopping and sealing a branch makes its data a read-only starting point. A child inherits prior writes. The coordinator must select the corresponding Git commit separately. Session close deletes the local branch data. The preview offers no merge into a live account.
+
+Entities: Azure Cosmos DB vNext emulator (project), sealed fixture (concept), Git revision (concept).
+
+Relationship: A writable fork uses a sealed copy-on-write baseline.
+
+Use synthetic fixtures on a trusted disposable host. Keep the privileged container engine with the coordinator. Stop if a worker lacks its assigned endpoint. Read the inherited value before the first edit, verify the sibling independently and save assertions before teardown.
+
+confidence: 1 source, last-confirmed 2026-12-25 (preview announcement, no local run). [Source](../raw/2026-12-25-rss-cosmos-db-emulator-branching.md)

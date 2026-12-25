@@ -1231,3 +1231,15 @@ confidence: 1 source, last-confirmed 2026-12-24 (Microsoft compatibility notice)
 Earlier claim · Pre-11 hosting defaults suppressed the semantic tags, kept the conventional template and copied an unhandled exception message to `Activity.StatusDescription`.
 
 > superseded-by: [Detailed evidence](../raw/2026-12-24-web-aspnet-core-11-otel-http-tags.md) · 2026-12-24T09:05:05-05:00 · The versioned notice changes the suppression default to false in 11. Error status remains, but hosting leaves the description unset. Inspect the event separately before concluding that exception content is absent.
+
+## Checking the first outbound call after a broker
+
+In Signadot’s December 14 relay run with .NET auto-instrumentation 1.20.0, Confluent.Kafka 2.16.0 consumption produced a new trace and lost baggage. RabbitMQ.Client 7.3.0 preserved trace identity and lost baggage. Both producers passed. A span link can express causality without making the producer context current.
+
+Entities: OpenTelemetry (project), Confluent.Kafka (library), RabbitMQ.Client (library), baggage (concept).
+
+Relationship: Downstream propagation depends-on context active inside the handler.
+
+Send known synthetic headers from an uninstrumented driver. At a neutral sink compare the trace ID, trace state and permitted baggage separately. Repeat after a background handoff and check the next unrelated message for leakage. Keep links for batches with multiple parents.
+
+confidence: 1 source, last-confirmed 2026-12-25 (versioned practitioner test, direct handler calls only). [Source](../raw/2026-12-25-web-cncf-opentelemetry-message-brokers.md)

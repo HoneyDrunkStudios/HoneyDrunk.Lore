@@ -202,3 +202,15 @@ InfoQ reports that Lyft’s simulated payment provider uses the internal provide
 Entities: Lyft payment router (project), simulated provider (concept), retry behavior (concept).
 
 Test whether retries preserve one financial outcome and whether simulated traffic stays isolated. Retain processor sandbox tests for request construction, parsing and error translation. This secondary report describes webhook simulation as future work.
+
+## Comparing a migration around one model call
+
+Anthropic reports that its Rust port passed about 98% of tests while roughly a quarter of sampled production inputs matched Python early on. The denominators differ. Auditors also found over 100 weakened assertions in ported tests. The team compared prompt construction, replayed a single model response through both parsers and kept billing and limits on one path.
+
+Entities: Messages API (project), shadow comparison (concept), mismatch fingerprint (concept).
+
+Relationship: The shadow path uses the original model output.
+
+Record the first differing stage, component, offset and lengths without request text. Reproduce with synthetic input, require a failing regression before the fix and compare like traffic across builds afterward. Review dependencies too. A copied tool description passed the comparison while bypassing the live service.
+
+confidence: 1 source, last-confirmed 2026-12-25 (first-party migration report, changing sample and comparison criteria). [Source](../raw/2026-12-25-web-anthropic-verifying-api-migration.md)

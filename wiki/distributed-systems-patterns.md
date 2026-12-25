@@ -993,3 +993,15 @@ Earlier claim · The sample describes its long poll as timing out after about a 
 The HTTP key associates a repeated request with its original operation. The worker still needs to recognize an effect that succeeded just before a crash. Drop the acceptance response and separately interrupt the worker after its write. Inspect both the number of jobs and the number of business effects. See [[distributed-systems-patterns#Recovering an expired step without repeating its effect]].
 
 confidence: 3 sources, last-confirmed 2026-12-24 (reinforced design guidance from two publishers). [HTTP pattern](../raw/2026-12-24-web-azure-asynchronous-request-reply.md), [message consumers](../raw/2026-12-20-web-azure-idempotent-message-consumers.md) and [durable execution](../raw/2026-12-24-rss-infoq-architecture-trends-2026.md).
+
+## Keeping a claim check valid through redelivery
+
+For oversized or sensitive messages, Microsoft suggests storing the payload first and publishing an identifier after the write succeeds. Authorize the reader separately. A reference can arrive twice or outlive the object. Conversely, a failed publish can leave an object with no message.
+
+Entities: Claim Check (concept), Azure Blob Storage (project), payload retention (decision).
+
+Relationship: Payload retrieval depends-on independent storage authorization.
+
+Assign cleanup ownership, test the latest permitted retry and reconcile abandoned writes. Check that duplicate delivery produces one effect. Prefer inline delivery when size and sensitivity permit it and the extra storage round trip would breach the latency budget. See [[distributed-systems-patterns#Checking retries at two boundaries]].
+
+confidence: 1 source, last-confirmed 2026-12-25 (Microsoft architecture guidance). [Source](../raw/2026-12-25-web-azure-claim-check.md)

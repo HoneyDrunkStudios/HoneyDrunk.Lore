@@ -1703,3 +1703,25 @@ confidence: 1 source, last-confirmed 2026-12-23 (practitioner guidance). [Source
 The [earlier review evidence](#who-verifies-a-generated-change) now has a fourth source. Review a caller, a dependency or an expected result independently of the implementation. A boundary case chosen in advance gives the reviewer a way to detect a mistaken interpretation shared by the code and its tests.
 
 confidence: 4 sources, last-confirmed 2026-12-23 (shared practice, no common effect size). [Meesho](../raw/2026-12-18-rss-openai-meesho-pull-request-review.md), [Claude Code](../raw/2026-12-20-web-claude-code-long-running-sessions.md), [Snyk](../raw/2026-12-20-web-snyk-agent-development-workflow.md) and [testing guide](../raw/2026-12-23-web-addy-osmani-testing-coding-agents.md).
+
+## Pinning the comparison for a pull request review
+
+The guide asks the caller for the PR URL, full commit IDs for the base tip, head and merge base, and the total file count across pages. The reviewer checks base tip, head and count before and after inspection. Refresh the comparison on drift. Report unread paths separately even when the session completes.
+
+Entities: OpenAI code review agent (project), merge base (concept), review scope (decision).
+
+Relationship: Regression analysis uses the merge base and head revision.
+
+Trace the same input through both revisions, identify a reachable caller and look for a guard or test that disproves the finding. Splitting work inside a session differs from starting a second review. The suggested second session sees the first report, so its judgment can be influenced by that draft.
+
+confidence: 1 source, last-confirmed 2026-12-25 (undated vendor guide, no execution verified). [Source](../raw/2026-12-25-web-openai-pull-request-review-agent.md)
+
+Earlier claim · The setup section says the agent runs without a sandbox.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-25-web-openai-pull-request-review-agent.md) · 2026-12-25T09:06:08-05:00 · The customization section explicitly allows a hosted sandbox and identifies no environment as the default. The setup describes the default session. Check the actual environment and read permissions for each review.
+
+### Independent evidence for behavior changes
+
+Two additional accounts reinforce [[ai-assisted-software-practice#Independent checks for generated changes]]. The review guide asks for a reachable caller. The migration report shows why ported assertions need a separate check. For a changed default, keep a caller fixture that omits the argument and run it against both revisions.
+
+confidence: 6 sources, last-confirmed 2026-12-25 (shared review practice, no estimate of defect detection). [Review guide](../raw/2026-12-25-web-openai-pull-request-review-agent.md), [migration](../raw/2026-12-25-web-anthropic-verifying-api-migration.md), [Meesho](../raw/2026-12-18-rss-openai-meesho-pull-request-review.md), [Claude Code](../raw/2026-12-20-web-claude-code-long-running-sessions.md), [Snyk](../raw/2026-12-20-web-snyk-agent-development-workflow.md) and [testing guide](../raw/2026-12-23-web-addy-osmani-testing-coding-agents.md).

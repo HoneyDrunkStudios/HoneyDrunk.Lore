@@ -2,6 +2,10 @@
 
 Auto-maintained by the Ingest and Compile operations. Every file added to `raw/` gets an entry here once it has been ingested.
 
+## Compile coverage: 2026-12-25
+
+Compiled 15 new captures into 11 existing articles. All 1,907 documents have dated entries. All 75 named sources from the 13 query outputs were already cited in the wiki.
+
 ## Compile coverage: 2026-12-24
 
 Added 15 captures to 15 existing articles. All 1,892 raw documents have dated entries. The memory study informs two articles and counts once. No new evidence emerged from the 13 query outputs.
@@ -2439,3 +2443,21 @@ Per-source authority is not tracked here; it is judged at contradiction-resoluti
 - [Your CI Build Can Reach the Entire Internet. It Shouldn't.](../../raw/2026-12-24-web-harness-ci-egress-controls.md) - Restricting build traffic on shared hosts in [[github-actions-platform-operations]]. - ingested 2026-12-24
 - [An agent-run software company](../../raw/2026-12-24-web-jaana-dogan-agent-run-software-company.md) - Checking whether a reviewer also wrote the change in [[multi-agent-architectures]]. - ingested 2026-12-24
 - [Spotify Incident – Sep 29, 2026](../../raw/2026-12-24-web-spotify-outage-kubernetes-controllers.md) - Protecting autoscaler decisions during a rollout migration in [[kubernetes-platform-governance-and-cicd]]. - ingested 2026-12-24
+
+## 2026-12-25
+
+- [Containers without Docker Desktop: Podman, WSLc, and Aspire](../../raw/2026-12-25-rss-aspire-podman-wslc.md) - Choosing the runtime that starts an Aspire container in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-25
+- [Announcing database branching for the Azure Cosmos DB Emulator in public preview!](../../raw/2026-12-25-rss-cosmos-db-emulator-branching.md) - Pairing an emulator fork with its code revision in [[cloud-data-platforms-and-analytics]]. - ingested 2026-12-25
+- [Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run](../../raw/2026-12-25-rss-docker-local-cloud-agent-sandboxes.md) - Moving a sandbox across machines in [[ai-coding-agent-security]]. - ingested 2026-12-25
+- [What the Godot Editor Does Not Tell You Before Export](../../raw/2026-12-25-rss-godot-export-ci-checks.md) - Checking resources against a Godot export preset in [[godot-2026-mobile-and-4-7-cycle]]. - ingested 2026-12-25
+- [3 Ways to Optimize Any Game Mechanic (Plus a Surprise 1.5 GB Unity Memory Bug)](../../raw/2026-12-25-rss-unity-game-mechanic-texture-memory.md) - Separating interaction cost from retained textures in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-25
+- [Migrating our Messages API to Rust](../../raw/2026-12-25-web-anthropic-verifying-api-migration.md) - Comparing a migration around one model call in [[api-testing-and-verification]]. - ingested 2026-12-25
+- [Claim Check pattern](../../raw/2026-12-25-web-azure-claim-check.md) - Keeping a claim check valid through redelivery in [[distributed-systems-patterns]]. - ingested 2026-12-25
+- [When OpenTelemetry context survives a message broker, and when it doesn’t](../../raw/2026-12-25-web-cncf-opentelemetry-message-brokers.md) - Checking the first outbound call after a broker in [[opentelemetry-genai-observability-and-ecosystem]]. - ingested 2026-12-25
+- [My skills were getting in the way](../../raw/2026-12-25-web-darrah-testing-claude-skills.md) - Testing whether a skill constrains the result in [[ai-agent-harnesses]]. - ingested 2026-12-25
+- [Data redaction in .NET](../../raw/2026-12-25-web-dotnet-data-redaction.md) - Checking redaction rules against emitted fields in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-25
+- [HTTP client logging in .NET](../../raw/2026-12-25-web-dotnet-http-client-logging.md) - Auditing outgoing HTTP logs by client in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-25
+- [Two quick taps, two screens: a game bug that got past review](../../raw/2026-12-25-web-game-double-tap-regression.md) - Catching taps that cross a screen transition in [[ai-assisted-game-development-pipelines]]. - ingested 2026-12-25
+- [Code review agent](../../raw/2026-12-25-web-openai-pull-request-review-agent.md) - Pinning the comparison for a pull request review in [[ai-assisted-software-practice]]. - ingested 2026-12-25
+- [Reduce shader variants](../../raw/2026-12-25-web-unity-shader-variant-stripping.md) - Detecting a stripped shader variant in a player build in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-25
+- [Write a render pass using the render graph system in URP](../../raw/2026-12-25-web-unity-urp-render-graph-pass.md) - Finding an unused render graph copy in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-25

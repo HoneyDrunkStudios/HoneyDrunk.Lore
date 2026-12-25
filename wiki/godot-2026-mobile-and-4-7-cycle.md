@@ -215,3 +215,15 @@ The Foundation reports receiving W4’s console porting technology and taking ov
 Entities: Godot console porting middleware (project), console export templates and manufacturer authorization (concepts).
 
 Evidence limit: The ownership transfer is announced. The capture supplies no shipped template, access grant or platform certification.
+
+## Checking resources against a Godot export preset
+
+A scene can resolve in the editor while its preset excludes a required file. Check the configured main scene, autoloads, resource IDs, imports and missing translations on a fresh checkout. The Release Guard author distinguishes success (0), configured errors (1) and invalid invocation or configuration (2). These codes belong to the scanner.
+
+Entities: Godot (project), Release Guard (project), export preset (file).
+
+Relationship: Export coverage depends-on both resolved references and preset inclusion.
+
+Export and launch the actual package. Exercise runtime-built paths and C# references separately. The author reports Linux tests on 4.3 and 4.8, no Windows or macOS trials and no C# parsing. The scanner may write the script class cache.
+
+confidence: 1 source, last-confirmed 2026-12-25 (tool author, limited platform evidence). [Source](../raw/2026-12-25-rss-godot-export-ci-checks.md)

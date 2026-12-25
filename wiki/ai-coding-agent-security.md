@@ -3394,3 +3394,21 @@ Relationship: Approval decision uses action provenance.
 Keep separate counts for harmful actions allowed, legitimate actions blocked and requests for human review. The reported comparisons with a model-only monitor and with existing safeguards use different baselines. Do not combine their reduction factors. See [[agent-evaluation-and-benchmarks]].
 
 confidence: 1 source, last-confirmed 2026-12-24 (vendor assessment, underlying evaluations not independently reviewed). [Source](../raw/2026-12-24-web-deepmind-agent-action-oversight.md)
+
+## Moving a sandbox across machines
+
+Docker describes a dedicated microVM in both locations. Its move command copies the guest filesystem to a new sandbox and leaves the original available. Host mounts, managed secrets and network rules do not transfer. Running processes stop and must restart at the destination. Check copied files for sensitive content before transfer.
+
+Entities: Docker Sandboxes (project), filesystem copy (concept), egress policy (concept).
+
+Relationship: Restarting an agent depends-on destination permissions and available files.
+
+Review the internal clone, reapply destination policy and test a denied request before resuming. The guide describes local method and path restrictions and only network-level filtering in the cloud. Keep a task local if those finer restrictions are essential.
+
+confidence: 1 source, last-confirmed 2026-12-25 (Docker product comparison). [Source](../raw/2026-12-25-rss-docker-local-cloud-agent-sandboxes.md)
+
+### Three independent checks for parallel work
+
+A separate checkout can still use a shared database. Separate ports can still lead to the wrong fixture. Before concurrent tests, write a different synthetic marker through each checkout and verify the intended endpoint and the absence of the sibling marker. See [[cloud-data-platforms-and-analytics#Pairing an emulator fork with its code revision]].
+
+confidence: 3 sources, last-confirmed 2026-12-25 (reinforced distinction between files, ports and data, proposed test). [Workspace](../raw/2026-12-25-rss-docker-local-cloud-agent-sandboxes.md), [ports](../raw/2026-12-25-rss-aspire-podman-wslc.md) and [data](../raw/2026-12-25-rss-cosmos-db-emulator-branching.md).

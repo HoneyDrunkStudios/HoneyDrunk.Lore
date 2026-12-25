@@ -392,3 +392,15 @@ Entities: AptiveXR and Unity (projects), module script (file), applying a scene 
 Use a fixture with one deleted wired step and one new unwired step. Review both before applying, then replay the sequence in each training mode. The guest post describes a team workflow. It gives no independent estimate of time saved or missed references. See [[unity-3d-and-realtime-vfx-patterns]].
 
 confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-rss-unity-vr-training-authoring-tools.md)
+
+## Catching taps that cross a screen transition
+
+A playtest report describes two taps on Next consuming the first shot on the following screen. The game checked that the aim screen was visible and at least 320 ms old. In the separate browser demo, a second tap after a 125 ms wait spent no shot with the guard enabled. A later deliberate tap spent one.
+
+Entities: Pocket Orbit (project), Playwright (library), input guard (concept).
+
+Relationship: A second press after navigation caused an unintended shot.
+
+Replay normal input from a clean load with and without the guard. Check the shot count after each press and bound the delay for legitimate retries. The report separates WebKit touch emulation from a Chromium demo. Tune timing on actual devices.
+
+confidence: 1 source, last-confirmed 2026-12-25 (single developer report, no physical device evidence). [Source](../raw/2026-12-25-web-game-double-tap-regression.md)

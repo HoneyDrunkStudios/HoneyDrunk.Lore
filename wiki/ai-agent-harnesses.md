@@ -2642,3 +2642,15 @@ confidence: 1 source, last-confirmed 2026-12-24 (editorial synthesis, weak evide
 GitHub separates skill instructions from permissions, InfoQ assigns enforcement to the application and DeepMind describes an action check. Together they strengthen the case for testing the actual effect of a denied operation. Confirm the destination stays unchanged even when a skill requests a write. See [[ai-coding-agent-security#Measuring interruptions separately from unsafe actions]].
 
 confidence: 3 sources, last-confirmed 2026-12-24 (shared design principle, no common safety rate). [GitHub](../raw/2026-12-24-rss-github-copilot-reusable-skills.md), [InfoQ](../raw/2026-12-24-rss-infoq-architecture-trends-2026.md) and [DeepMind](../raw/2026-12-24-web-deepmind-agent-action-oversight.md).
+
+## Testing whether a skill constrains the result
+
+One creator found that a rule intended to prevent broken renders also narrowed the available visual styles. A later brief specified the audience and timing and allowed the model to choose the renderer. The creator preferred the result. The model and brief also changed, and another unconstrained attempt disappointed the same creator.
+
+Entities: Claude (project), rendering constraint (concept), skill revision (decision).
+
+Relationship: The earlier video skill uses an inline SVG restriction.
+
+Keep the audience, model, assets, safety rules and evaluation criteria fixed. Vary one implementation rule across repeated samples. Compare render failures, synchronization and blind preferences before retiring the rule. See [[ai-agent-harnesses#Deciding which controls survive a model upgrade]].
+
+confidence: 1 source, last-confirmed 2026-12-25 (anecdotal, confounded comparison). [Source](../raw/2026-12-25-web-darrah-testing-claude-skills.md)

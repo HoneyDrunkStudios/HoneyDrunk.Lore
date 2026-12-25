@@ -2008,3 +2008,55 @@ Relationship: Log level guard uses IsEnabled.
 Guard an expensive join with `IsEnabled` at the matching level, or pass existing values to a generated logging method as the example does. Moving the join into the argument list of a generated method still evaluates it. Count calls with the level disabled, then enable it and compare the rendered event and structured fields.
 
 confidence: 1 source, last-confirmed 2026-12-24 (Microsoft analyzer reference, no local cost measurement). [Source](../raw/2026-12-24-web-dotnet-ca1873-expensive-logging.md)
+
+## Choosing the runtime that starts an Aspire container
+
+Microsoft describes Aspire probing Docker, Podman and then WSLc. The same AppHost can launch PostgreSQL and Redis on all three. The guide lists WSLc as a Windows CLI without a Docker API or Compose support. A successful AppHost launch leaves tools that require those interfaces untested.
+
+Entities: Aspire (project), Podman (project), WSLc (project), runtime selection (decision).
+
+Relationship: Aspire uses the first running engine in its detection order unless configured explicitly.
+
+Check the selection with `aspire doctor`. If another step loads an image locally, compare its destination with the runtime that starts the container.
+
+confidence: 1 source, last-confirmed 2026-12-25 (Microsoft walkthrough, version sensitive). [Source](../raw/2026-12-25-rss-aspire-podman-wslc.md)
+
+### When a local image appears to be missing
+
+The .NET 11 SDK can choose WSLc first on Windows for local publishing even when Aspire chooses Docker to run the app. The two orders describe different operations. Check both stores before rebuilding. Pin `LocalRegistry` for the SDK and `ASPIRE_CONTAINER_RUNTIME` for Aspire where the steps need to agree. See [[dotnet-runtime-and-mobile-2026#Locating an image after a local SDK publish]].
+
+confidence: 2 sources, last-confirmed 2026-12-25 (inference from separate Microsoft guides). [SDK](../raw/2026-12-19-web-dotnet-sdk-local-container-runtime.md) and [Aspire](../raw/2026-12-25-rss-aspire-podman-wslc.md).
+
+## Checking redaction rules against emitted fields
+
+Microsoft describes erasure as the default fallback for classified data without a matching rule. For application logs, register the provider, enable redaction in logging and classify the fields. Test the configured rule, an unmatched classification and an unclassified control with synthetic values.
+
+Entities: Microsoft.Extensions.Compliance.Redaction (library), data classification (concept), fallback redactor (concept).
+
+Relationship: Redactor selection uses the classification set.
+
+Inspect structured fields as well as rendered text. The guide marks HmacRedactor experimental and scopes correlation by key ID. Keep key material outside examples and check the installed package before relying on this API.
+
+confidence: 1 source, last-confirmed 2026-12-25 (Microsoft guide dated August 2025, inconsistent examples). [Source](../raw/2026-12-25-web-dotnet-data-redaction.md)
+
+Earlier claim · The guide presents its literal JSON key as usable configuration and illustrates a five-character mask.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-25-web-dotnet-data-redaction.md) · 2026-12-25T09:06:08-05:00 · The literal is 36 characters while the guide requires at least 44 Base64 characters. The custom redactor returns a four-character constant. Prefer the stated key requirement and the implemented mask length over those examples.
+
+## Auditing outgoing HTTP logs by client
+
+Microsoft describes a global registration for factory clients and a builder overload for one client. Extended logging replaces existing client loggers. The documented defaults use strict route parameter redaction, leave bodies off and select no headers or query parameters. Query selection is marked experimental.
+
+Entities: Microsoft.Extensions.Http.Diagnostics (library), IHttpClientFactory (concept), client scope (decision).
+
+Relationship: Extended client logging depends-on a registered redactor provider.
+
+Configure one named client and compare it with an untouched control. Inspect structured tags on success and failure, including custom enrichment. Verify required diagnostics survive logger replacement. A byte cap limits buffering but cannot make the captured prefix safe.
+
+confidence: 1 source, last-confirmed 2026-12-25 (Microsoft guide dated February 2026). [Source](../raw/2026-12-25-web-dotnet-http-client-logging.md)
+
+### Checking privacy at the destination
+
+A masked route alone cannot establish that an exported event is safe. Send different synthetic markers in a route, a classified field and an exception. Search the structured log and the exported trace event independently. See [[opentelemetry-genai-observability-and-ecosystem#Checking HTTP telemetry after an ASP.NET Core 11 upgrade]].
+
+confidence: 3 sources, last-confirmed 2026-12-25 (reinforced inspection practice across three Microsoft documents). [Redaction](../raw/2026-12-25-web-dotnet-data-redaction.md), [client logging](../raw/2026-12-25-web-dotnet-http-client-logging.md) and [server telemetry](../raw/2026-12-24-web-aspnet-core-11-otel-http-tags.md).

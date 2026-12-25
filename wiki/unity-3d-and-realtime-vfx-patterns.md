@@ -2783,3 +2783,43 @@ Relationship: Unity port uses Clearwater wave techniques.
 Hold the camera and time of day fixed. Move a bright object off screen to expose the fallback. Measure waves, caustics and reflections independently. The reported 5.2 to 5.7 ms change on an RTX 3060 at 1080p includes another optimization, so the 0.5 ms difference measures the combined change.
 
 confidence: 1 source, last-confirmed 2026-12-24 (one development build with a confounding optimization). [Source](../raw/2026-12-24-rss-unity-webgl-water-rendering.md)
+
+## Separating interaction cost from retained textures
+
+The developer kept immediate visual feedback while scoring the cleaned area after interaction on a 128 × 128 mask. A 4096 × 4096 source has 1,024 times as many samples. That ratio describes work size. The report provides no equivalent frame-time speedup.
+
+Entities: Donut Panic (project), ScriptableObject (concept), texture residency (concept).
+
+Relationship: The note catalog uses persistent references to localized textures.
+
+Profile scoring latency and completion errors near the threshold. Separately compare retained textures before and after loading and releasing the notes. The reported 1.5 GB covers standard textures in one snapshot. Addressables was a proposed experiment with no measured saving.
+
+confidence: 1 source, last-confirmed 2026-12-25 (promotional case study, weak attribution of total memory). [Source](../raw/2026-12-25-rss-unity-game-mechanic-texture-memory.md)
+
+Earlier claim · The developer expected note textures to allocate graphics memory only once drawn.
+
+> superseded-by: [Detailed evidence](../raw/2026-12-25-rss-unity-game-mechanic-texture-memory.md) · 2026-12-25T09:06:08-05:00 · The reported snapshot showed resident textures referenced through long-lived note definitions across scenes. For this build, inspect reachable assets before assuming unused images cost nothing.
+
+## Detecting a stripped shader variant in a player build
+
+Unity warns that a material can silently use a similar surviving variant. Enable strict matching while checking the player. Specify the entire keyword set, including the blank option when present. A build profile can override the global graphics settings.
+
+Entities: Unity 6000.3 (project), shader keyword set (concept), build profile (file).
+
+Relationship: Variant selection uses the active build profile overrides.
+
+Capture runtime material and keyword combinations for each target. Exercise each transition under strict matching before comparing size and load time. The manual warns against using a `shader_feature` keyword to switch branches at runtime.
+
+confidence: 1 source, last-confirmed 2026-12-25 (Unity 6000.3 manual). [Source](../raw/2026-12-25-web-unity-shader-variant-stripping.md)
+
+## Finding an unused render graph copy
+
+Unity’s URP example declares the source read and destination attachment during RecordRenderGraph. The registered rendering function issues the blit later. The renderer feature enqueues the pass per camera. The sample deliberately retains an otherwise unused output for Frame Debugger inspection.
+
+Entities: Universal Render Pipeline (library), texture handle (concept), pass culling (concept).
+
+Relationship: The copy pass uses the active camera color texture.
+
+Leave culling enabled for normal use and identify the downstream reader. Compare a frame with that reader against one without it. The debug override can keep unnecessary work alive. Check camera selection before attributing repeated copies to one pass.
+
+confidence: 1 source, last-confirmed 2026-12-25 (Unity 6000.3 manual, illustrative debug pass). [Source](../raw/2026-12-25-web-unity-urp-render-graph-pass.md)

@@ -2,6 +2,10 @@
 
 Questions the wiki cannot currently answer. Populated by the Query operation when synthesis falls short, and by the Lint operation when entities are referenced but lack a backing page.
 
+## Compile status: 2026-12-25
+
+Added 14 questions to the previous 1,403 for a total of 1,417. The December 24 question about removing model-specific instructions also covers [[ai-agent-harnesses#Testing whether a skill constrains the result]]. No local question closed.
+
 ## Compile status: 2026-12-24
 
 Added 16 questions to the previous 1,387 for a total of 1,403. Retrieval quality and stale memory reuse need separate tests. No local question closed.
@@ -1896,3 +1900,20 @@ Reconciled 1034 dated gap entries alongside the current 67-page catalog at 2026-
 - Across published changes, how often did an approver contribute to the patch, and which independently tested artifacts fail when consumed together? - surfaced 2026-12-24 - context: [[multi-agent-architectures#Checking whether a reviewer also wrote the change]], [capture](../../raw/2026-12-24-web-jaana-dogan-agent-run-software-company.md).
 - After changing workload kind, does repeated synchronization preserve autoscaler changes, and can the service drain a login backlog while reconciliation continues? - surfaced 2026-12-24 - context: [[kubernetes-platform-governance-and-cicd#Protecting autoscaler decisions during a rollout migration]], [capture](../../raw/2026-12-24-web-spotify-outage-kubernetes-controllers.md).
 - When a rule changes between sessions, how often does a transcript check prevent stale advice, and what does that check cost? - surfaced 2026-12-24 - context: [[agent-context-management-and-session-continuity#Checking a remembered rule before reuse]], [capture](../../raw/2026-12-24-web-anthropic-components-agent-memory.md).
+
+## 2026-12-25
+
+- On a Windows host with multiple runtimes, can the AppHost start the exact locally published image without a registry pull? - surfaced 2026-12-25 - context: [[dotnet-runtime-and-mobile-2026#Choosing the runtime that starts an Aspire container]], [capture](../../raw/2026-12-25-rss-aspire-podman-wslc.md).
+- Can one branch keep verifying writes while a sibling is sealed, with the child reading the correct prior state and every endpoint removed at teardown? - surfaced 2026-12-25 - context: [[cloud-data-platforms-and-analytics#Pairing an emulator fork with its code revision]], [capture](../../raw/2026-12-25-rss-cosmos-db-emulator-branching.md).
+- After a sandbox copy, which files remain on each side, and can the destination enforce the required outbound restrictions before any agent restarts? - surfaced 2026-12-25 - context: [[ai-coding-agent-security#Moving a sandbox across machines]], [capture](../../raw/2026-12-25-rss-docker-local-cloud-agent-sandboxes.md).
+- Does a clean build distinguish a broken preset from a scanner error, and can the shipped entry scene load dynamic resources in each locale? - surfaced 2026-12-25 - context: [[godot-2026-mobile-and-4-7-cycle#Checking resources against a Godot export preset]], [capture](../../raw/2026-12-25-rss-godot-export-ci-checks.md).
+- How much texture memory remains after leaving a localized note scene, and does changing only the loading strategy release it? - surfaced 2026-12-25 - context: [[unity-3d-and-realtime-vfx-patterns#Separating interaction cost from retained textures]], [capture](../../raw/2026-12-25-rss-unity-game-mechanic-texture-memory.md).
+- Can a synthetic replay catch a changed tool description or usage field while recording one billable effect and no message text? - surfaced 2026-12-25 - context: [[api-testing-and-verification#Comparing a migration around one model call]], [capture](../../raw/2026-12-25-web-anthropic-verifying-api-migration.md).
+- Which component reclaims unpublished payloads while keeping valid delayed and duplicate deliveries readable for the full retry window? - surfaced 2026-12-25 - context: [[distributed-systems-patterns#Keeping a claim check valid through redelivery]], [capture](../../raw/2026-12-25-web-azure-claim-check.md).
+- Which pinned consumers preserve permitted baggage through a background handoff and clear it before the next message? - surfaced 2026-12-25 - context: [[opentelemetry-genai-observability-and-ecosystem#Checking the first outbound call after a broker]], [capture](../../raw/2026-12-25-web-cncf-opentelemetry-message-brokers.md).
+- Which emitted fields retain a synthetic marker under missing, combined and unmatched classifications, and does each sink produce the expected result? - surfaced 2026-12-25 - context: [[dotnet-runtime-and-mobile-2026#Checking redaction rules against emitted fields]], [capture](../../raw/2026-12-25-web-dotnet-data-redaction.md).
+- Does enabling extended logging for one client preserve expected diagnostics and exclude sensitive markers from tags, exceptions and other clients? - surfaced 2026-12-25 - context: [[dotnet-runtime-and-mobile-2026#Auditing outgoing HTTP logs by client]], [capture](../../raw/2026-12-25-web-dotnet-http-client-logging.md).
+- Which navigation transitions consume a second press on real devices, and how soon can a deliberate retry succeed with the guard enabled? - surfaced 2026-12-25 - context: [[ai-assisted-game-development-pipelines#Catching taps that cross a screen transition]], [capture](../../raw/2026-12-25-web-game-double-tap-regression.md).
+- Does the review stop when the base or head moves, and can it account for unread paths beyond the first page? - surfaced 2026-12-25 - context: [[ai-assisted-software-practice#Pinning the comparison for a pull request review]], [capture](../../raw/2026-12-25-web-openai-pull-request-review-agent.md).
+- Which runtime keyword transitions lose an exact match under each shipping profile, and what build savings remain after restoring required variants? - surfaced 2026-12-25 - context: [[unity-3d-and-realtime-vfx-patterns#Detecting a stripped shader variant in a player build]], [capture](../../raw/2026-12-25-web-unity-shader-variant-stripping.md).
+- With normal culling enabled, does the copy survive only for cameras with a real reader, and does the reader see the expected color? - surfaced 2026-12-25 - context: [[unity-3d-and-realtime-vfx-patterns#Finding an unused render graph copy]], [capture](../../raw/2026-12-25-web-unity-urp-render-graph-pass.md).
