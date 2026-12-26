@@ -1005,3 +1005,33 @@ Relationship: Payload retrieval depends-on independent storage authorization.
 Assign cleanup ownership, test the latest permitted retry and reconcile abandoned writes. Check that duplicate delivery produces one effect. Prefer inline delivery when size and sensitivity permit it and the extra storage round trip would breach the latency budget. See [[distributed-systems-patterns#Checking retries at two boundaries]].
 
 confidence: 1 source, last-confirmed 2026-12-25 (Microsoft architecture guidance). [Source](../raw/2026-12-25-web-azure-claim-check.md)
+
+## Tracing a webhook through a retained stream
+
+The n8n example validates a webhook and writes it to Kafka before acknowledging receipt. Independent consumer groups can resume from saved positions. Ordering applies within a partition. A low lag reading cannot establish that an external action succeeded. Execution history cannot reveal an event that never arrived.
+
+Entities: n8n (project), Apache Kafka (project), consumer offset (concept).
+
+Relationship: Recovery after receipt depends-on durable storage and the retention window.
+
+Test three failures separately. Reconcile a missing delivery against sender records, replay a lost acknowledgment with the same event ID and check that an older alert cannot undo a later recovery. Choose a retained stream when readers need independent replay.
+
+confidence: 1 source, last-confirmed 2026-12-26 (n8n architecture example, sender retry policy varies). [Source](../raw/2026-12-26-rss-n8n-event-streaming-webhooks.md)
+
+### Checking the effect after replay
+
+Four documents support testing duplicate delivery at the destination. Interrupt processing after the write and before acknowledgment, then redeliver. Check the final business record and the number of external effects. Broker deduplication may expire before recovery.
+
+confidence: 4 sources, last-confirmed 2026-12-26 (reinforced practice across two publishers, transport guarantees vary). [Webhook example](../raw/2026-12-26-rss-n8n-event-streaming-webhooks.md), [queue buffering](../raw/2026-12-15-web-azure-queue-based-load-leveling.md), [outbox](../raw/2026-12-03-web-implement-the-transactional-outbox-pattern-by-using-azure-cosmos-db.md) and [consumer recovery](../raw/2026-12-20-web-azure-idempotent-message-consumers.md).
+
+## Sharing outbound capacity across workers
+
+Microsoft’s batch example buffers work durably and grants each processor temporary shares of downstream throughput. As leases expire, the processor reduces both dequeue and send rates. The quota may count bytes or request units, so equal batch sizes can consume unequal capacity.
+
+Entities: Azure Blob Storage (project), capacity lease (concept), retry budget (concept).
+
+Relationship: Each worker’s permitted rate depends-on the capacity shares it currently holds.
+
+Count retries and interactive traffic against the same total or allocate bounded shares. Honor Retry-After and spread releases across the interval. Test lease loss during a backlog. Measure in-flight concurrency separately when long calls saturate the worker.
+
+confidence: 1 source, last-confirmed 2026-12-26 (Azure design guidance, sample lease sizes are illustrative). [Source](../raw/2026-12-26-web-azure-rate-limiting-pattern.md)

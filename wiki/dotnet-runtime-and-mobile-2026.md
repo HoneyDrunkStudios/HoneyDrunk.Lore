@@ -2060,3 +2060,27 @@ confidence: 1 source, last-confirmed 2026-12-25 (Microsoft guide dated February 
 A masked route alone cannot establish that an exported event is safe. Send different synthetic markers in a route, a classified field and an exception. Search the structured log and the exported trace event independently. See [[opentelemetry-genai-observability-and-ecosystem#Checking HTTP telemetry after an ASP.NET Core 11 upgrade]].
 
 confidence: 3 sources, last-confirmed 2026-12-25 (reinforced inspection practice across three Microsoft documents). [Redaction](../raw/2026-12-25-web-dotnet-data-redaction.md), [client logging](../raw/2026-12-25-web-dotnet-http-client-logging.md) and [server telemetry](../raw/2026-12-24-web-aspnet-core-11-otel-http-tags.md).
+
+## Testing the instant an entry expires
+
+Microsoft’s sample cache accepts an entry only while UTC now is strictly earlier than expiry. Its test jumps from insertion to one minute past expiry. That test would also pass if the comparison incorrectly allowed equality.
+
+Entities: Microsoft.Extensions.TimeProvider.Testing (library), FakeTimeProvider (concept), cache expiry (concept).
+
+Relationship: The sample cache uses the injected TimeProvider for both insertion and lookup.
+
+Start at a fixed UTC instant. Read one tick before the deadline, advance one tick and read again. Expect a hit followed by a miss. Run a separate case past the deadline. Bind delays and timers to the same provider and dispose timers after the test.
+
+confidence: 1 source, last-confirmed 2026-12-26 (Microsoft sample, equality follows from its comparison). [Source](../raw/2026-12-26-web-dotnet-fake-time-provider-tests.md)
+
+## Diagnosing state shared by factory clients
+
+Microsoft describes a separate dependency injection scope for each pooled handler. Multiple requests can share that scope and its cookies. A singleton holding a typed client can retain an old handler across DNS changes. A second plain registration can disconnect a typed client from its configured name.
+
+Entities: IHttpClientFactory (concept), HttpRequestMessage.Options (concept), typed client registration (decision).
+
+Relationship: IHttpClientFactory uses a handler scope that can span multiple incoming requests.
+
+Pass request-specific values with the message. Reuse one handler across two synthetic callers and check for carryover. Resolve typed clients through the real container and verify the intended base address for each. For HTTP/1.1 bursts, measure connections per handler before setting a limit.
+
+confidence: 1 source, last-confirmed 2026-12-26 (Microsoft troubleshooting guide, factory-created clients only). [Source](../raw/2026-12-26-web-dotnet-httpclientfactory-troubleshooting.md)

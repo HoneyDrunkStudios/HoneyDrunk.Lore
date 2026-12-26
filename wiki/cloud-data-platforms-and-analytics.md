@@ -459,3 +459,15 @@ Relationship: A writable fork uses a sealed copy-on-write baseline.
 Use synthetic fixtures on a trusted disposable host. Keep the privileged container engine with the coordinator. Stop if a worker lacks its assigned endpoint. Read the inherited value before the first edit, verify the sibling independently and save assertions before teardown.
 
 confidence: 1 source, last-confirmed 2026-12-25 (preview announcement, no local run). [Source](../raw/2026-12-25-rss-cosmos-db-emulator-branching.md)
+
+## Separating retrieval scores from semantic ranking
+
+Microsoft announced general availability of semantic reranking and full-text score projection on November 17. Projection exposes the lexical score in query results. A separate inference call reorders supplied candidates against a task or query. The announcement puts weighted BM25 enhancements on the 2027 roadmap.
+
+Entities: Azure Cosmos DB for NoSQL (project), BM25 (concept), semantic reranking (concept).
+
+Relationship: Semantic reranking uses candidates returned by full-text, vector or hybrid search.
+
+For a missed document, inspect the candidate set first. A reranker cannot recover a document it never received. Freeze that set and compare top results with human judgments, then measure the extra latency and cost. Enablement and caller access need separate checks.
+
+confidence: 1 source, last-confirmed 2026-12-26 (Microsoft announcement, no local relevance measurement). [Source](../raw/2026-12-26-rss-cosmos-db-reranking-bm25-scores.md)

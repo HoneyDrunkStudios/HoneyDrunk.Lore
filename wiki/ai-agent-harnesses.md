@@ -2654,3 +2654,15 @@ Relationship: The earlier video skill uses an inline SVG restriction.
 Keep the audience, model, assets, safety rules and evaluation criteria fixed. Vary one implementation rule across repeated samples. Compare render failures, synchronization and blind preferences before retiring the rule. See [[ai-agent-harnesses#Deciding which controls survive a model upgrade]].
 
 confidence: 1 source, last-confirmed 2026-12-25 (anecdotal, confounded comparison). [Source](../raw/2026-12-25-web-darrah-testing-claude-skills.md)
+
+## Preserving message authority through translation
+
+Pydantic describes translations that drop a mid-run instruction, downgrade it to user text or move it ahead of earlier decisions. Its SDK attaches origin and authority to message parts and can append state changes as they occur. The article presents tracing across entire agent teams as future work.
+
+Entities: Pydantic AI (library), CapabilityPart (concept), message provenance (concept), Pax (project).
+
+Relationship: The harness uses source and authority fields to distinguish operator instructions, user input and external data.
+
+Send a harmless rule change between two decisions and an untrusted document containing instruction-like text. Compare order, attribution and resulting behavior at each supported endpoint. Reject a route that silently changes authority. Keep authorization checks outside the model.
+
+confidence: 1 source, last-confirmed 2026-12-26 (vendor engineering account, no independent guarantee of gateway fidelity). [Source](../raw/2026-12-26-web-pydantic-trustworthy-agent-primitives.md)

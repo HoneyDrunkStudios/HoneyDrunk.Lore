@@ -2,6 +2,10 @@
 
 Auto-maintained by the Ingest and Compile operations. Every file added to `raw/` gets an entry here once it has been ingested.
 
+## Compile coverage: 2026-12-26
+
+Compiled 15 new captures into 10 existing articles. All 1,922 documents have dated entries. The 13 query reports repeat previously indexed evidence.
+
 ## Compile coverage: 2026-12-25
 
 Compiled 15 new captures into 11 existing articles. All 1,907 documents have dated entries. All 75 named sources from the 13 query outputs were already cited in the wiki.
@@ -2461,3 +2465,21 @@ Per-source authority is not tracked here; it is judged at contradiction-resoluti
 - [Code review agent](../../raw/2026-12-25-web-openai-pull-request-review-agent.md) - Pinning the comparison for a pull request review in [[ai-assisted-software-practice]]. - ingested 2026-12-25
 - [Reduce shader variants](../../raw/2026-12-25-web-unity-shader-variant-stripping.md) - Detecting a stripped shader variant in a player build in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-25
 - [Write a render pass using the render graph system in URP](../../raw/2026-12-25-web-unity-urp-render-graph-pass.md) - Finding an unused render graph copy in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-25
+
+## 2026-12-26
+
+- [Improve search relevance with semantic reranking and BM25 score projection in Azure Cosmos DB](../../raw/2026-12-26-rss-cosmos-db-reranking-bm25-scores.md) - Separating retrieval scores from semantic ranking in [[cloud-data-platforms-and-analytics]]. - ingested 2026-12-26
+- [Adding custom CodeQL queries to Code Scanning](../../raw/2026-12-26-rss-github-custom-codeql-configuration.md) - Verifying the effective CodeQL configuration in [[github-actions-platform-operations]]. - ingested 2026-12-26
+- [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](../../raw/2026-12-26-rss-huggingface-qwen4-harness-adapters.md) - Comparing Qwen4 adapter checkpoints at matched effort in [[agent-evaluation-and-benchmarks]]. - ingested 2026-12-26
+- [Event Streaming vs. Webhooks: Which Fits Your Architecture?](../../raw/2026-12-26-rss-n8n-event-streaming-webhooks.md) - Tracing a webhook through a retained stream in [[distributed-systems-patterns]]. - ingested 2026-12-26
+- [How to Maintain an Open Source GitHub Project with n8n](../../raw/2026-12-26-rss-n8n-github-maintenance-workflows.md) - Separating pull request triage from review in [[ai-assisted-software-practice]]. - ingested 2026-12-26
+- [Profiling a Unity Mobile Game's Memory Before a Holiday Content Drop](../../raw/2026-12-26-rss-unity-mobile-memory-release-checks.md) - Measuring memory after three event rounds in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-26
+- [Turning a real METAR into a playable night shift (Unity, C#)](../../raw/2026-12-26-rss-unity-weather-simulation-metars.md) - Turning weather reports into playable shifts in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-26
+- [Rate Limiting pattern](../../raw/2026-12-26-web-azure-rate-limiting-pattern.md) - Sharing outbound capacity across workers in [[distributed-systems-patterns]]. - ingested 2026-12-26
+- [Testing with FakeTimeProvider](../../raw/2026-12-26-web-dotnet-fake-time-provider-tests.md) - Testing the instant an entry expires in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-26
+- [Common IHttpClientFactory usage issues](../../raw/2026-12-26-web-dotnet-httpclientfactory-troubleshooting.md) - Diagnosing state shared by factory clients in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-26
+- [Configuring OpenID Connect in Azure](../../raw/2026-12-26-web-github-actions-azure-oidc.md) - Matching GitHub subjects to Azure federation in [[azure-agent-automation-and-identity]]. - ingested 2026-12-26
+- [Your product is a feature of Claude. It doesn’t have to be](../../raw/2026-12-26-web-posthog-distribution-through-ai-assistants.md) - Measuring activation after assistant referrals in [[mcp-tool-governance-and-app-surfaces]]. - ingested 2026-12-26
+- [Bitter Lesson-proof primitives for building trustworthy agents](../../raw/2026-12-26-web-pydantic-trustworthy-agent-primitives.md) - Preserving message authority through translation in [[ai-agent-harnesses]]. - ingested 2026-12-26
+- [Enable the GPU Resident Drawer in URP](../../raw/2026-12-26-web-unity-urp-gpu-resident-drawer.md) - Verifying GPU Resident Drawer participation in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-26
+- [Render Graph Viewer window reference for URP](../../raw/2026-12-26-web-unity-urp-render-graph-viewer.md) - Following a texture through the Render Graph Viewer in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-26

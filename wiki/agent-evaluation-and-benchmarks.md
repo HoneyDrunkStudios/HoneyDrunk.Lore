@@ -2090,3 +2090,15 @@ Entities: incident.io data brain (project), reference query (concept), answerabi
 Pair a proposed guidance fix with a failing case and compare repeated trials on the same cases and model. Inspect the reference definition when a schema changes. The full sweep changed both case mix and some reference answers, so its reported gain cannot isolate the effect of guidance.
 
 confidence: 1 source, last-confirmed 2026-12-23 (internal evaluation retrospective). [Source](../raw/2026-12-23-web-incident-io-agent-evaluation-verdicts.md)
+
+## Comparing Qwen4 adapter checkpoints at matched effort
+
+Hugging Face reports that step 120 cut output tokens per solved attempt by 28% while average solve rate fell 12.8 percentage points. At the selected step 140 the changes were −19% and −0.4 points across six benchmark and effort combinations. At low effort on Terminal-Bench the estimated change was −4.5 points, with a 95% bootstrap interval from −10.7 to +1.9.
+
+Entities: Qwen4-35B-A3B (project), Pi (project), LoRA (concept), checkpoint selection (decision).
+
+Relationship: The Pi adapter uses a frozen base and averages separate training losses for three reasoning levels.
+
+Score all commonly graded tasks, including timeouts. Report efficiency on shared successes separately from total spend including failures. The headline compares high effort against low. The paired tables match effort. Neither establishes equal accuracy or a local cost saving. Audit access to published solutions during evaluation.
+
+confidence: 1 source, last-confirmed 2026-12-26 (author benchmark, three attempts per task and some Terminal-Bench solution lookups). [Source](../raw/2026-12-26-rss-huggingface-qwen4-harness-adapters.md)

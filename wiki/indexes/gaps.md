@@ -2,6 +2,10 @@
 
 Questions the wiki cannot currently answer. Populated by the Query operation when synthesis falls short, and by the Lint operation when entities are referenced but lack a backing page.
 
+## Compile status: 2026-12-26
+
+Added 14 questions to the previous 1,417 for a total of 1,431. The December 25 question about a camera’s downstream reader also covers [[unity-3d-and-realtime-vfx-patterns#Following a texture through the Render Graph Viewer]]. No local question closed.
+
 ## Compile status: 2026-12-25
 
 Added 14 questions to the previous 1,403 for a total of 1,417. The December 24 question about removing model-specific instructions also covers [[ai-agent-harnesses#Testing whether a skill constrains the result]]. No local question closed.
@@ -1917,3 +1921,20 @@ Reconciled 1034 dated gap entries alongside the current 67-page catalog at 2026-
 - Does the review stop when the base or head moves, and can it account for unread paths beyond the first page? - surfaced 2026-12-25 - context: [[ai-assisted-software-practice#Pinning the comparison for a pull request review]], [capture](../../raw/2026-12-25-web-openai-pull-request-review-agent.md).
 - Which runtime keyword transitions lose an exact match under each shipping profile, and what build savings remain after restoring required variants? - surfaced 2026-12-25 - context: [[unity-3d-and-realtime-vfx-patterns#Detecting a stripped shader variant in a player build]], [capture](../../raw/2026-12-25-web-unity-shader-variant-stripping.md).
 - With normal culling enabled, does the copy survive only for cameras with a real reader, and does the reader see the expected color? - surfaced 2026-12-25 - context: [[unity-3d-and-realtime-vfx-patterns#Finding an unused render graph copy]], [capture](../../raw/2026-12-25-web-unity-urp-render-graph-pass.md).
+
+## 2026-12-26
+
+- On the same judged queries, how many misses occur before reranking, and what top-five gain remains at the measured inference cost and latency? - surfaced 2026-12-26 - context: [[cloud-data-platforms-and-analytics#Separating retrieval scores from semantic ranking]], [capture](../../raw/2026-12-26-rss-cosmos-db-reranking-bm25-scores.md).
+- Does each build mode run the expected local pack, and which fixture results disappear between analysis and the published report? - surfaced 2026-12-26 - context: [[github-actions-platform-operations#Verifying the effective CodeQL configuration]], [capture](../../raw/2026-12-26-rss-github-custom-codeql-configuration.md).
+- Which effort and checkpoint meet our solve-rate floor on unseen tasks after counting failed attempts, tool time and input tokens? - surfaced 2026-12-26 - context: [[agent-evaluation-and-benchmarks#Comparing Qwen4 adapter checkpoints at matched effort]], [capture](../../raw/2026-12-26-rss-huggingface-qwen4-harness-adapters.md).
+- Can we distinguish a missing webhook, a persisted event awaiting consumption and a completed action whose acknowledgment was lost? - surfaced 2026-12-26 - context: [[distributed-systems-patterns#Tracing a webhook through a retained stream]], [capture](../../raw/2026-12-26-rss-n8n-event-streaming-webhooks.md).
+- How often would metadata alone reject a permitted change, including a refactor described as a new integration? - surfaced 2026-12-26 - context: [[ai-assisted-software-practice#Separating pull request triage from review]], [capture](../../raw/2026-12-26-rss-n8n-github-maintenance-workflows.md).
+- On each minimum device, which objects survive repeated returns to the menu, and how much resident memory remains available at the event peak? - surfaced 2026-12-26 - context: [[unity-3d-and-realtime-vfx-patterns#Measuring memory after three event rounds]], [capture](../../raw/2026-12-26-rss-unity-mobile-memory-release-checks.md).
+- Do identical reports produce explainable shifts across month boundaries and leave playable landing windows under sustained wind? - surfaced 2026-12-26 - context: [[unity-3d-and-realtime-vfx-patterns#Turning weather reports into playable shifts]], [capture](../../raw/2026-12-26-rss-unity-weather-simulation-metars.md).
+- When one worker loses its lease during retries, does aggregate usage stay within the downstream quota while interactive requests still progress? - surfaced 2026-12-26 - context: [[distributed-systems-patterns#Sharing outbound capacity across workers]], [capture](../../raw/2026-12-26-web-azure-rate-limiting-pattern.md).
+- Which caches, delays or timers still observe wall time when a test advances the injected clock exactly to expiry? - surfaced 2026-12-26 - context: [[dotnet-runtime-and-mobile-2026#Testing the instant an entry expires]], [capture](../../raw/2026-12-26-web-dotnet-fake-time-provider-tests.md).
+- Can two callers reuse a handler without sharing state, and do new clients pick up the intended endpoint after rotation? - surfaced 2026-12-26 - context: [[dotnet-runtime-and-mobile-2026#Diagnosing state shared by factory clients]], [capture](../../raw/2026-12-26-web-dotnet-httpclientfactory-troubleshooting.md).
+- Which deployment jobs still depend on an old or customized subject, and do untrusted branches fail before receiving cloud access? - surfaced 2026-12-26 - context: [[azure-agent-automation-and-identity#Matching GitHub subjects to Azure federation]], [capture](../../raw/2026-12-26-web-github-actions-azure-oidc.md).
+- How do activation and repeat use compare across clients after matching signup intent and the connector version actually available? - surfaced 2026-12-26 - context: [[mcp-tool-governance-and-app-surfaces#Measuring activation after assistant referrals]], [capture](../../raw/2026-12-26-web-posthog-distribution-through-ai-assistants.md).
+- Which provider routes preserve who supplied each update and when it became effective through replay, compaction and handoff? - surfaced 2026-12-26 - context: [[ai-agent-harnesses#Preserving message authority through translation]], [capture](../../raw/2026-12-26-web-pydantic-trustworthy-agent-primitives.md).
+- Which repeated meshes enter Hybrid Batch Group on each target, and does the CPU saving justify the added build time? - surfaced 2026-12-26 - context: [[unity-3d-and-realtime-vfx-patterns#Verifying GPU Resident Drawer participation]], [capture](../../raw/2026-12-26-web-unity-urp-gpu-resident-drawer.md).

@@ -220,6 +220,7 @@ Azure's May 2026 agent/developer tooling signal is that agent automation is movi
 - Microsoft Foundry Build 2026 positions hosted agents as a managed runtime for framework-agnostic production agents, including session sandboxing, durable state/file access, long-running agents, routines, and deployment into Microsoft Teams / Microsoft 365 Copilot. confidence: 1 Microsoft Foundry source, last-confirmed 2026-06-04. [source: raw/2026-06-04-web-microsoft-foundry-blog-build-and-run-agents-at-scale-with-microsoft-fo.md]
 - Foundry autopilot agents are described as independently acting agents with Entra Agent ID, email address, Microsoft Teams presence, org-chart placement, attribution, auditability, and governance through Agent 365. confidence: 1 Microsoft Foundry source, last-confirmed 2026-06-04. [source: raw/2026-06-04-web-microsoft-foundry-blog-build-and-run-agents-at-scale-with-microsoft-fo.md]
 - Azure Cosmos DB's 2026 Build release makes several agent/data capabilities GA or preview: MCP Toolkit GA, Agent Kit GA, Agent Memory Toolkit public preview, Semantic Reranking public preview, Linux Emulator GA, GSIs GA, Per-Partition Automatic Failover GA, Distributed Transactions preview, and Azure Backup preview. confidence: 1 Microsoft Azure Cosmos DB source, last-confirmed 2026-06-04. [source: raw/2026-06-04-web-azure-cosmos-db-blog-announced-at-ms-build-2026-azure-cosmos-db-mcp-to.md]
+  - superseded-by: [[cloud-data-platforms-and-analytics#Separating retrieval scores from semantic ranking]] · 2026-12-26T09:04:38-05:00 · The November 17 release announcement supersedes the June preview designation for semantic reranking alone. The other Build statuses remain dated history. confidence: 1 source, last-confirmed 2026-12-26. [November announcement](../raw/2026-12-26-rss-cosmos-db-reranking-bm25-scores.md)
 - Per-Partition Automatic Failover lets Cosmos DB fail over only affected partitions during regional disruption, while unaffected partitions continue operating; this strengthens Cosmos DB as agent memory/retrieval infrastructure for mission-critical workloads. confidence: 1 Microsoft Azure Cosmos DB source, last-confirmed 2026-06-04. [source: raw/2026-06-04-web-azure-cosmos-db-blog-announced-at-ms-build-2026-azure-cosmos-db-mcp-to.md]
 
 ### Typed entities
@@ -2508,3 +2509,21 @@ confidence: 1 source, last-confirmed 2026-12-24 (dated Microsoft walkthrough). [
 Earlier claim · The public registry example deploys a mutable `latest` tag.
 
 > superseded-by: [Detailed evidence](../raw/2026-12-24-web-azure-container-apps-github-actions.md) · 2026-12-24T09:05:05-05:00 · For a separately built image, the guide’s explicit cache and revision guidance supersedes the illustrative tag. Use a unique build tag and verify the resolved digest. A tag alone does not establish immutable content.
+
+## Matching GitHub subjects to Azure federation
+
+GitHub describes ID-bearing default subjects for repositories created, renamed or transferred after July 15, 2026. Older unchanged repositories retain the prior format unless opted in. The guide excludes Enterprise Server from this change. The permission `id-token: write` allows requesting an identity token. Azure separately controls resource access.
+
+Entities: GitHub Actions (project), Microsoft Entra ID (project), federated subject (concept).
+
+Relationship: Azure token exchange depends-on the job’s actual subject and audience matching the configured trust.
+
+Test the intended deployment and a disallowed branch against the environment rules and federation conditions. Inspect only the necessary claim fields. Include customized subjects and check the audience before broadening permissions.
+
+confidence: 1 source, last-confirmed 2026-12-26 (GitHub guide, no live tenant validation). [Source](../raw/2026-12-26-web-github-actions-azure-oidc.md)
+
+### Rechecking trust after a repository change
+
+GitHub’s guidance and two Azure Developer CLI release accounts support checking the actual subject after a rename, transfer or template change. A successful setup command alone cannot establish that Azure will accept the job.
+
+confidence: 3 sources, last-confirmed 2026-12-26 (reinforced configuration check, only GitHub specifies the cutoff). [GitHub](../raw/2026-12-26-web-github-actions-azure-oidc.md), [custom subjects](../raw/2026-06-28-rss-azure-sdk-blog-azure-developer-cli-azd.md) and [immutable subjects](../raw/2026-09-04-rss-azure-blog-azure-developer-cli-azd-august-2026.md).

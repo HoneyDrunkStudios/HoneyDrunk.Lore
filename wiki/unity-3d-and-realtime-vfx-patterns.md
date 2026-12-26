@@ -2823,3 +2823,51 @@ Relationship: The copy pass uses the active camera color texture.
 Leave culling enabled for normal use and identify the downstream reader. Compare a frame with that reader against one without it. The debug override can keep unnecessary work alive. Check camera selection before attributing repeated copies to one pass.
 
 confidence: 1 source, last-confirmed 2026-12-25 (Unity 6000.3 manual, illustrative debug pass). [Source](../raw/2026-12-25-web-unity-urp-render-graph-pass.md)
+
+## Measuring memory after three event rounds
+
+The studio checklist takes snapshots on the lowest supported phones after startup downloads, during the event and back at the menu after three rounds. A matched scene across releases helps estimate new content costs. The two menu snapshots within one build expose assets worth tracing.
+
+Entities: Unity Memory Profiler (library), Addressables (library), retained assets (concept).
+
+Relationship: The release check uses both a previous build and a return to the original menu.
+
+Inspect references to surviving atlases, audio, render textures and Addressables handles, including early exits. Repeat the loop to separate a warm cache from accumulating objects. Derive headroom from device measurements. The proposed 15% margin is a studio target.
+
+confidence: 1 source, last-confirmed 2026-12-26 (practitioner checklist, no device traces or measured detection rate). [Source](../raw/2026-12-26-rss-unity-mobile-memory-release-checks.md)
+
+## Turning weather reports into playable shifts
+
+The developer resolves the report day against adjacent months, stops before trends or remarks and normalizes wind and visibility units. Without a fresh observation the game hides the weather option. It caps steady crosswind and permits up to three temporary gusts that can interrupt landings.
+
+Entities: Unity (project), METAR (concept), difficulty cap (decision).
+
+Relationship: The shift generator uses a validated observation and applies separate gameplay limits.
+
+Save the observation and the derived shift separately. Replay month rollover, split visibility, stale reports and prolonged high wind. Check that the player can still land between disruptions. The thresholds belong to this game and have no operational aviation use.
+
+confidence: 1 source, last-confirmed 2026-12-26 (AI-assisted studio account, parser and balance unverified). [Source](../raw/2026-12-26-rss-unity-weather-simulation-metars.md)
+
+## Verifying GPU Resident Drawer participation
+
+Unity’s URP guide requires Forward+, compute support outside OpenGL ES, the SRP Batcher, Instanced Drawing and retained BatchRendererGroup variants. Ineligible objects fall back to ordinary drawing. Keeping all those variants increases build time.
+
+Entities: Unity 6000.3 (project), Universal Render Pipeline (library), BatchRendererGroup (concept).
+
+Relationship: GPU Resident Drawer uses BatchRendererGroup for eligible Mesh Renderers.
+
+Use the Frame Debugger to find Hybrid Batch Group draws for repeated meshes. Compare CPU render time, SetPass calls and build duration with the feature off and on in the same player scene. Keep the required variants when testing shader stripping.
+
+confidence: 1 source, last-confirmed 2026-12-26 (Unity 6000.3 manual, performance depends on the scene). [Source](../raw/2026-12-26-web-unity-urp-gpu-resident-drawer.md)
+
+## Following a texture through the Render Graph Viewer
+
+Unity’s viewer distinguishes a culled pass from a merged pass and exposes reasons a merge failed. On a texture row, dotted cells precede creation, gray marks no access and blank cells follow deallocation. The load and store triangles describe attachment operations separately.
+
+Entities: Unity 6000.3 (project), Render Graph Viewer (project), resource lifetime (concept).
+
+Relationship: The viewer uses the selected target and camera to display pass order and resource access.
+
+Pause on the intended player camera and show culled passes. Trace the destination from its writer to the expected reader. Inspect merge information and load/store actions before inferring wasted copies. Verify actual pixels separately. See [[unity-3d-and-realtime-vfx-patterns#Finding an unused render graph copy]].
+
+confidence: 1 source, last-confirmed 2026-12-26 (Unity 6000.3 viewer reference, no frame captured). [Source](../raw/2026-12-26-web-unity-urp-render-graph-viewer.md)

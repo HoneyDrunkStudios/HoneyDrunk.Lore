@@ -1721,3 +1721,19 @@ Relationship: Harness CI uses Traceable for policy decisions.
 Inventory destinations first. Compare permitted and denied paths using synthetic data and verify trust separately in the host, container and language runtime. Review logs and allowed uploads separately. This account describes Harness Cloud and supplies no evidence of equivalent behavior on GitHub runners.
 
 confidence: 1 source, last-confirmed 2026-12-24 (vendor design account, enforcement unverified). [Source](../raw/2026-12-24-web-harness-ci-egress-controls.md)
+
+## Verifying the effective CodeQL configuration
+
+GitHub shows a repository-local query pack alongside a built-in suite. A project can keep the pack local. With a manual build, the article filters reported SARIF after analysis. That removes visible findings while leaving the analyzed input unchanged.
+
+Entities: CodeQL (project), codeql-config.yml (file), QL pack (library), SARIF (concept).
+
+Relationship: Advanced setup uses the configuration passed to the initialization step.
+
+Inspect the effective suite and pack list, then compare unfiltered and published reports on a known fixture. Check the build includes generated code. For central defaults, see [[github-actions-platform-operations#2026-08-13 compile additions: CodeQL default setup configuration at scale]].
+
+confidence: 1 source, last-confirmed 2026-12-26 (GitHub walkthrough with an incomplete first excerpt). [Source](../raw/2026-12-26-rss-github-custom-codeql-configuration.md)
+
+Earlier claim · The first configuration excerpt is described as selecting both the extended suite and local queries.
+
+> superseded-by: [Complete configuration under “Write a CodeQL query”](../raw/2026-12-26-rss-github-custom-codeql-configuration.md#write-a-codeql-query-and-upload-it-to-your-repository) · 2026-12-26T09:04:38-05:00 · The short excerpt contains only exclusions. The later example explicitly selects both under `queries`. Use that list to check intent.

@@ -252,6 +252,7 @@ MCP adoption is moving from “connect any server” toward governed, portable t
 - Foundry Toolboxes give agents a managed endpoint for tool types, with skills as versioned project-scoped catalog entries discoverable as MCP resources and tool search for selecting task-relevant tools instead of exposing the full surface. confidence: 1 Microsoft Foundry source, last-confirmed 2026-06-04. [source: raw/2026-06-04-web-microsoft-foundry-blog-build-and-run-agents-at-scale-with-microsoft-fo.md]
 - Foundry IQ is generally available as a knowledge layer behind Foundry agents, unifying Work IQ, Fabric IQ, Azure SQL, File Search, and MCP sources behind a retrieval endpoint; this makes retrieval sources part of the governed tool surface. confidence: 1 Microsoft Foundry source, last-confirmed 2026-06-04. [source: raw/2026-06-04-web-microsoft-foundry-blog-build-and-run-agents-at-scale-with-microsoft-fo.md]
 - Azure Cosmos DB Build 2026 announcements reinforce that database MCP governance is expanding beyond connection: MCP Toolkit is GA, Agent Kit adds 100+ coding-agent best-practice rules, Agent Memory Toolkit is in public preview, and semantic reranking improves RAG retrieval quality. confidence: 1 Microsoft Azure Cosmos DB source, last-confirmed 2026-06-04. [source: raw/2026-06-04-web-azure-cosmos-db-blog-announced-at-ms-build-2026-azure-cosmos-db-mcp-to.md]
+  - superseded-by: [[cloud-data-platforms-and-analytics#Separating retrieval scores from semantic ranking]] · 2026-12-26T09:04:38-05:00 · The November guidance qualifies the June quality claim. Gains depend on the retrieved candidates and workload. Measure relevance before assuming an improvement. confidence: 1 source, last-confirmed 2026-12-26. [November announcement](../raw/2026-12-26-rss-cosmos-db-reranking-bm25-scores.md)
 - Cosmos DB Global Secondary Indexes are GA and can isolate query/vector/full-text workloads from transactional source containers, which matters when agents use operational databases for retrieval or memory. confidence: 1 Microsoft Azure Cosmos DB source, last-confirmed 2026-06-04. [source: raw/2026-06-04-web-azure-cosmos-db-blog-announced-at-ms-build-2026-azure-cosmos-db-mcp-to.md]
 
 ### Typed entities
@@ -1624,3 +1625,15 @@ Entities: n8n Agents (project), guardrail scope (concept), tool approval (decisi
 Exercise user input, replies, tool arguments and tool results separately with synthetic data. Inspect the session record for each block, redaction or review. Test tool approval independently of content classification. The announcement gives no detection rate for model checks.
 
 confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-rss-n8n-agent-guardrails.md)
+
+## Measuring activation after assistant referrals
+
+PostHog reports that the share of new organizations sending data within two weeks was 30% for Cursor, 14% for Claude Code, 9% for ChatGPT and 65% for its website. It also reports that a plugin fix waited weeks in a review queue. The article supplies no cohort sizes or adjustment for differences in signup intent.
+
+Entities: PostHog (project), connector distribution (concept), activation window (concept).
+
+Relationship: PostHog uses first data sent as an activation measure for each referral channel.
+
+Track the referring client, installed version and first successful use over the same window. Compare direct signups with assisted signups at similar intent. Check for stale listings and delayed releases before changing distribution priorities.
+
+confidence: 1 source, last-confirmed 2026-12-26 (first-party observations, weak evidence for causation or transfer). [Source](../raw/2026-12-26-web-posthog-distribution-through-ai-assistants.md)

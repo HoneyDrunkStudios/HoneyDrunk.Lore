@@ -1725,3 +1725,15 @@ Earlier claim · The setup section says the agent runs without a sandbox.
 Two additional accounts reinforce [[ai-assisted-software-practice#Independent checks for generated changes]]. The review guide asks for a reachable caller. The migration report shows why ported assertions need a separate check. For a changed default, keep a caller fixture that omits the argument and run it against both revisions.
 
 confidence: 6 sources, last-confirmed 2026-12-25 (shared review practice, no estimate of defect detection). [Review guide](../raw/2026-12-25-web-openai-pull-request-review-agent.md), [migration](../raw/2026-12-25-web-anthropic-verifying-api-migration.md), [Meesho](../raw/2026-12-18-rss-openai-meesho-pull-request-review.md), [Claude Code](../raw/2026-12-20-web-claude-code-long-running-sessions.md), [Snyk](../raw/2026-12-20-web-snyk-agent-development-workflow.md) and [testing guide](../raw/2026-12-23-web-addy-osmani-testing-coding-agents.md).
+
+## Separating pull request triage from review
+
+The maintainer’s classifier reads author, title and description. It leaves ambiguous contributions open and a separate workflow step supplies fixed comment text. A second workflow saves weekly traffic within GitHub’s reported 14-day window. Package managers and CI also contribute clones.
+
+Entities: CodeCompanion.nvim (project), n8n (project), closure policy (decision).
+
+Relationship: The workflow uses a structured classification and a separately configured closure switch.
+
+Replay past submissions without posting or closing anything. Include a misleading title and a refactor of an existing adapter. Compare the classification with a maintainer’s reading of the diff. For traffic, retain the observation interval and avoid counting cloners as active people.
+
+confidence: 1 source, last-confirmed 2026-12-26 (maintainer account on the vendor blog, no error rate). [Source](../raw/2026-12-26-rss-n8n-github-maintenance-workflows.md)
