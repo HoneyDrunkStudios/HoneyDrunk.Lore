@@ -2,6 +2,10 @@
 
 Questions the wiki cannot currently answer. Populated by the Query operation when synthesis falls short, and by the Lint operation when entities are referenced but lack a backing page.
 
+## Compile status: 2026-12-27
+
+Retained all 1,431 dated questions. No new questions surfaced and none closed.
+
 ## Compile status: 2026-12-26
 
 Added 14 questions to the previous 1,417 for a total of 1,431. The December 25 question about a camera’s downstream reader also covers [[unity-3d-and-realtime-vfx-patterns#Following a texture through the Render Graph Viewer]]. No local question closed.
