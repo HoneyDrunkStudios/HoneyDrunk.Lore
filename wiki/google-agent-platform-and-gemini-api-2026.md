@@ -564,3 +564,15 @@ Per-user retrieval depends-on user identity; federated connectors use Keystore; 
 ### Decision and quality notes
 
 First-party architecture guide; linked runnable repository not inspected or executed. No tokens, authorization codes, callback states or user identifiers copied. Retry side effects, browser origin checks and tenant isolation require tests. Source-specific claims remain provisional; repeated captures and derived queries add no independent support. Open question: Which two-user/two-tenant fixture verifies ACL separation, popup origin/state validation, pending-credential ownership, token revocation, denied consent and duplicate-safe same-session retry? See [[indexes/gaps]].
+
+## Recognizing a paused Gemini Enterprise handoff
+
+Google’s example returns HTTP 200 from v1 `streamAssist` while a custom agent still awaits handoff confirmation. Its managed A2A 0.3.0 HTTP+JSON endpoint can invoke that agent directly. A later pause for input or authorization can still return a task when asynchronous handling is enabled.
+
+Entities: Gemini Enterprise (project), ADK (library), Agent2Agent (concept), per-agent sharing (concept).
+
+Relationship: Restricted invocation depends-on caller permissions and agent sharing. Reading the custom agent card uses broader privileges than sending a message.
+
+With an ordinary caller, verify a shared agent responds and an unshared restricted agent returns HTTP 403. Handle a task separately from a final message. Avoid granting management rights just to fetch the card, since they bypass sharing checks.
+
+confidence: 1 source, last-confirmed 2026-12-28 (Google guide for registered custom agents, built-in agents vary). [Source](../raw/2026-12-28-rss-google-gemini-enterprise-a2a.md)

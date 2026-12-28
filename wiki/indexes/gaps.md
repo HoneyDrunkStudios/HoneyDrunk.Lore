@@ -2,6 +2,10 @@
 
 Questions the wiki cannot currently answer. Populated by the Query operation when synthesis falls short, and by the Lint operation when entities are referenced but lack a backing page.
 
+## Compile status: 2026-12-28
+
+Added 12 questions for a total of 1,443. None closed. The December 25 question about runtime keywords covers [[unity-3d-and-realtime-vfx-patterns#Choosing how a shader keyword switches branches]] and [[unity-3d-and-realtime-vfx-patterns#Tracing variants from the build to a player frame]]. The October 17 upgrade question covers [[unity-3d-and-realtime-vfx-patterns#Replaying player actions across an engine upgrade]].
+
 ## Compile status: 2026-12-27
 
 Retained all 1,431 dated questions. No new questions surfaced and none closed.
@@ -1942,3 +1946,18 @@ Reconciled 1034 dated gap entries alongside the current 67-page catalog at 2026-
 - How do activation and repeat use compare across clients after matching signup intent and the connector version actually available? - surfaced 2026-12-26 - context: [[mcp-tool-governance-and-app-surfaces#Measuring activation after assistant referrals]], [capture](../../raw/2026-12-26-web-posthog-distribution-through-ai-assistants.md).
 - Which provider routes preserve who supplied each update and when it became effective through replay, compaction and handoff? - surfaced 2026-12-26 - context: [[ai-agent-harnesses#Preserving message authority through translation]], [capture](../../raw/2026-12-26-web-pydantic-trustworthy-agent-primitives.md).
 - Which repeated meshes enter Hybrid Batch Group on each target, and does the CPU saving justify the added build time? - surfaced 2026-12-26 - context: [[unity-3d-and-realtime-vfx-patterns#Verifying GPU Resident Drawer participation]], [capture](../../raw/2026-12-26-web-unity-urp-gpu-resident-drawer.md).
+
+## 2026-12-28
+
+- Which repositories have push protection enabled for the listed Anthropic credentials, and who verifies revocation after a partner alert? - surfaced 2026-12-28 - context: [[ai-coding-agent-security#Distinguishing secret alerts from blocked pushes]], [capture](../../raw/2026-12-28-rss-github-anthropic-baseten-secret-scanning.md).
+- Can a caller without card access handle a mid-turn authorization request, and does the proxy deny that caller access to an unshared agent? - surfaced 2026-12-28 - context: [[google-agent-platform-and-gemini-api-2026#Recognizing a paused Gemini Enterprise handoff]], [capture](../../raw/2026-12-28-rss-google-gemini-enterprise-a2a.md).
+- How often does each router choose the wrong action on independently labeled turns, and what are the matched median and tail latencies? - surfaced 2026-12-28 - context: [[agent-evaluation-and-benchmarks#Scoring route choices independently of model agreement]], [capture](../../raw/2026-12-28-rss-ibm-granite-switch-agent-routing.md).
+- Can an operator replay a quarantined event after deduplication history expires without duplicating a write or reversing a later cancellation? - surfaced 2026-12-28 - context: [[distributed-systems-patterns#Recovering an event after duplicate history expires]], [capture](../../raw/2026-12-28-rss-n8n-event-driven-workflow-automation.md).
+- At matched resolution and locale, which combat cues disappear only in background captures and which are also unreadable during play? - surfaced 2026-12-28 - context: [[unity-3d-and-realtime-vfx-patterns#Comparing a saved HUD frame with gameplay]], [capture](../../raw/2026-12-28-rss-unity-hud-capture-validation.md).
+- For projects above the allowance, does a labeled partial export improve first use and paid conversion compared with a higher full-export allowance? - surfaced 2026-12-28 - context: [[creator-business-models#Measuring the first usable export]], [capture](../../raw/2026-12-28-rss-unity-text-extractor-free-tier.md).
+- Which shared resource saturates first during a dependency stall, and how much reserved capacity keeps unrelated calls within their latency target? - surfaced 2026-12-28 - context: [[distributed-systems-patterns#Reserving capacity for unaffected callers]], [capture](../../raw/2026-12-28-web-azure-bulkhead-isolation.md).
+- After a worker stops between write and settlement, can a second worker return the correct correlated result without repeating the effect? - surfaced 2026-12-28 - context: [[azure-service-bus-and-functions-messaging#Separating queue ownership from completion]], [capture](../../raw/2026-12-28-web-azure-competing-consumers.md).
+- Which producers may lose queued or incoming items, and do observed drop counts and drained IDs agree during saturation and shutdown? - surfaced 2026-12-28 - context: [[dotnet-runtime-and-mobile-2026#Choosing what a full channel discards]], [capture](../../raw/2026-12-28-web-dotnet-channels-backpressure.md).
+- Which disabled log sites still perform I/O or formatting, and does moving the guard preserve the enabled event’s category and fields? - surfaced 2026-12-28 - context: [[dotnet-runtime-and-mobile-2026#Guarding expensive log arguments]], [capture](../../raw/2026-12-28-web-dotnet-library-logging.md).
+- Does the release check reject a different artifact and fail when provenance exists but the required SBOM predicate is missing? - surfaced 2026-12-28 - context: [[github-actions-platform-operations#Verifying the artifact and the SBOM separately]], [capture](../../raw/2026-12-28-web-github-actions-build-attestations.md).
+- Do all release paths share the intended concurrency group, and which environments need a deployment object for an approval app? - surfaced 2026-12-28 - context: [[github-actions-platform-operations#Separating environment approvals from deployment records]], [capture](../../raw/2026-12-28-web-github-actions-deployment-controls.md).

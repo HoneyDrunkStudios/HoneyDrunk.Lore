@@ -1737,3 +1737,33 @@ confidence: 1 source, last-confirmed 2026-12-26 (GitHub walkthrough with an inco
 Earlier claim · The first configuration excerpt is described as selecting both the extended suite and local queries.
 
 > superseded-by: [Complete configuration under “Write a CodeQL query”](../raw/2026-12-26-rss-github-custom-codeql-configuration.md#write-a-codeql-query-and-upload-it-to-your-repository) · 2026-12-26T09:04:38-05:00 · The short excerpt contains only exclusions. The later example explicitly selects both under `queries`. Use that list to check intent.
+
+## Verifying the artifact and the SBOM separately
+
+GitHub’s binary example identifies a file by path. The image example supplies the fully qualified, untagged image name and a separate digest. An SBOM attestation adds the generated inventory path. The CLI requires an explicit predicate type when verifying that inventory.
+
+Entities: GitHub Actions (project), actions/attest (library), artifact digest (concept), SBOM predicate (concept).
+
+Relationship: Verification uses the expected repository and artifact identity. An SBOM check also depends-on selecting the intended predicate.
+
+Verify the release candidate against its producing repository, then check the expected SPDX or CycloneDX statement. Include a mismatched artifact as a negative control. Review inventory completeness separately. See [[container-supply-chain-and-compliance]].
+
+confidence: 1 source, last-confirmed 2026-12-28 (GitHub guide, repository eligibility and artifacts untested). [Source](../raw/2026-12-28-web-github-actions-build-attestations.md)
+
+## Separating environment approvals from deployment records
+
+With `deployment: false`, GitHub creates no deployment record. Wait timers and required reviews still apply, and the job can access environment secrets once the checks pass. A custom protection app needs a deployment object, so the incompatible job fails. Sharing an environment alone does not serialize jobs.
+
+Entities: GitHub Actions (project), deployment object (concept), concurrency group (concept).
+
+Relationship: Custom approval depends-on a deployment object. Serialization uses a concurrency group shared by every participating workflow.
+
+Check every workflow targeting the same environment. Keep deployment records where protection apps need them and exercise overlapping releases before relying on serialization.
+
+confidence: 1 source, last-confirmed 2026-12-28 (GitHub deployment guide, custom rules described as preview). [Source](../raw/2026-12-28-web-github-actions-deployment-controls.md)
+
+### Pending releases in the same group
+
+The deployment example replaces an older pending run with the newest one. The May changelog separately documents an opt-in queue of up to 100 pending runs with `queue: max` and cancellation of running work disabled or unset. The example omits that option, so both descriptions apply to different configurations.
+
+confidence: 2 sources, last-confirmed 2026-12-28 (one GitHub example and one GitHub feature notice). [Deployment example](../raw/2026-12-28-web-github-actions-deployment-controls.md) and [queue option](../raw/2026-05-16-rss-github-changelog-actions-github-actions-concurrency-groups-now-allow-l.md).

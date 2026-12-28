@@ -2,6 +2,10 @@
 
 Auto-maintained by the Ingest and Compile operations. Every file added to `raw/` gets an entry here once it has been ingested.
 
+## Compile coverage: 2026-12-28
+
+Compiled 15 new captures into nine existing articles. All 1,937 raw documents have one dated entry each. The 13 query reports supplied no new evidence.
+
 ## Compile coverage: 2026-12-27
 
 Each of the 1,922 raw documents has one dated entry. No new captures were present. The 13 query reports supplied no new evidence.
@@ -2487,3 +2491,21 @@ Per-source authority is not tracked here; it is judged at contradiction-resoluti
 - [Bitter Lesson-proof primitives for building trustworthy agents](../../raw/2026-12-26-web-pydantic-trustworthy-agent-primitives.md) - Preserving message authority through translation in [[ai-agent-harnesses]]. - ingested 2026-12-26
 - [Enable the GPU Resident Drawer in URP](../../raw/2026-12-26-web-unity-urp-gpu-resident-drawer.md) - Verifying GPU Resident Drawer participation in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-26
 - [Render Graph Viewer window reference for URP](../../raw/2026-12-26-web-unity-urp-render-graph-viewer.md) - Following a texture through the Render Graph Viewer in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-26
+
+## 2026-12-28
+
+- [Secret scanning adds Anthropic and Baseten detectors](../../raw/2026-12-28-rss-github-anthropic-baseten-secret-scanning.md) - Distinguishing secret alerts from blocked pushes in [[ai-coding-agent-security]]. - ingested 2026-12-28
+- [Beyond the chat window: Calling Gemini Enterprise agents with A2A](../../raw/2026-12-28-rss-google-gemini-enterprise-a2a.md) - Recognizing a paused Gemini Enterprise handoff in [[google-agent-platform-and-gemini-api-2026]]. - ingested 2026-12-28
+- [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](../../raw/2026-12-28-rss-ibm-granite-switch-agent-routing.md) - Scoring route choices independently of model agreement in [[agent-evaluation-and-benchmarks]]. - ingested 2026-12-28
+- [How Event-Driven Workflow Automation Works in Production](../../raw/2026-12-28-rss-n8n-event-driven-workflow-automation.md) - Recovering an event after duplicate history expires in [[distributed-systems-patterns]]. - ingested 2026-12-28
+- [Capturing Unity boss fights without losing the HUD in the fog](../../raw/2026-12-28-rss-unity-hud-capture-validation.md) - Comparing a saved HUD frame with gameplay in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-28
+- [3 people signed up for my Unity tool and never used it — my free tier was broken](../../raw/2026-12-28-rss-unity-text-extractor-free-tier.md) - Measuring the first usable export in [[creator-business-models]]. - ingested 2026-12-28
+- [Bulkhead pattern](../../raw/2026-12-28-web-azure-bulkhead-isolation.md) - Reserving capacity for unaffected callers in [[distributed-systems-patterns]]. - ingested 2026-12-28
+- [Competing Consumers pattern](../../raw/2026-12-28-web-azure-competing-consumers.md) - Separating queue ownership from completion in [[azure-service-bus-and-functions-messaging]]. - ingested 2026-12-28
+- [System.Threading.Channels library](../../raw/2026-12-28-web-dotnet-channels-backpressure.md) - Choosing what a full channel discards in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-28
+- [Logging guidance for .NET library authors](../../raw/2026-12-28-web-dotnet-library-logging.md) - Guarding expensive log arguments in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-28
+- [Using artifact attestations to establish provenance for builds](../../raw/2026-12-28-web-github-actions-build-attestations.md) - Verifying the artifact and the SBOM separately in [[github-actions-platform-operations]]. - ingested 2026-12-28
+- [Deploying with GitHub Actions](../../raw/2026-12-28-web-github-actions-deployment-controls.md) - Separating environment approvals from deployment records in [[github-actions-platform-operations]]. - ingested 2026-12-28
+- [How Unity compiles branching shaders](../../raw/2026-12-28-web-unity-branching-shader-tradeoffs.md) - Choosing how a shader keyword switches branches in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-28
+- [Check how many shader variants you have](../../raw/2026-12-28-web-unity-profile-shader-variants.md) - Tracing variants from the build to a player frame in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-28
+- [Testing a Unity Upgrade: What a Successful Build Does Not Prove](../../raw/2026-12-28-web-unity-upgrade-regression-testing.md) - Replaying player actions across an engine upgrade in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-28

@@ -136,3 +136,15 @@ Private image delivery depends-on routing, DNS and separate authorized identitie
 ### Decision and quality notes
 
 Vendor-hosted pattern, not SKU/network verification for this account. No resources provisioned or access changed. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which scoped deployment rehearsal verifies private registry/data DNS, image pulls, runtime health, least privilege, approval identity and immutable rollback artifacts? See [[indexes/gaps]].
+
+## Separating queue ownership from completion
+
+Competing workers share a queue. PeekLock temporarily hides a message from other workers, but abandonment can expose it again. Parallel workers can finish out of order. Microsoft describes sessions for ordered groups and dead-lettering for repeated failures.
+
+Entities: Azure Service Bus (project), Azure Functions (project), PeekLock (concept), message session (concept).
+
+Relationship: A delivery attempt uses one worker. A reliable result depends-on correlating completion with the request and handling redelivery safely.
+
+Stop a worker after the destination write and before settlement. Check the result when another worker retries. Test ordered sessions separately from duplicate handling. See [[distributed-systems-patterns#Checking the effect after replay]].
+
+confidence: 1 source, last-confirmed 2026-12-28 (Azure pattern, automatic settlement example only). [Source](../raw/2026-12-28-web-azure-competing-consumers.md)

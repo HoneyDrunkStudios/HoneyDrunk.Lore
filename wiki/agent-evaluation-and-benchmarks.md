@@ -2102,3 +2102,15 @@ Relationship: The Pi adapter uses a frozen base and averages separate training l
 Score all commonly graded tasks, including timeouts. Report efficiency on shared successes separately from total spend including failures. The headline compares high effort against low. The paired tables match effort. Neither establishes equal accuracy or a local cost saving. Audit access to published solutions during evaluation.
 
 confidence: 1 source, last-confirmed 2026-12-26 (author benchmark, three attempts per task and some Terminal-Bench solution lookups). [Source](../raw/2026-12-26-rss-huggingface-qwen4-harness-adapters.md)
+
+## Scoring route choices independently of model agreement
+
+IBM reports 85% agreement with its existing model on 1,000 held-out answer-or-route decisions. Its lab median of 3.65 seconds covered a three-adapter turn. The 8.5-second comparison measured the existing routing call alone. The quick-action and routing adapters used internal training examples. In a separate MCP tool experiment, the agent asked for clarification in 67 of 78 ambiguous conversations with the tools and 31 without them.
+
+Entities: Granite Switch 4.1.2 (project), AskIBM (project), route agreement (concept), prompt cache (concept).
+
+Relationship: The AskIBM experiment uses a shared prompt cache for the two custom adapters. The measured timing depends-on which steps the timer includes.
+
+Label disagreements independently and compare identical end-to-end intervals. Count incorrect quick actions separately from unnecessary handoffs. The reported agreement gives no ground-truth error rate.
+
+confidence: 1 source, last-confirmed 2026-12-28 (vendor experiment, custom weights and unequal timing scopes). [Source](../raw/2026-12-28-rss-ibm-granite-switch-agent-routing.md)

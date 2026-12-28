@@ -2871,3 +2871,61 @@ Relationship: The viewer uses the selected target and camera to display pass ord
 Pause on the intended player camera and show culled passes. Trace the destination from its writer to the expected reader. Inspect merge information and load/store actions before inferring wasted copies. Verify actual pixels separately. See [[unity-3d-and-realtime-vfx-patterns#Finding an unused render graph copy]].
 
 confidence: 1 source, last-confirmed 2026-12-26 (Unity 6000.3 viewer reference, no frame captured). [Source](../raw/2026-12-26-web-unity-urp-render-graph-viewer.md)
+
+## Comparing a saved HUD frame with gameplay
+
+In one Unity game, background captures lost countdown contrast against mist. The developer kept the original Canvas binding and read the frame after the world and UI cameras had both drawn.
+
+Entities: Unity (project), Canvas binding (concept), UI camera (concept), frame readback (concept).
+
+Relationship: Capture fidelity depends-on the camera binding and readback timing.
+
+Match resolution, locale and encounter phase. Compare the brightest entrance, first hit and peak combat. If only the saved shot fails, inspect capture timing before editing fog. If both fail, check gameplay contrast. Include the saved character name in the language check.
+
+confidence: 1 source, last-confirmed 2026-12-28 (single developer report, camera setup specific to that game). [Source](../raw/2026-12-28-rss-unity-hud-capture-validation.md)
+
+## Choosing how a shader keyword switches branches
+
+Unity compiles a `dynamic_branch` keyword as a uniform. Use a runtime `if` because a preprocessor check cannot observe the draw-time value. `shader_feature` suits combinations represented by build materials. For a script-controlled switch, `multi_compile` includes combinations beyond those materials and can multiply compilation work.
+
+Entities: Unity 6000.3 (project), dynamic branching (concept), shader variant (concept).
+
+Relationship: Branch selection depends-on when the keyword changes and which variants survive stripping.
+
+For a fog toggle, compare GPU cost on both paths against build time and size. Check runtime-only combinations in the built player before removing variants.
+
+confidence: 1 source, last-confirmed 2026-12-28 (Unity 6000.3 manual, no target GPU measurements). [Source](../raw/2026-12-28-web-unity-branching-shader-tradeoffs.md)
+
+## Tracing variants from the build to a player frame
+
+The `Compiling shader` entries in `Editor.log` show variant counts through filtering and stripping. A development player with shader compilation logging records GPU compilation during exercised paths. Strict matching exposes missing variants with a pink shader and a warning naming the keywords.
+
+Entities: Unity 6000.3 (project), Editor.log (file), strict shader variant matching (concept).
+
+Relationship: The build report uses compile and stripping counts. Runtime coverage depends-on which paths the test visits.
+
+Keep build counts, player warnings and profiler memory measurements separate. Reproduce the transition that caused a warning before restoring the smallest necessary keyword set.
+
+confidence: 1 source, last-confirmed 2026-12-28 (Unity 6000.3 manual, coverage limited to exercised paths). [Source](../raw/2026-12-28-web-unity-profile-shader-variants.md)
+
+### Checking the exact variant after stripping
+
+Three manual pages support the [existing player check](#detecting-a-stripped-shader-variant-in-a-player-build). A nearby variant can hide a missing combination. Run each script-controlled switch under strict matching and record the exact keywords before comparing build savings.
+
+confidence: 3 sources, last-confirmed 2026-12-28 (reinforced within one Unity manual, no independent device result). [Stripping](../raw/2026-12-25-web-unity-shader-variant-stripping.md), [branch selection](../raw/2026-12-28-web-unity-branching-shader-tradeoffs.md) and [runtime checks](../raw/2026-12-28-web-unity-profile-shader-variants.md).
+
+## Replaying player actions across an engine upgrade
+
+Ocean View Games recommends retaining a playable baseline and writing expected outcomes for specific actions. A migrated project can compile while package behavior, controls or rendering have changed. The studio separates device checks and client acceptance from store approval.
+
+Entities: Unity (project), reference build (file), progression recovery (concept), release acceptance (decision).
+
+Relationship: Regression evidence depends-on comparing the same actions across identified builds and devices.
+
+Finish a level, exit, restart and confirm the unlock. Repeat on the upgraded build with an existing save. Record device, OS, build, untested routes and release impact. Treat an observed speedup as provisional until measured under matched conditions.
+
+confidence: 1 source, last-confirmed 2026-12-28 (practitioner checklist, no local migration tested). [Source](../raw/2026-12-28-web-unity-upgrade-regression-testing.md)
+
+Two practitioner accounts support retaining a pre-upgrade build and comparing player-visible outcomes on supported devices. The release owner still needs to define acceptable differences.
+
+confidence: 2 sources, last-confirmed 2026-12-28 (independent practitioner guidance). [October checklist](../raw/2026-10-17-rss-a-unity-upgrade-compiles-fine-that-is-the-problem.md) and [December checklist](../raw/2026-12-28-web-unity-upgrade-regression-testing.md).

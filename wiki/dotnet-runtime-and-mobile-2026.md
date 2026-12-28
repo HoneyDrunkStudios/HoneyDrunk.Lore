@@ -2084,3 +2084,38 @@ Relationship: IHttpClientFactory uses a handler scope that can span multiple inc
 Pass request-specific values with the message. Reuse one handler across two synthetic callers and check for carryover. Resolve typed clients through the real container and verify the intended base address for each. For HTTP/1.1 bursts, measure connections per handler before setting a limit.
 
 confidence: 1 source, last-confirmed 2026-12-26 (Microsoft troubleshooting guide, factory-created clients only). [Source](../raw/2026-12-26-web-dotnet-httpclientfactory-troubleshooting.md)
+
+## Choosing what a full channel discards
+
+For a full bounded channel in default `Wait` mode, `WriteAsync` waits for room and `TryWrite` immediately returns false. `DropWrite` discards the incoming item. `DropNewest` evicts the newest buffered item and `DropOldest` evicts the oldest. The `itemDropped` callback can identify the lost item.
+
+Entities: System.Threading.Channels (library), backpressure (concept), writer completion (concept).
+
+Relationship: Loss behavior depends-on the full mode. Normal shutdown with multiple writers uses a single completion signal after the last producer finishes.
+
+Fill a two-slot channel with A and B and submit C. Expect A/B for DropWrite, A/C for DropNewest and B/C for DropOldest. Drain the retained items with `ReadAllAsync` after completion.
+
+confidence: 1 source, last-confirmed 2026-12-28 (Microsoft API guidance, expected sequences assume no concurrent reads). [Source](../raw/2026-12-28-web-dotnet-channels-backpressure.md)
+
+### Reading after normal writer completion
+
+- The overview says that using a closed channel always throws. [Archived overview](../raw/2026-12-28-web-dotnet-channels-backpressure.md#bounding-strategies)
+- superseded-by: [[dotnet-runtime-and-mobile-2026#Draining a completed channel]] · 2026-12-28T09:04:15-05:00. The same guide’s method descriptions and finite producer example distinguish writer completion from an empty, closed read.
+
+#### Draining a completed channel
+
+On normal completion, let readers consume the remaining items. `ReadAllAsync` ends after the buffer drains. A subsequent `ReadAsync` on the drained channel can throw `ChannelClosedException`. Test faulted completion separately.
+
+confidence: 1 source, last-confirmed 2026-12-28 (method-specific guidance takes precedence over the general note). [Consumer examples](../raw/2026-12-28-web-dotnet-channels-backpressure.md#consumer-patterns) and [multiple producers](../raw/2026-12-28-web-dotnet-channels-backpressure.md#multiple-producers-and-consumers).
+
+## Guarding expensive log arguments
+
+Microsoft recommends `ILogger<T>` for a single emitting class and `ILoggerFactory` when helpers need distinct categories. A generated logging method can check the level only after the caller evaluates its arguments.
+
+Entities: Microsoft.Extensions.Logging (library), logger category (concept), source generation (concept).
+
+Relationship: Avoiding a costly lookup depends-on placing `IsEnabled` before computing the argument. A generated method with `SkipEnabledCheck` relies on the caller for that guard.
+
+Disable the level and count calls to the expensive lookup. Enable it again and verify the category and structured fields. Keep the guard with the lookup when extracting helpers.
+
+confidence: 1 source, last-confirmed 2026-12-28 (Microsoft library guidance, no performance measurement). [Source](../raw/2026-12-28-web-dotnet-library-logging.md)

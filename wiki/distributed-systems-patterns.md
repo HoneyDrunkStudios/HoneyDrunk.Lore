@@ -1035,3 +1035,33 @@ Relationship: Each worker’s permitted rate depends-on the capacity shares it c
 Count retries and interactive traffic against the same total or allocate bounded shares. Honor Retry-After and spread releases across the interval. Test lease loss during a backlog. Measure in-flight concurrency separately when long calls saturate the worker.
 
 confidence: 1 source, last-confirmed 2026-12-26 (Azure design guidance, sample lease sizes are illustrative). [Source](../raw/2026-12-26-web-azure-rate-limiting-pattern.md)
+
+## Recovering an event after duplicate history expires
+
+n8n’s Remove Duplicates node retains limited history. An error workflow can receive execution details without preserving the original event needed for replay. The guide distinguishes repeated delivery of one event from late delivery of a different, older update.
+
+Entities: n8n (project), event version (concept), dead-letter queue (concept).
+
+Relationship: Replay depends-on retaining the original event safely. Ordering uses a version or sequence check alongside the event ID.
+
+Reprocess an order update after the duplicate history expires, then deliver it after cancellation. Check for both a repeated external action and a reversal of the cancellation.
+
+confidence: 1 source, last-confirmed 2026-12-28 (n8n workflow example, retention settings unverified). [Source](../raw/2026-12-28-rss-n8n-event-driven-workflow-automation.md)
+
+### Testing the destination after a worker fails
+
+The [earlier replay check](#checking-the-effect-after-replay) gains support from two more documents. A queue can assign a message to one worker and still deliver it again after a failure. Record the final state and count external writes after retry, including when the first worker finished its write but lost the acknowledgment.
+
+confidence: 6 sources, last-confirmed 2026-12-28 (reinforced across two publishers, delivery settings vary). [Event workflow](../raw/2026-12-28-rss-n8n-event-driven-workflow-automation.md), [competing workers](../raw/2026-12-28-web-azure-competing-consumers.md), [webhooks](../raw/2026-12-26-rss-n8n-event-streaming-webhooks.md), [load leveling](../raw/2026-12-15-web-azure-queue-based-load-leveling.md), [outbox](../raw/2026-12-03-web-implement-the-transactional-outbox-pattern-by-using-azure-cosmos-db.md) and [idempotent consumers](../raw/2026-12-20-web-azure-idempotent-message-consumers.md).
+
+## Reserving capacity for unaffected callers
+
+Microsoft describes two places to isolate capacity. On the client, separate connection pools keep a stalled dependency from occupying every connection. On the service, separate worker pools can reserve capacity for critical callers. Finer partitions can leave capacity idle.
+
+Entities: Azure (project), bulkhead (concept), connection pool (concept).
+
+Relationship: Fault containment depends-on partitioning the resource that actually runs out.
+
+Stall one dependency while sending normal traffic to another. Compare latency and saturation per pool. Check for shared limits further downstream before paying for more partitions.
+
+confidence: 1 source, last-confirmed 2026-12-28 (Azure design guidance, local bottleneck unknown). [Source](../raw/2026-12-28-web-azure-bulkhead-isolation.md)

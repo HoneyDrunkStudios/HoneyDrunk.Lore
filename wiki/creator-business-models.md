@@ -68,3 +68,15 @@ The Acquired NFL episode is a business-history source, not a tooling source. The
 
 ### Quality notes
 - Single self-reported community source; useful as product-pattern signal only. Do not treat product maturity or architecture claims as validated without independent review.
+
+## Measuring the first usable export
+
+The developer reports that a free preview could lead to no CSV at all when a project exceeded the 10,000-character allowance. Three registrations produced no exports. One respondent cited the quota. The developer proposed a larger allowance or partial output and reported no trial comparing them.
+
+Entities: Unity Text Extractor (project), export quota (concept), partial export trial (proposed decision).
+
+Relationship: A first export depends-on the entire project fitting the allowance under the reported all-or-nothing rule.
+
+Measure the share of projects above the allowance, successful first exports and later purchases by project size. Test a clearly labeled partial CSV before inferring that a larger quota improves conversion.
+
+confidence: 1 source, last-confirmed 2026-12-28 (anecdotal, one response cannot explain all three cases). [Source](../raw/2026-12-28-rss-unity-text-extractor-free-tier.md)

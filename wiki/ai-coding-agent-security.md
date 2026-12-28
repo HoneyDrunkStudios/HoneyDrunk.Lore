@@ -3412,3 +3412,15 @@ confidence: 1 source, last-confirmed 2026-12-25 (Docker product comparison). [So
 A separate checkout can still use a shared database. Separate ports can still lead to the wrong fixture. Before concurrent tests, write a different synthetic marker through each checkout and verify the intended endpoint and the absence of the sibling marker. See [[cloud-data-platforms-and-analytics#Pairing an emulator fork with its code revision]].
 
 confidence: 3 sources, last-confirmed 2026-12-25 (reinforced distinction between files, ports and data, proposed test). [Workspace](../raw/2026-12-25-rss-docker-local-cloud-agent-sandboxes.md), [ports](../raw/2026-12-25-rss-aspire-podman-wslc.md) and [data](../raw/2026-12-25-rss-cosmos-db-emulator-branching.md).
+
+## Distinguishing secret alerts from blocked pushes
+
+GitHub’s December 26 notice adds alerts for Anthropic OAuth access and refresh tokens, client secrets, Baseten API keys, LogicMonitor SCIM tokens and Stone transactional production keys. Only the Anthropic entries appear in its list of new default blocks when push protection is enabled. GitHub also reports Baseten keys found in public repositories to the issuer.
+
+Entities: GitHub secret scanning (project), push protection (concept), partner notification (concept).
+
+Relationship: Blocking depends-on the enabled policy and the detector. Partner notification uses a separate reporting path.
+
+Check detection, push rejection and confirmed revocation separately. An issuer notification alone leaves the credential’s status unknown.
+
+confidence: 1 source, last-confirmed 2026-12-28 (GitHub changelog, repository settings unverified). [Source](../raw/2026-12-28-rss-github-anthropic-baseten-secret-scanning.md)
