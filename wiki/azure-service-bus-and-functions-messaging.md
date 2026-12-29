@@ -148,3 +148,15 @@ Relationship: A delivery attempt uses one worker. A reliable result depends-on c
 Stop a worker after the destination write and before settlement. Check the result when another worker retries. Test ordered sessions separately from duplicate handling. See [[distributed-systems-patterns#Checking the effect after replay]].
 
 confidence: 1 source, last-confirmed 2026-12-28 (Azure pattern, automatic settlement example only). [Source](../raw/2026-12-28-web-azure-competing-consumers.md)
+
+## Checking business order inside a message session
+
+Azure’s convoy example assigns each order its own Service Bus `SessionId`. One consumer locks a session and handles messages serially while other orders progress in parallel. The broker preserves enqueue order. Network delays can already have reversed two producer operations before enqueue.
+
+Entities: Azure Service Bus (project), Sequential Convoy (concept), order key (decision).
+
+Relationship: Business order depends-on correct keys and producer sequence checks. A stalled session limits throughput for its own key.
+
+Send the second operation first and inject a poison message on the same order. Check for a detected gap, continued progress on another order and an explicit recovery decision before dependent changes resume. Test duplicate effects separately as in [[azure-service-bus-and-functions-messaging#Separating queue ownership from completion]].
+
+confidence: 1 source, last-confirmed 2026-12-29 (Azure design example, session settings and recovery untested). [Source](../raw/2026-12-29-web-azure-sequential-convoy.md)

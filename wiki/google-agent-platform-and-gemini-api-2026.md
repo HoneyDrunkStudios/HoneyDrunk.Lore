@@ -576,3 +576,19 @@ Relationship: Restricted invocation depends-on caller permissions and agent shar
 With an ordinary caller, verify a shared agent responds and an unshared restricted agent returns HTTP 403. Handle a task separately from a final message. Avoid granting management rights just to fetch the card, since they bypass sharing checks.
 
 confidence: 1 source, last-confirmed 2026-12-28 (Google guide for registered custom agents, built-in agents vary). [Source](../raw/2026-12-28-rss-google-gemini-enterprise-a2a.md)
+
+## Restricting a machine caller to one agent
+
+Google describes a project-level Discovery Engine User grant for API access and an Agent User grant on the chosen restricted agent. An attached service account or a directly federated workload can be the caller. With impersonation the service account receives the agent grant. The preview policy write replaces the whole policy, so preserve its version, etag and existing bindings.
+
+Entities: Gemini Enterprise (project), Workload Identity Federation (concept), agent sharing (concept).
+
+Relationship: The effective agent grant depends-on the identity presented after federation or impersonation.
+
+Use the same ordinary caller for two restricted agents. Expect success on the shared agent and HTTP 403 on the other. Avoid management grants that bypass sharing. After the policy write, verify the previous owner still has access. See [[google-agent-platform-and-gemini-api-2026#Recognizing a paused Gemini Enterprise handoff]].
+
+confidence: 1 source, last-confirmed 2026-12-29 (Google machine identity guide, policy editing described as preview). [Source](../raw/2026-12-29-rss-google-gemini-agent-machine-identities.md)
+
+The two Google guides agree that an ordinary caller should be denied access to an unshared restricted agent. Direct A2A removes the initial handoff prompt. An agent can still pause later for input or consent.
+
+confidence: 2 sources, last-confirmed 2026-12-29 (same publisher for access checks, mid-turn behavior detailed in the second guide). [Machine identities](../raw/2026-12-29-rss-google-gemini-agent-machine-identities.md) and [managed A2A](../raw/2026-12-28-rss-google-gemini-enterprise-a2a.md).

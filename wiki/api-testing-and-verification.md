@@ -214,3 +214,15 @@ Relationship: The shadow path uses the original model output.
 Record the first differing stage, component, offset and lengths without request text. Reproduce with synthetic input, require a failing regression before the fix and compare like traffic across builds afterward. Review dependencies too. A copied tool description passed the comparison while bypassing the live service.
 
 confidence: 1 source, last-confirmed 2026-12-25 (first-party migration report, changing sample and comparison criteria). [Source](../raw/2026-12-25-web-anthropic-verifying-api-migration.md)
+
+## Detecting a successful but incomplete page walk
+
+The n8n HTTP Request node can follow a returned next URL or change a parameter on each request. Its page counter starts at zero. A server can cap the requested size and still return HTTP 200, so a short page alone can be misleading. Offset positions can shift after inserts or deletes.
+
+Entities: n8n (project), continuation cursor (concept), terminal condition (concept).
+
+Relationship: Completion depends-on the endpoint’s end signal. A page budget limits requests independently of that signal.
+
+Test a one-based endpoint with a smaller server cap than requested. Persist the last completed page’s continuation, interrupt the run, then compare the resumed IDs with a known set. Report truncation if a next link remains at the budget limit. Test mutation separately from a stable snapshot.
+
+confidence: 1 source, last-confirmed 2026-12-29 (n8n guide with illustrative endpoints, provider behavior varies). [Source](../raw/2026-12-29-rss-n8n-api-pagination.md)

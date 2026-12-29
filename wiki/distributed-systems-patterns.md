@@ -1065,3 +1065,27 @@ Relationship: Fault containment depends-on partitioning the resource that actual
 Stall one dependency while sending normal traffic to another. Compare latency and saturation per pool. Check for shared limits further downstream before paying for more partitions.
 
 confidence: 1 source, last-confirmed 2026-12-28 (Azure design guidance, local bottleneck unknown). [Source](../raw/2026-12-28-web-azure-bulkhead-isolation.md)
+
+## Checking DNS replication and resolver routing separately
+
+GitHub reports that Excelsior answers internal queries from local PowerDNS state. Lightning Stream merges snapshots through Azure Blob Storage. A separate updater polls the authoritative zone list and reloads the recursor’s forwarding rules. A storage outage can leave an old zone answerable while a new change has yet to arrive.
+
+Entities: Excelsior (project), PowerDNS (project), Lightning Stream (project), zone forwarding (concept).
+
+Relationship: Record convergence uses shared snapshots. Reachability of a new local zone also depends-on the recursor update.
+
+For a test zone, time the authoritative change and the first correct recursive answer separately. GitHub used dnstap to compare shadow answers, latency and resource use while the old resolver still served clients. Check stale answers as well as outright failures.
+
+confidence: 1 source, last-confirmed 2026-12-29 (GitHub engineering account of its internal system, no local failover data). [Source](../raw/2026-12-29-rss-github-dns-rearchitecture.md)
+
+## Limiting a direct upload to one destination
+
+In Azure’s example an API authorizes the caller, chooses a blob name and uses its managed identity to issue a short-lived, create-only user delegation SAS over HTTPS. Storage receives the bytes directly. A create grant can prevent overwrite while still leaving the size of the first upload uncontrolled.
+
+Entities: Azure Blob Storage (project), Valet Key (concept), create-only grant (decision).
+
+Relationship: Direct transfer uses a scoped grant. Enforcing a limit before storage depends-on a component that can inspect or constrain the transfer.
+
+Keep signed URLs out of logs. Correlate issuance with storage events, check denied overwrites and validate content before use. If a hard byte limit must apply before storage, verify enforcement there or retain an intermediary that enforces it.
+
+confidence: 1 source, last-confirmed 2026-12-29 (Azure pattern example, quotas and revocation depend on the store and grant). [Source](../raw/2026-12-29-web-azure-valet-key.md)

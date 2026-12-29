@@ -1767,3 +1767,35 @@ confidence: 1 source, last-confirmed 2026-12-28 (GitHub deployment guide, custom
 The deployment example replaces an older pending run with the newest one. The May changelog separately documents an opt-in queue of up to 100 pending runs with `queue: max` and cancellation of running work disabled or unset. The example omits that option, so both descriptions apply to different configurations.
 
 confidence: 2 sources, last-confirmed 2026-12-28 (one GitHub example and one GitHub feature notice). [Deployment example](../raw/2026-12-28-web-github-actions-deployment-controls.md) and [queue option](../raw/2026-05-16-rss-github-changelog-actions-github-actions-concurrency-groups-now-allow-l.md).
+
+## Identifying both workflows in a deployment grant
+
+GitHub’s reusable workflow example describes the caller in ordinary claims such as `repository` and `ref`. The separate `job_workflow_ref` identifies the called workflow file and revision. For providers that accept only standard claims, the guide describes including the called reference in a customized subject.
+
+Entities: GitHub Actions (project), OpenID Connect (concept), reusable workflow (file), deployment trust (decision).
+
+Relationship: A grant restricted to both sides depends-on checking the caller and the called workflow reference under the provider’s supported claim rules.
+
+Test an approved caller with the wrong reusable revision and an unapproved caller with the right revision. Require both to fail. Check the audience and actual subject format without retaining live tokens.
+
+confidence: 1 source, last-confirmed 2026-12-29 (GitHub guide, provider-specific matching untested). [Source](../raw/2026-12-29-web-github-actions-reusable-workflows-oidc.md)
+
+## Distinguishing pending replacement from cancellation
+
+By default a new arrival replaces the pending run and leaves the active one running. `queue: max` allows up to 100 waiting entries and cancels overflow. Combining it with `cancel-in-progress: true` fails validation. FIFO follows when a run begins waiting for the group, so earlier dispatch alone cannot establish release order.
+
+Entities: GitHub Actions (project), concurrency group (concept), queue policy (decision).
+
+Relationship: Serialization uses a case-insensitive group within a repository. Stopping active work depends-on the cancellation setting.
+
+Hold one run active and submit two more. Compare which run survives under each queue policy. Delay one job before it joins the group and record the wait order. Include the workflow name in the key only when different workflows should run independently.
+
+confidence: 1 source, last-confirmed 2026-12-29 (GitHub concurrency reference for ordering, overflow and invalid combinations). [Source](../raw/2026-12-29-web-github-actions-workflow-concurrency.md)
+
+> The concurrency examples say that sharing a group automatically cancels running work.
+>
+> superseded-by: [Explicit concurrency settings](../raw/2026-12-29-web-github-actions-workflow-concurrency.md#using-concurrency-in-different-scenarios) · 2026-12-29T09:04:25-05:00 · The cancellation example enables the flag. The option definitions and deployment example distinguish pending replacement from stopping the active run.
+
+The default of one pending slot now has support from three GitHub documents. The changelog and concurrency guide also agree on the optional longer queue. See [[github-actions-platform-operations#Pending releases in the same group]].
+
+confidence: 3 sources, last-confirmed 2026-12-29 (reinforced default behavior, one publisher). [Concurrency](../raw/2026-12-29-web-github-actions-workflow-concurrency.md), [deployment example](../raw/2026-12-28-web-github-actions-deployment-controls.md) and [queue announcement](../raw/2026-05-16-rss-github-changelog-actions-github-actions-concurrency-groups-now-allow-l.md).

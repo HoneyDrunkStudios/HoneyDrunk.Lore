@@ -2119,3 +2119,35 @@ Relationship: Avoiding a costly lookup depends-on placing `IsEnabled` before com
 Disable the level and count calls to the expensive lookup. Enable it again and verify the category and structured fields. Keep the guard with the lookup when extracting helpers.
 
 confidence: 1 source, last-confirmed 2026-12-28 (Microsoft library guidance, no performance measurement). [Source](../raw/2026-12-28-web-dotnet-library-logging.md)
+
+## Checking structured fields that disappear from log text
+
+The .NET logging generator matches template names to arguments without regard to case or parameter order. An unmatched ordinary parameter can trigger `SYSLIB1015` and survive in structured state even when the formatted message omits it. The first exception parameter has a dedicated role.
+
+Entities: Microsoft.Extensions.Logging (library), LoggerMessageAttribute (concept), structured log state (concept).
+
+Relationship: Safe output depends-on classification, configured redactors and inspection of the provider’s emitted fields.
+
+Use a synthetic private marker and inspect both the message and enumerated state. Verify the declared event ID and category alongside redaction. For disabled events see [[dotnet-runtime-and-mobile-2026#Guarding expensive log arguments]].
+
+confidence: 1 source, last-confirmed 2026-12-29 (Microsoft generator guide, provider output untested). [Source](../raw/2026-12-29-web-dotnet-compile-time-logging.md)
+
+> The sample JSON shows event ID 13 for a method declared with ID 10.
+>
+> superseded-by: [The method declaration](../raw/2026-12-29-web-dotnet-compile-time-logging.md#case-insensitive-template-name-support) · 2026-12-29T09:04:25-05:00 · Use 10 as the expected ID for that declaration. The attribute defines the event and the displayed JSON contradicts it. The capture gives no evidence of automatic renumbering.
+
+## Choosing when an HTTP connection should refresh
+
+Each factory call creates a client that stays attached to its handler. After the handler’s reuse window expires, new clients can pick up a replacement. Existing clients keep their handler. The guide also describes setting `PooledConnectionLifetime` on `SocketsHttpHandler` to rotate connections independently of handler replacement.
+
+Entities: Microsoft.Extensions.Http (library), SocketsHttpHandler (concept), connection lifetime (decision).
+
+Relationship: A singleton using a named client can request fresh clients from the factory. A retained client’s DNS refresh depends-on opening new connections.
+
+Switch a test hostname between two endpoints. Compare a captured typed client, newly requested named clients and an explicitly bounded connection pool. Choose the interval from observed routing needs. The two-minute connection example is illustrative. See [[dotnet-runtime-and-mobile-2026#Diagnosing state shared by factory clients]].
+
+confidence: 1 source, last-confirmed 2026-12-29 (Microsoft factory guide, no timing guarantee for DNS convergence). [Source](../raw/2026-12-29-web-dotnet-httpclient-factory-lifetimes.md)
+
+Both Microsoft guides warn that pooled handler state can cross incoming request boundaries. Keep request data outside the pool and test with two distinct callers, including after handler replacement.
+
+confidence: 2 sources, last-confirmed 2026-12-29 (two Microsoft guides). [Factory lifetimes](../raw/2026-12-29-web-dotnet-httpclient-factory-lifetimes.md) and [troubleshooting](../raw/2026-12-26-web-dotnet-httpclientfactory-troubleshooting.md).

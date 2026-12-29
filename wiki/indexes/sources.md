@@ -2,6 +2,10 @@
 
 Auto-maintained by the Ingest and Compile operations. Every file added to `raw/` gets an entry here once it has been ingested.
 
+## Compile coverage: 2026-12-29
+
+Compiled 15 new captures into 10 existing articles. All 1,952 raw documents have one dated entry each. The 13 query reports repeated existing evidence.
+
 ## Compile coverage: 2026-12-28
 
 Compiled 15 new captures into nine existing articles. All 1,937 raw documents have one dated entry each. The 13 query reports supplied no new evidence.
@@ -2509,3 +2513,21 @@ Per-source authority is not tracked here; it is judged at contradiction-resoluti
 - [How Unity compiles branching shaders](../../raw/2026-12-28-web-unity-branching-shader-tradeoffs.md) - Choosing how a shader keyword switches branches in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-28
 - [Check how many shader variants you have](../../raw/2026-12-28-web-unity-profile-shader-variants.md) - Tracing variants from the build to a player frame in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-28
 - [Testing a Unity Upgrade: What a Successful Build Does Not Prove](../../raw/2026-12-28-web-unity-upgrade-regression-testing.md) - Replaying player actions across an engine upgrade in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-28
+
+## 2026-12-29
+
+- [Timing a gameplay clip with a CSV and three deliveries](../../raw/2026-12-29-rss-gameplay-capture-event-timing.md) - Timing an edit from a gameplay event in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-29
+- [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](../../raw/2026-12-29-rss-github-dns-rearchitecture.md) - Checking DNS replication and resolver routing separately in [[distributed-systems-patterns]]. - ingested 2026-12-29
+- [How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP](../../raw/2026-12-29-rss-google-adk-mcp-semantic-routing.md) - Reconciling deliveries against a pinned snapshot in [[enterprise-agent-business-semantics]]. - ingested 2026-12-29
+- [Securing machine-to-machine access to Gemini Enterprise agents](../../raw/2026-12-29-rss-google-gemini-agent-machine-identities.md) - Restricting a machine caller to one agent in [[google-agent-platform-and-gemini-api-2026]]. - ingested 2026-12-29
+- [We handed our mobile game's entire marketing to an AI agent. Three weeks of honest numbers.](../../raw/2026-12-29-rss-indie-game-marketing-agent-results.md) - Attributing registrations during an automated campaign in [[gamedev-production-and-community-signals]]. - ingested 2026-12-29
+- [API Pagination: Methods, Examples, and Best Practices](../../raw/2026-12-29-rss-n8n-api-pagination.md) - Detecting a successful but incomplete page walk in [[api-testing-and-verification]]. - ingested 2026-12-29
+- [Zero-GC gameplay loops in Unity 6 URP — how we measured 0 B over 1,302 cozy shop simulation steps](../../raw/2026-12-29-rss-unity-shop-simulation-gc-measurement.md) - Checking what a zero allocation sample covered in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-29
+- [Sequential Convoy pattern](../../raw/2026-12-29-web-azure-sequential-convoy.md) - Checking business order inside a message session in [[azure-service-bus-and-functions-messaging]]. - ingested 2026-12-29
+- [Valet Key pattern](../../raw/2026-12-29-web-azure-valet-key.md) - Limiting a direct upload to one destination in [[distributed-systems-patterns]]. - ingested 2026-12-29
+- [Asset Catalogs](../../raw/2026-12-29-web-blender-asset-catalogs.md) - Moving a Blender catalog without changing its identity in [[technical-art-community-and-talent-signals]]. - ingested 2026-12-29
+- [Compile-time logging source generation](../../raw/2026-12-29-web-dotnet-compile-time-logging.md) - Checking structured fields that disappear from log text in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-29
+- [IHttpClientFactory with .NET](../../raw/2026-12-29-web-dotnet-httpclient-factory-lifetimes.md) - Choosing when an HTTP connection should refresh in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-29
+- [Using OpenID Connect with reusable workflows](../../raw/2026-12-29-web-github-actions-reusable-workflows-oidc.md) - Identifying both workflows in a deployment grant in [[github-actions-platform-operations]]. - ingested 2026-12-29
+- [Control the concurrency of workflows and jobs](../../raw/2026-12-29-web-github-actions-workflow-concurrency.md) - Distinguishing pending replacement from cancellation in [[github-actions-platform-operations]]. - ingested 2026-12-29
+- [Optimize a render graph](../../raw/2026-12-29-web-unity-urp-render-graph-optimization.md) - Removing a redundant camera color copy in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-29

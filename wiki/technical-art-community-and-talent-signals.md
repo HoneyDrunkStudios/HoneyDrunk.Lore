@@ -2202,3 +2202,15 @@ Relationship: Blender compositor uses light pass masks.
 Compare a diffuse-only render with the composite at the intended crop. Then move the camera and light independently. Ordinary UVs allow another view, but the painted shading and sculpted water still favor the original composition.
 
 confidence: 1 source, last-confirmed 2026-12-24 (artist interview about an offline render). [Source](../raw/2026-12-24-rss-80lv-water-lilies-surfacing-lighting.md)
+
+## Moving a Blender catalog without changing its identity
+
+Blender stores a catalog UUID on each assigned asset. An asset has at most one catalog, though browsing a parent also shows its descendants. Editing the path while preserving the UUID moves the catalog without rewriting the asset files. The optional simple name helps identify an assignment if the definition is lost.
+
+Entities: Blender (project), blender_assets.cats.txt (file), catalog UUID (concept).
+
+Relationship: Membership uses the UUID. Browser placement depends-on the catalog path saved in the library definition.
+
+Save the catalog separately, reopen the library and check parent and child views against the original assets. Compare UUIDs before accepting a merged definition. The manual attributes its single-file limit specifically to Blender 3.0.
+
+confidence: 1 source, last-confirmed 2026-12-29 (Blender 5.3 manual snapshot, version-specific file limits unverified). [Source](../raw/2026-12-29-web-blender-asset-catalogs.md)

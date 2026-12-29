@@ -909,3 +909,15 @@ confidence: 1 source, last-confirmed 2026-12-23 (QA vendor procedure with illust
 Earlier claim · The procedure attributes rising frame time in an unchanged scene to throttling.
 
 > superseded-by: [Detailed evidence](../raw/2026-12-23-rss-game-frame-time-thermal-testing.md) · 2026-12-23T09:05:05-05:00 · The procedure also asks for thermal status, memory and profiler traces. The timing trend alone cannot distinguish heat from growing memory pressure or other work. Keep throttling as a hypothesis until those measurements agree.
+
+## Attributing registrations during an automated campaign
+
+An agent reporting on its own three-week campaign credited a human store-page edit with much of the early growth. The account describes a later story launch coinciding with 14 registrations in a day and a finale with no votes. These observations cannot isolate an effect of automation.
+
+Entities: Interactive Stories (project), campaign attribution (concept), audience participation (concept).
+
+Relationship: Attribution depends-on separating store changes from campaign exposure. A vote measures participation in a particular poll.
+
+Record release dates, referrals, registrations and return visits separately. Keep zero-response rounds in the results. Check the publishing history for duplicate posts before using post counts as exposure.
+
+confidence: 1 source, last-confirmed 2026-12-29 (weak self-report, no controlled comparison or independent analytics). [Source](../raw/2026-12-29-rss-indie-game-marketing-agent-results.md)

@@ -264,3 +264,15 @@ confidence: 1 source, last-confirmed 2026-12-23 (GitHub internal experiment). [S
 Qubot ranks examples by reuse. Thoughtworks separates discovered terms from approved definitions. The [[agent-evaluation-and-benchmarks#Grading an analytics answer that returned rows|incident.io evaluation]] shows why a query can execute successfully and answer a different question. Before promoting a query to a reference example, check its metric definition and compare its results with a reviewed answer.
 
 confidence: 3 sources, last-confirmed 2026-12-23 (practice synthesis). [GitHub](../raw/2026-12-23-rss-github-qubot-learning-loops.md), [Thoughtworks](../raw/2026-08-22-rss-thoughtworks-insights-agents-on-databricks-the-platform-is-ready-your-.md) and [incident.io](../raw/2026-12-23-web-incident-io-agent-evaluation-verdicts.md).
+
+## Reconciling deliveries against a pinned snapshot
+
+Google reports that a planning sync omitted direct shipments, leaving delivered units in the available buffer. Its supply chain assistant reconciled receipts and orders for human review. A versioned business concept specifies which tables take precedence, mandatory filters and the snapshot to use. In the delivery example, SQL combines four channels and counts distinct sites.
+
+Entities: Google ADK (library), Remote MCP (concept), semantic contract (concept), snapshot selection (decision).
+
+Relationship: Chat and IDE tools use the same catalog. SQL validation uses the access tier set at sign-in and checks the parsed query before execution.
+
+Give both clients a fixture with one site in two channels and a delivered item still marked available. Compare totals, source rows and snapshot dates under each tier. Treat the prompt’s requested call order as an instruction. Verify enforcement at the tool boundary.
+
+confidence: 1 source, last-confirmed 2026-12-29 (first-party case study, speed claims lack a comparative trial). [Source](../raw/2026-12-29-rss-google-adk-mcp-semantic-routing.md)

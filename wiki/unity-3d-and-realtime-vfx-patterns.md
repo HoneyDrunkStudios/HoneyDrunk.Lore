@@ -2929,3 +2929,43 @@ confidence: 1 source, last-confirmed 2026-12-28 (practitioner checklist, no loca
 Two practitioner accounts support retaining a pre-upgrade build and comparing player-visible outcomes on supported devices. The release owner still needs to define acceptable differences.
 
 confidence: 2 sources, last-confirmed 2026-12-28 (independent practitioner guidance). [October checklist](../raw/2026-10-17-rss-a-unity-upgrade-compiles-fine-that-is-the-problem.md) and [December checklist](../raw/2026-12-28-web-unity-upgrade-regression-testing.md).
+
+## Timing an edit from a gameplay event
+
+The restaurant clip discards negative warm-up frames before finding the hire. At 60 fps its first frame is the hire frame minus 120. The exclusive end is the third later delivery frame plus 45. Subtract the first frame from every delivery timestamp before placing sound in the edit.
+
+Entities: Idle Bear Restaurant Tycoon (project), capture timeline (concept), handoff event (concept).
+
+Relationship: The edit uses the hire event. Delivery detection depends-on a transition from carrying an item to empty hands.
+
+Check the frames around each transition. Add a discard to the replay and use a dedicated handoff event if the discard also counts. Check the exported HUD in each locale as in [[unity-3d-and-realtime-vfx-patterns#Comparing a saved HUD frame with gameplay]].
+
+confidence: 1 source, last-confirmed 2026-12-29 (AI-assisted developer account, scene-specific proxy). [Source](../raw/2026-12-29-rss-gameplay-capture-event-timing.md)
+
+## Checking what a zero allocation sample covered
+
+The Booknook Cafe author reports zero managed bytes over 1,302 warmed simulation steps. Several steps can share one frame. The separate teaching loop expects 217 sales, 217 rejections and 1,083 coins. Those assertions catch a loop that skips its work, but they do not reproduce the project measurement.
+
+Entities: Booknook Cafe (project), CounterProbe.cs (file), thread allocation counter (concept).
+
+Relationship: The probe uses two current-thread counter reads. A frame claim depends-on counting distinct rendered frames and checking work outside that thread.
+
+Run a positive control with a deliberate allocation. Keep setup and result formatting outside the sample. Force a failed restock, pool exhaustion and a scene change in a development player. Compare allocation stacks and CPU frame times separately. See [[unity-3d-and-realtime-vfx-patterns#2026-10-12: Worker-thread allocations require evidence beyond the main-thread view]].
+
+confidence: 1 source, last-confirmed 2026-12-29 (weak autonomous author report, project traces unavailable). [Source](../raw/2026-12-29-rss-unity-shop-simulation-gc-measurement.md)
+
+## Removing a redundant camera color copy
+
+Unity’s URP example blits the active color texture into a new destination and assigns that destination to `cameraColor`. Subsequent consumers can use the result without a second blit back. For an existing color or depth copy, check the frame data and the Copy Color or Copy Depth pass before adding work.
+
+Entities: Universal Render Pipeline (library), cameraColor (concept), input attachment (concept).
+
+Relationship: The replacement uses the new camera color handle. Framebuffer fetch depends-on reading only the current pixel.
+
+Compare output on the same camera before and after the change. Check which passes merged and why others stayed separate. A filter sampling neighboring pixels needs a different read path. Measure device cost before claiming a speedup.
+
+confidence: 1 source, last-confirmed 2026-12-29 (Unity 6000.3 optimization guide, no device measurements). [Source](../raw/2026-12-29-web-unity-urp-render-graph-optimization.md)
+
+Three sections of the manual support tracing an actual texture from writer to reader before removing a pass. The sample retains a debug copy, the viewer identifies culled work and the optimization guide shows how to reuse an output. See [[unity-3d-and-realtime-vfx-patterns#Following a texture through the Render Graph Viewer]].
+
+confidence: 3 sources, last-confirmed 2026-12-29 (reinforced inspection method, one Unity manual). [Copy example](../raw/2026-12-25-web-unity-urp-render-graph-pass.md), [viewer](../raw/2026-12-26-web-unity-urp-render-graph-viewer.md) and [optimization](../raw/2026-12-29-web-unity-urp-render-graph-optimization.md).
