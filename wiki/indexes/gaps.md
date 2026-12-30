@@ -2,6 +2,10 @@
 
 Questions the wiki cannot currently answer. Populated by the Query operation when synthesis falls short, and by the Lint operation when entities are referenced but lack a backing page.
 
+## Compile status: 2026-12-30
+
+Added 14 questions for a total of 1,471. None closed. The December 29 question about copy removal and device timing also covers [[unity-3d-and-realtime-vfx-patterns#Following the destination of a URP blit]].
+
 ## Compile status: 2026-12-29
 
 Added 14 questions for a total of 1,457. None closed. The May 17 question about choosing a queue policy covers [[github-actions-platform-operations#Distinguishing pending replacement from cancellation]].
@@ -1982,3 +1986,20 @@ Reconciled 1034 dated gap entries alongside the current 67-page catalog at 2026-
 - After a DNS change, when does each client reach the replacement endpoint and do two callers ever share cookies or request state? - surfaced 2026-12-29 - context: [[dotnet-runtime-and-mobile-2026#Choosing when an HTTP connection should refresh]], [capture](../../raw/2026-12-29-web-dotnet-httpclient-factory-lifetimes.md).
 - Will the target provider deny an unexpected caller and a changed reusable workflow revision independently? - surfaced 2026-12-29 - context: [[github-actions-platform-operations#Identifying both workflows in a deployment grant]], [capture](../../raw/2026-12-29-web-github-actions-reusable-workflows-oidc.md).
 - Which camera effects still need a separate texture for neighbor reads, and does replacing the return blit preserve the image and reduce device frame time? - surfaced 2026-12-29 - context: [[unity-3d-and-realtime-vfx-patterns#Removing a redundant camera color copy]], [capture](../../raw/2026-12-29-web-unity-urp-render-graph-optimization.md).
+
+## 2026-12-30
+
+- Can players finish the same puzzle with keys alone and with touch, and which cues disappear under a thumb? - surfaced 2026-12-30 - context: [[gamedev-production-and-community-signals#Checking whether every control scheme can finish the puzzle]], [capture](../../raw/2026-12-30-rss-browser-game-control-schemes.md).
+- How does energy per accepted change compare on a fixed task set when all routes include summarization, retries and review? - surfaced 2026-12-30 - context: [[agent-evaluation-and-benchmarks#Interpreting estimated energy per coding attempt]], [capture](../../raw/2026-12-30-rss-github-copilot-fusion-energy-measurement.md).
+- For which pinned SDK versions does the first Express update precede reply completion, and when do uncertain bindings fall back safely? - surfaced 2026-12-30 - context: [[generative-ui-and-a2ui#Choosing an A2UI template and testing the fallback]], [capture](../../raw/2026-12-30-rss-google-a2ui-decision-models.md).
+- Across scene resets and supervised hardware trials, how do target loss and delayed observations affect stopping distance? - surfaced 2026-12-30 - context: [[robotics-foundation-models-and-embodied-ai#Separating Jetson execution from physical robot trials]], [capture](../../raw/2026-12-30-rss-huggingface-microduck-jetson-simulation.md).
+- With a seeded record, what survives omitted and null fields, and how many notifications follow a replayed delivery? - surfaced 2026-12-30 - context: [[api-testing-and-verification#Checking what the receiving system saved]], [capture](../../raw/2026-12-30-rss-n8n-integration-testing.md).
+- Do the midpoint values and screen-fixed dots survive each target backend and the near-plane crossing? - surfaced 2026-12-30 - context: [[unity-3d-and-realtime-vfx-patterns#Isolating vertex snapping, texture distortion and dithering]], [capture](../../raw/2026-12-30-rss-unity-godot-affine-shader-dithering.md).
+- Can a delayed callback from an earlier fetch re-enable a stale price or hide a valid product after retry? - surfaced 2026-12-30 - context: [[gamedev-production-and-community-signals#Keeping a partially loaded shop usable]], [capture](../../raw/2026-12-30-rss-unity-iap-partial-product-callbacks.md).
+- During a tenant move, which replica can accept writes while gateway mappings disagree, and how is rollback verified? - surfaced 2026-12-30 - context: [[distributed-systems-patterns#Routing a tenant after moving its data]], [capture](../../raw/2026-12-30-web-azure-deployment-stamps.md).
+- After a missed event and a throttled refresh, how soon does the last worker switch versions without exposing secret values? - surfaced 2026-12-30 - context: [[azure-agent-automation-and-identity#Refreshing cached credentials during rotation]], [capture](../../raw/2026-12-30-web-azure-key-vault-secret-rotation.md).
+- How far can a tenant exceed its budget across replicas, and what latency does a shared counter add to accepted and rejected requests? - surfaced 2026-12-30 - context: [[distributed-systems-patterns#Limiting the resource a tenant can exhaust]], [capture](../../raw/2026-12-30-web-azure-tenant-throttling.md).
+- When a seam appears only at smaller mip levels, which margin method and width preserve the imported asset at gameplay scale? - surfaced 2026-12-30 - context: [[technical-art-community-and-talent-signals#Diagnosing a missing bake or a seam in Cycles]], [capture](../../raw/2026-12-30-web-blender-cycles-render-baking.md).
+- Which disposable instances remain after each worker iteration, and does scope validation catch a singleton retaining request state? - surfaced 2026-12-30 - context: [[dotnet-runtime-and-mobile-2026#Finding who owns a disposable service]], [capture](../../raw/2026-12-30-web-dotnet-dependency-injection-lifetimes.md).
+- After a write succeeds but its reply times out, how many attempts begin before the outer deadline and how many effects persist? - surfaced 2026-12-30 - context: [[dotnet-runtime-and-mobile-2026#Distinguishing an attempt timeout from a retry budget]], [capture](../../raw/2026-12-30-web-dotnet-resilience-pipelines.md).
+- What verdict does the pinned chart return for an exemption-only image, overlapping patterns and an unmatched name in an opted-in namespace? - surfaced 2026-12-30 - context: [[github-actions-platform-operations#Checking where image attestations are enforced]], [capture](../../raw/2026-12-30-web-github-actions-enforce-artifact-attestations.md).

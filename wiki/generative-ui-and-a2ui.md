@@ -7,6 +7,9 @@ A2UI v0.9 is Google's framework-agnostic generative UI standard for letting agen
 
 > superseded-by: [A2UI 1.0 release-stage assessment](#2026-11-12-a2ui-10-separates-stable-protocol-from-renderer-and-host-versions); timestamp: 2026-11-12T09:05:18-05:00; reason: the November 11 official announcement supersedes the earlier summary's 0.9 release-stage framing. Preserve its version-specific claims and format-specific streaming limitation; clients are still on mixed versions. [captured source](../raw/2026-11-12-rss-a2ui-1-0-build-delightful-fast-reliable-agentic-experiences.md)
 
+> superseded-by: [December SDK evidence](#choosing-an-a2ui-template-and-testing-the-fallback) · 2026-12-30T14:44:50-05:00. The December walkthrough describes incremental Express updates. The earlier restriction applies to the older SDK account. [Source](../raw/2026-12-30-rss-google-a2ui-decision-models.md)
+
+
 ## Claims
 - A2UI v0.9 defines a framework-agnostic way for local or remote agents to communicate UI intent to client applications, allowing generated UI to use an existing component catalog/design system across web, mobile, and other clients. confidence: 1 source, last-confirmed 2026-05-08. [source: raw/2026-05-08-rss-google-developers-blog-a2ui-v0-9-the-new-standard-for-portable-framewo.md]
 - A2UI v0.9 includes an Agent SDK for Python, shared web-core client library, official renderers/version bumps for React, Flutter, Lit, and Angular, and a community-renderer path. confidence: 1 source, last-confirmed 2026-05-08. [source: raw/2026-05-08-rss-google-developers-blog-a2ui-v0-9-the-new-standard-for-portable-framewo.md]
@@ -117,6 +120,9 @@ project: A2UI; library: A2UI Agent SDK; concept: Express inference format; conce
 
 - Google describes inference formats as prompt-generation and compiler pairs that translate model output into validated A2UI JSON against a component catalog. Express changes the model-facing representation while preserving the transport and renderer contract. confidence: 1 source, last-confirmed 2026-10-28 (archived capture reviewed; no live refresh). [captured source](../raw/2026-10-28-rss-fast-reliable-a2ui-with-swappable-inference-formats.md)
 - The described Python and TypeScript SDKs stream Direct JSON incrementally but compile Express only after the complete reply. Macros can fetch existing data by identifier; schema validation alone does not establish authorization for those data reads or server actions. confidence: 1 source, last-confirmed 2026-10-28 (archived capture reviewed; no live refresh). [captured source](../raw/2026-10-28-rss-fast-reliable-a2ui-with-swappable-inference-formats.md)
+
+> superseded-by: [December SDK evidence](#choosing-an-a2ui-template-and-testing-the-fallback) · 2026-12-30T14:44:50-05:00. Google now describes an update per completed expression. Keep the complete-reply behavior for the earlier implementations. [Source](../raw/2026-12-30-rss-google-a2ui-decision-models.md)
+
 - The format evaluation uses 51 tasks on one named model. Apparite's separate decision-model example reports 11 prompts and predefined layout grammar; the agent SDKs do not yet include that decision-model inference format. The advertised speedups are bounded experiments, not universal end-to-end latency guarantees. confidence: 1 source, last-confirmed 2026-10-28 (archived capture reviewed; no live refresh). [captured source](../raw/2026-10-28-rss-fast-reliable-a2ui-with-swappable-inference-formats.md)
 
 ### Explicit relationships
@@ -161,6 +167,8 @@ project: A2UI 1.0; library: A2UI Agent SDK; library: Jetpack Compose renderer; p
 - The same post lists React, Angular, Lit, Flutter and SwiftUI renderers but explicitly keeps Jetpack Compose and Gemini at 0.9.1 and Lynx at 0.9 while upgrades are pending. Protocol stability therefore does not imply every client already implements 1.0. confidence: 1 source, last-confirmed 2026-11-12 (archived capture reviewed; no live refresh). [captured source](../raw/2026-11-12-rss-a2ui-1-0-build-delightful-fast-reliable-agentic-experiences.md)
 - The announcement describes Python, TypeScript and Dart agent SDKs and Python macros for programmatic expansion/data binding, while official decision-model support remains roadmap work. The Dart hyperlink points to the Python package page, so it does not establish a usable Dart package installation path. confidence: 1 source, last-confirmed 2026-11-12 (archived capture reviewed; no live refresh). [captured source](../raw/2026-11-12-rss-a2ui-1-0-build-delightful-fast-reliable-agentic-experiences.md)
 
+> superseded-by: [December SDK evidence](#choosing-an-a2ui-template-and-testing-the-fallback) · 2026-12-30T14:44:50-05:00. Google now documents an experimental Python extension. Stable built-in support across SDKs remains unconfirmed. [Source](../raw/2026-12-30-rss-google-a2ui-decision-models.md)
+
 ### Explicit relationships
 
 A2UI uses registered component catalogs; portability depends-on protocol/renderer/host version negotiation. MCP Apps uses an embedded renderer, which does not supersede server authorization. See [[mcp-tool-governance-and-app-surfaces]].
@@ -168,3 +176,19 @@ A2UI uses registered component catalogs; portability depends-on protocol/rendere
 ### Decision and quality notes
 
 Official release account. Broad native-fidelity, security and sensitive-data language is a design claim, not an audit. Keep the October 28 Direct JSON versus complete-reply Express distinction until a pinned implementation proves a change. Examples illustrate flows rather than establish confirmed external actions. Package availability, accessibility and server authorization remain untested. Source-specific claims remain provisional; recaptures and derived queries add no independent support. Open question: Which pinned A2UI 1.0 renderer/host matrix verifies negotiation with 0.9 clients, SDK package identity, first useful render, accessibility, data minimization and authorized idempotent actions? See [[indexes/gaps]].
+
+## Choosing an A2UI template and testing the fallback
+
+Google describes `a2ui-agent-experimental`, a Python extension that asks typed questions about known layouts. A low template score can send the request to Express. Uncertain field binding can also cause fallback after selection. A prose reply with a missing field can stay text. Google reports a 93.8% pass rate for both `DecisionFormat` and Express in a test of 16 structured screens.
+
+Entities: A2UI (project), a2ui-agent-experimental (library), template selection and field binding (concepts).
+
+Relationship: `DecisionCascadeRouter` uses a default template threshold of 0.7. `DecisionFormat` uses registered templates. Check server authorization independently of template selection.
+
+Pin the SDK and record the first complete expression, first client update and final reply separately. Send an ambiguous request and one with a missing field. Check the selected path, values and server permissions before counting a useful render.
+
+confidence: 1 source, last-confirmed 2026-12-30 (experimental Python extension, vendor evaluation only). [Source](../raw/2026-12-30-rss-google-a2ui-decision-models.md)
+
+The [October SDK description](../raw/2026-10-28-rss-fast-reliable-a2ui-with-swappable-inference-formats.md) says Express waits for the whole reply. The [November announcement](../raw/2026-11-12-rss-a2ui-1-0-build-delightful-fast-reliable-agentic-experiences.md) places official decision support on the roadmap. The [December walkthrough](../raw/2026-12-30-rss-google-a2ui-decision-models.md) supersedes both as general guidance. It describes updates after each complete expression and names the experimental Python package. Use that account for the path it describes. The capture gives no version boundary for the streaming change.
+
+confidence: 3 sources, last-confirmed 2026-12-30 (Google publication history, only the December article supports the newer behavior).

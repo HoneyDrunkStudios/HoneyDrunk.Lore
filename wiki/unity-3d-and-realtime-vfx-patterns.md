@@ -2969,3 +2969,31 @@ confidence: 1 source, last-confirmed 2026-12-29 (Unity 6000.3 optimization guide
 Three sections of the manual support tracing an actual texture from writer to reader before removing a pass. The sample retains a debug copy, the viewer identifies culled work and the optimization guide shows how to reuse an output. See [[unity-3d-and-realtime-vfx-patterns#Following a texture through the Render Graph Viewer]].
 
 confidence: 3 sources, last-confirmed 2026-12-29 (reinforced inspection method, one Unity manual). [Copy example](../raw/2026-12-25-web-unity-urp-render-graph-pass.md), [viewer](../raw/2026-12-26-web-unity-urp-render-graph-viewer.md) and [optimization](../raw/2026-12-29-web-unity-urp-render-graph-optimization.md).
+
+## Isolating vertex snapping, texture distortion and dithering
+
+A tutorial for Godot 4 and Unity 6 separates three effects in one camera move. A projected grid makes silhouettes step. Screen-linear UVs bend a stripe across triangles at different depths. A Bayer matrix indexed by fragment position anchors the dots to the screen.
+
+Entities: Godot 4 and Unity 6 (projects), affine interpolation and ordered dithering (concepts).
+
+Relationship: The Unity example uses `noperspective` where supported. The alternative uses perspective-interpolated UV times W and W, then divides in the fragment stage. Choose one method.
+
+Repeat the walk with one effect disabled at a time. For an edge with U values 0 and 1 and W values 1 and 4, check the screen midpoint for 0.5 with affine interpolation and 0.2 with perspective correction. Compare seams and contrast on the actual backend.
+
+confidence: 1 source, last-confirmed 2026-12-30 (weak tutorial evidence, autonomous metadata and an AI assistance disclosure, no inspected frame). [Source](../raw/2026-12-30-rss-unity-godot-affine-shader-dithering.md)
+
+## Following the destination of a URP blit
+
+Unity’s 6000.3 guide shows `AddBlitPass` recording a material pass from source to destination. Pointing frame data at the destination lets the next reader use the result directly. With a default material Unity may choose `AddCopyPass`. That optimization is conditional.
+
+Entities: Universal Render Pipeline (library), texture handle and framebuffer fetch (concepts).
+
+Relationship: The pass uses `BlitMaterialParameters`. Removing the return copy depends-on subsequent passes reading the replacement handle.
+
+Trace the next reader in the graph viewer. Compare the default and custom material paths with identical camera inputs and inspect the actual copy count. See [[unity-3d-and-realtime-vfx-patterns#Removing a redundant camera color copy]].
+
+confidence: 1 source, last-confirmed 2026-12-30 (Unity 6000.3 manual, device behavior unverified). [Source](../raw/2026-12-30-web-unity-urp-render-graph-blit.md)
+
+Both [optimization](../raw/2026-12-29-web-unity-urp-render-graph-optimization.md) and [blit](../raw/2026-12-30-web-unity-urp-render-graph-blit.md) guidance explicitly reuse the destination as camera color.
+
+confidence: 2 sources, last-confirmed 2026-12-30 (two sections of one manual, no measured speedup).

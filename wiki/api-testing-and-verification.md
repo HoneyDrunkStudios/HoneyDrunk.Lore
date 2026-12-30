@@ -226,3 +226,15 @@ Relationship: Completion depends-on the endpoint’s end signal. A page budget l
 Test a one-based endpoint with a smaller server cap than requested. Persist the last completed page’s continuation, interrupt the run, then compare the resumed IDs with a known set. Report truncation if a next link remains at the budget limit. Test mutation separately from a stable snapshot.
 
 confidence: 1 source, last-confirmed 2026-12-29 (n8n guide with illustrative endpoints, provider behavior varies). [Source](../raw/2026-12-29-rss-n8n-api-pagination.md)
+
+## Checking what the receiving system saved
+
+In n8n’s example a workflow can complete successfully while a null field clears a stored email address. A controlled response can reproduce that input. Authentication and data compatibility with the provider still require a separate check against an isolated service.
+
+Entities: n8n (project), integration test and side effect (concepts).
+
+Relationship: The test uses known starting data and depends-on reading the receiving record and any follow-up actions.
+
+Seed a synthetic record and define what omission, explicit null and replacement mean for the endpoint. Replay a delivery, count writes and notifications, then reset the fixture. Include a mixed success and failure sequence like [[gamedev-production-and-community-signals#Keeping a partially loaded shop usable]].
+
+confidence: 1 source, last-confirmed 2026-12-30 (workflow guide, illustrative example). [Source](../raw/2026-12-30-rss-n8n-integration-testing.md)

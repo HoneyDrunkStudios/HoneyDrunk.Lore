@@ -921,3 +921,27 @@ Relationship: Attribution depends-on separating store changes from campaign expo
 Record release dates, referrals, registrations and return visits separately. Keep zero-response rounds in the results. Check the publishing history for duplicate posts before using post counts as exposure.
 
 confidence: 1 source, last-confirmed 2026-12-29 (weak self-report, no controlled comparison or independent analytics). [Source](../raw/2026-12-29-rss-indie-game-marketing-agent-results.md)
+
+## Checking whether every control scheme can finish the puzzle
+
+A browser game can give players the same decisions through different gestures. In the author’s examples a player can stop and observe an exit with either control scheme, hold one input to accelerate or move puzzle pieces with keys instead of dragging them.
+
+Entities: Fairy Lights (project), action mapping (concept).
+
+Relationship: Fairy Lights uses arrow keys and the space bar for a puzzle that also accepts dragging.
+
+List the actions needed to solve one puzzle, including releasing or repositioning a piece. Finish it with the keyboard alone, then repeat on a phone with both thumbs on the screen. Check whether a thumb hides the cue needed for the next move.
+
+confidence: 1 source, last-confirmed 2026-12-30 (developer examples, no comparative playtest). [Source](../raw/2026-12-30-rss-browser-game-control-schemes.md)
+
+## Keeping a partially loaded shop usable
+
+In a Unity IAP 5.6.2 test, six products arrived before a failure callback for two legacy IDs in the same fetch. The failure handler set the entire shop to `Failed` and hid all six prices. The original fake returned one outcome at a time and missed the sequence.
+
+Entities: Sprout Estate (project), Unity IAP (library), partial catalog response (concept).
+
+Relationship: The second callback caused the incorrect shop state. The developer fixed that case by checking sale eligibility, availability and price per item, then preserving a usable result for that fetch.
+
+Test a missing active item, a restored item and a wholly failed retry. Clear old prices before retrying and prevent purchases on stale data. The reported guard assumes one outstanding fetch. Serialize requests or verify how callbacks can be correlated before allowing overlap.
+
+confidence: 1 source, last-confirmed 2026-12-30 (developer reproduction with simulated responses, callback order unverified on live stores). [Source](../raw/2026-12-30-rss-unity-iap-partial-product-callbacks.md)

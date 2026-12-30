@@ -2214,3 +2214,15 @@ Relationship: Membership uses the UUID. Browser placement depends-on the catalog
 Save the catalog separately, reopen the library and check parent and child views against the original assets. Compare UUIDs before accepting a merged definition. The manual attributes its single-file limit specifically to Blender 3.0.
 
 confidence: 1 source, last-confirmed 2026-12-29 (Blender 5.3 manual snapshot, version-specific file limits unverified). [Source](../raw/2026-12-29-web-blender-asset-catalogs.md)
+
+## Diagnosing a missing bake or a seam in Cycles
+
+For image baking, Blender’s 5.3 manual requires UVs and an active, selected Image Texture node with a destination image for each participating material. A missing target can leave one material blank. Filtering and mipmaps can expose a different problem at UV island borders.
+
+Entities: Blender Cycles (project), bake target, projection cage and UV margin (concepts).
+
+Relationship: Selected to Active uses the active low-resolution mesh as the destination. A custom cage depends-on matching face count and order. Max Ray Distance applies without a cage.
+
+Check a color-only pass before adding lighting. Verify normal space and projection at full resolution, then compare Extend and Adjacent Faces margins at smaller mip levels. Change one setting per bake to isolate the seam.
+
+confidence: 1 source, last-confirmed 2026-12-30 (Blender 5.3 manual, importer behavior unverified). [Source](../raw/2026-12-30-web-blender-cycles-render-baking.md)

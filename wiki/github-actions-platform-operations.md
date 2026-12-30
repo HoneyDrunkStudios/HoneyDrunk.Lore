@@ -1799,3 +1799,21 @@ confidence: 1 source, last-confirmed 2026-12-29 (GitHub concurrency reference fo
 The default of one pending slot now has support from three GitHub documents. The changelog and concurrency guide also agree on the optional longer queue. See [[github-actions-platform-operations#Pending releases in the same group]].
 
 confidence: 3 sources, last-confirmed 2026-12-29 (reinforced default behavior, one publisher). [Concurrency](../raw/2026-12-29-web-github-actions-workflow-concurrency.md), [deployment example](../raw/2026-12-28-web-github-actions-deployment-controls.md) and [queue announcement](../raw/2026-05-16-rss-github-changelog-actions-github-actions-concurrency-groups-now-allow-l.md).
+
+## Checking where image attestations are enforced
+
+GitHub’s Kubernetes guide requires registry-published provenance, the Sigstore Policy Controller, a trust root and an organization policy. Enforcement starts in namespaces opted in with `policy.sigstore.dev/include=true`. Installing the controller alone leaves the check inactive.
+
+Entities: GitHub Actions and Sigstore Policy Controller (projects), ClusterImagePolicy (concept).
+
+Relationship: Admission depends-on namespace selection and image matching. The build uses `push-to-registry` to publish the evidence. See [[github-actions-platform-operations#Verifying the artifact and the SBOM separately]].
+
+In a disposable cluster, compare an approved image with an unsigned image and one from a different organization. Repeat in a control namespace and test exemption-only, overlapping and unmatched fully qualified names. Record admission decisions before relying on exceptions.
+
+confidence: 1 source, last-confirmed 2026-12-30 (GitHub guide, ambiguous exemption example, no cluster verification). [Source](../raw/2026-12-30-web-github-actions-enforce-artifact-attestations.md)
+
+The example promises admission for an exempt image outside the included organization. The same guide’s matching note says every admitted image must match the include list and that an overlap is rejected.
+
+> superseded-by: [explicit matching conditions](../raw/2026-12-30-web-github-actions-enforce-artifact-attestations.md#matching-images) · 2026-12-30T14:44:50-05:00. For release decisions, treat the example’s promised exception as unproven. The specific rejection rules contradict it and give a conservative expectation for tests. Require a recorded admission result before depending on an exemption.
+
+confidence: 1 source, last-confirmed 2026-12-30 (conflict within the guide, actual chart behavior unresolved).

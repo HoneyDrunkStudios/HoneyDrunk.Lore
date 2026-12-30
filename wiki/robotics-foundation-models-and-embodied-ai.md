@@ -87,3 +87,15 @@ Entities: Ash-Droid and SO-101 (projects), MuJoCo (library), task transfer (conc
 The reported 78 ms median came from an RTX 5080. The 230 ms Jetson figure comes from an earlier TensorRT benchmark and covers one movement sequence per decision. Neither figure measures grasp reliability. The capture lacks the tuned checkpoint and repeated physical trial counts.
 
 confidence: 1 source, last-confirmed 2026-12-19 (archived capture). [Source](../raw/2026-12-19-rss-huggingface-ash-jetson-sim-to-real.md)
+
+## Separating Jetson execution from physical robot trials
+
+NVIDIA’s Microduck demonstration runs the agent and Pollen controller on a Jetson Orin Nano. A separate workstation simulates the body, camera, joint feedback and surroundings in Isaac Sim. The team reports that the simulated robot approached a blue ball and stopped. The physical run is a proposed follow-up.
+
+Entities: Microduck and Isaac Sim (projects), robotd (project), hardware in the loop (concept).
+
+Relationship: Nemotron selects a tool, Cosmos supplies visual context and the follower uses sensor feedback to steer. The planned hardware trial uses the same application interface with the robot’s onboard services.
+
+Reset the same scene between trials and measure stop distance, time to stop after interruption and lost-target behavior. Keep a separate record for supervised hardware trials. A shared interface alone gives no physical stopping distance.
+
+confidence: 1 source, last-confirmed 2026-12-30 (vendor simulation on target compute, no physical trial in this capture). [Source](../raw/2026-12-30-rss-huggingface-microduck-jetson-simulation.md)

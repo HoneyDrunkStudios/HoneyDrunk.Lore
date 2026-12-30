@@ -2527,3 +2527,15 @@ confidence: 1 source, last-confirmed 2026-12-26 (GitHub guide, no live tenant va
 GitHub’s guidance and two Azure Developer CLI release accounts support checking the actual subject after a rename, transfer or template change. A successful setup command alone cannot establish that Azure will accept the job.
 
 confidence: 3 sources, last-confirmed 2026-12-26 (reinforced configuration check, only GitHub specifies the cutoff). [GitHub](../raw/2026-12-26-web-github-actions-azure-oidc.md), [custom subjects](../raw/2026-06-28-rss-azure-sdk-blog-azure-developer-cli-azd.md) and [immutable subjects](../raw/2026-09-04-rss-azure-blog-azure-developer-cli-azd-august-2026.md).
+
+## Refreshing cached credentials during rotation
+
+Microsoft recommends caching Key Vault secrets in memory to reduce requests and refreshing the cache on rotation. A resource with two credentials can keep one valid while clients switch. The suggested 60–90 days is an example. The rotation interval follows policy and sensitivity.
+
+Entities: Azure Key Vault and Event Grid (projects), credential rotation (concept).
+
+Relationship: Rotation monitoring uses lifecycle events and access logs. Retiring the old credential safely depends-on verifying consumer refresh.
+
+With synthetic credentials, delay an event for one worker and throttle its refresh. Verify recovery with backoff and check that every worker uses the new version before retiring the old one. Record version identifiers only. Keep ordinary feature settings outside the secret store.
+
+confidence: 1 source, last-confirmed 2026-12-30 (Microsoft guidance, no consumer or delivery guarantees verified). [Source](../raw/2026-12-30-web-azure-key-vault-secret-rotation.md)

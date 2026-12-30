@@ -2,6 +2,10 @@
 
 Auto-maintained by the Ingest and Compile operations. Every file added to `raw/` gets an entry here once it has been ingested.
 
+## Compile coverage: 2026-12-30
+
+Compiled 15 new captures into 11 existing articles. All 1,967 raw documents have one dated entry each. The 13 query reports supplied no new evidence.
+
 ## Compile coverage: 2026-12-29
 
 Compiled 15 new captures into 10 existing articles. All 1,952 raw documents have one dated entry each. The 13 query reports repeated existing evidence.
@@ -2531,3 +2535,21 @@ Per-source authority is not tracked here; it is judged at contradiction-resoluti
 - [Using OpenID Connect with reusable workflows](../../raw/2026-12-29-web-github-actions-reusable-workflows-oidc.md) - Identifying both workflows in a deployment grant in [[github-actions-platform-operations]]. - ingested 2026-12-29
 - [Control the concurrency of workflows and jobs](../../raw/2026-12-29-web-github-actions-workflow-concurrency.md) - Distinguishing pending replacement from cancellation in [[github-actions-platform-operations]]. - ingested 2026-12-29
 - [Optimize a render graph](../../raw/2026-12-29-web-unity-urp-render-graph-optimization.md) - Removing a redundant camera color copy in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-29
+
+## 2026-12-30
+
+- [Designing two control schemes for the same browser game](../../raw/2026-12-30-rss-browser-game-control-schemes.md) - Checking whether every control scheme can finish the puzzle in [[gamedev-production-and-community-signals]]. - ingested 2026-12-30
+- [How GitHub Copilot Fusion can save energy on coding agent tasks](../../raw/2026-12-30-rss-github-copilot-fusion-energy-measurement.md) - Interpreting estimated energy per coding attempt in [[agent-evaluation-and-benchmarks]]. - ingested 2026-12-30
+- [Using decision models with A2UI](../../raw/2026-12-30-rss-google-a2ui-decision-models.md) - Choosing an A2UI template and testing the fallback in [[generative-ui-and-a2ui]]. - ingested 2026-12-30
+- [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](../../raw/2026-12-30-rss-huggingface-microduck-jetson-simulation.md) - Separating Jetson execution from physical robot trials in [[robotics-foundation-models-and-embodied-ai]]. - ingested 2026-12-30
+- [Integration Testing: Types, Strategies, and Examples](../../raw/2026-12-30-rss-n8n-integration-testing.md) - Checking what the receiving system saved in [[api-testing-and-verification]]. - ingested 2026-12-30
+- [1996-Style Low-Poly Horror in Godot 4 & Unity 6 — Vertex Snapping, Affine Texture Mapping & Dithering](../../raw/2026-12-30-rss-unity-godot-affine-shader-dithering.md) - Isolating vertex snapping, texture distortion and dithering in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-30
+- [Unity IAP gave me every price I needed. Then my shop showed an error.](../../raw/2026-12-30-rss-unity-iap-partial-product-callbacks.md) - Keeping a partially loaded shop usable in [[gamedev-production-and-community-signals]]. - ingested 2026-12-30
+- [Deployment Stamps pattern](../../raw/2026-12-30-web-azure-deployment-stamps.md) - Routing a tenant after moving its data in [[distributed-systems-patterns]]. - ingested 2026-12-30
+- [Secure your Azure Key Vault secrets](../../raw/2026-12-30-web-azure-key-vault-secret-rotation.md) - Refreshing cached credentials during rotation in [[azure-agent-automation-and-identity]]. - ingested 2026-12-30
+- [Throttling pattern](../../raw/2026-12-30-web-azure-tenant-throttling.md) - Limiting the resource a tenant can exhaust in [[distributed-systems-patterns]]. - ingested 2026-12-30
+- [Render Baking](../../raw/2026-12-30-web-blender-cycles-render-baking.md) - Diagnosing a missing bake or a seam in Cycles in [[technical-art-community-and-talent-signals]]. - ingested 2026-12-30
+- [Dependency injection guidelines](../../raw/2026-12-30-web-dotnet-dependency-injection-lifetimes.md) - Finding who owns a disposable service in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-30
+- [Introduction to resilient app development](../../raw/2026-12-30-web-dotnet-resilience-pipelines.md) - Distinguishing an attempt timeout from a retry budget in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-30
+- [Enforcing artifact attestations with a Kubernetes admission controller](../../raw/2026-12-30-web-github-actions-enforce-artifact-attestations.md) - Checking where image attestations are enforced in [[github-actions-platform-operations]]. - ingested 2026-12-30
+- [Blit using the render graph system in URP](../../raw/2026-12-30-web-unity-urp-render-graph-blit.md) - Following the destination of a URP blit in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-30

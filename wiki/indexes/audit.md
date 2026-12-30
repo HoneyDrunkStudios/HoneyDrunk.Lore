@@ -634,3 +634,7 @@ Operator: Codex executing the authorized Honeyclaw workflow. Read and ingested 4
 ## 2026-12-29 daily compile
 
 2026-12-29T09:04:25-05:00 · Codex ran the Honeyclaw workflow. Compiled 15 captures into 10 articles and logged 14 questions. Reconciled 1,952 sources, 67 topics and 1,457 questions. Resolved conflicting examples for active run cancellation and generated event IDs. Flagged the marketing and allocation self-reports. No new query evidence or required redactions. See the [December 28 receipt](https://github.com/HoneyDrunkStudios/HoneyDrunk.Lore/blob/c8465a58165604fd915cf8f2d66a877f7775776c/output/lore-ingest-last-run.md) and [current receipt](../../output/lore-ingest-last-run.md).
+
+## 2026-12-30 daily compile
+
+2026-12-30T14:44:50-05:00 · Codex ran the Honeyclaw workflow. Compiled 15 public captures into 11 articles and added 14 questions. Reconciled 1,967 sources, 67 topics and 1,471 questions. Updated A2UI streaming and decision support, and flagged conflicting image exemption guidance. No new query evidence or required redactions. See the [December 29 receipt](https://github.com/HoneyDrunkStudios/HoneyDrunk.Lore/blob/c5dd4e2579d650ce717604e665e5cee87263fb3c/output/lore-ingest-last-run.md) and [current receipt](../../output/lore-ingest-last-run.md).

@@ -2114,3 +2114,15 @@ Relationship: The AskIBM experiment uses a shared prompt cache for the two custo
 Label disagreements independently and compare identical end-to-end intervals. Count incorrect quick actions separately from unnecessary handoffs. The reported agreement gives no ground-truth error rate.
 
 confidence: 1 source, last-confirmed 2026-12-28 (vendor experiment, custom weights and unequal timing scopes). [Source](../raw/2026-12-28-rss-ibm-granite-switch-agent-routing.md)
+
+## Interpreting estimated energy per coding attempt
+
+GitHub reports 235 successes for Copilot Fusion Max and 217 for Claude Code with Opus 5.5 Max across 330 attempts each on Terminal-Bench 4.1. The averages include failures. Its estimate of 471 versus 800 Wh per attempt gives the reported 41% reduction. Claude Code with Kimi K3.1 Pro scored 197 successes at an estimated 258 Wh per attempt.
+
+Entities: Copilot Fusion Max and Terminal-Bench 4.1 (projects), modeled inference energy (concept).
+
+Relationship: The estimate uses separate weights for fresh input, cached input and output. It depends-on open-weight proxies for closed models, serving assumptions and which calls the logs include.
+
+Keep the comparator and denominator with the result. Compare local tasks by accepted changes, review effort and retries. Label any energy model separately from metered electricity. The study supplies no local emissions figure.
+
+confidence: 1 source, last-confirmed 2026-12-30 (vendor model, unequal log coverage possible, no direct power readings). [Source](../raw/2026-12-30-rss-github-copilot-fusion-energy-measurement.md)

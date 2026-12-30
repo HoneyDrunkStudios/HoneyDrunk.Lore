@@ -1089,3 +1089,31 @@ Relationship: Direct transfer uses a scoped grant. Enforcing a limit before stor
 Keep signed URLs out of logs. Correlate issuance with storage events, check denied overwrites and validate content before use. If a hard byte limit must apply before storage, verify enforcement there or retain an intermediary that enforces it.
 
 confidence: 1 source, last-confirmed 2026-12-29 (Azure pattern example, quotas and revocation depend on the store and grant). [Source](../raw/2026-12-29-web-azure-valet-key.md)
+
+## Routing a tenant after moving its data
+
+Azure’s deployment stamp groups application resources and data for a subset of tenants. In the example, a traveler connects to a nearby gateway that forwards the request to the stamp holding that tenant’s data. Multiple stamps can isolate failures while leaving a tenant without service during a regional outage.
+
+Entities: Azure API Management and Azure Cosmos DB (projects), deployment stamp (concept).
+
+Relationship: The gateway uses a replicated tenant map. Recovery depends-on access to the tenant’s data and a valid route to it.
+
+Rehearse a move between two stamps. Check reads and writes through each gateway while mappings converge. Verify rollback and retained data before retiring the old stamp. Budget for duplicated resources and shared routing dependencies.
+
+confidence: 1 source, last-confirmed 2026-12-30 (Azure design example, no recovery measurement). [Source](../raw/2026-12-30-web-azure-deployment-stamps.md)
+
+## Limiting the resource a tenant can exhaust
+
+Azure recommends measuring which resource saturates first. A request rate cap can leave a fan-out service short of concurrent connections. Local counters can undercount a tenant spread across replicas, while shared counters add latency. The guide uses 429 for caller limits and 503 for temporary service overload.
+
+Entities: tenant quota, concurrent requests and backpressure (concepts).
+
+Relationship: The limiter uses tenant counters and saturation signals. Its scope depends-on the resource being protected. See [[distributed-systems-patterns#Reserving capacity for unaffected callers]].
+
+Spread one tenant’s burst across replicas and stall a dependency. Measure rejection cost, unaffected tenants’ p99 latency and recovery. Return retry timing and check that upstream callers slow down when dependencies signal overload.
+
+confidence: 1 source, last-confirmed 2026-12-30 (Azure design guidance, workload thresholds unknown). [Source](../raw/2026-12-30-web-azure-tenant-throttling.md)
+
+The [Azure retry pattern](../raw/2026-10-26-web-retry-pattern.md), [n8n workflow guide](../raw/2026-10-31-rss-throttling-vs-rate-limiting-backoff-strategies-for-workflows.md) and [Azure throttling guide](../raw/2026-12-30-web-azure-tenant-throttling.md) reinforce the same design check. Bound retries so a busy dependency gets time to recover. Count downstream attempts per original request during an overload test.
+
+confidence: 3 sources, last-confirmed 2026-12-30 (reinforced guidance from two publishers, no tested local limit).

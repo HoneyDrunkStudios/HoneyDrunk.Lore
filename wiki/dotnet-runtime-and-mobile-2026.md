@@ -2151,3 +2151,31 @@ confidence: 1 source, last-confirmed 2026-12-29 (Microsoft factory guide, no tim
 Both Microsoft guides warn that pooled handler state can cross incoming request boundaries. Keep request data outside the pool and test with two distinct callers, including after handler replacement.
 
 confidence: 2 sources, last-confirmed 2026-12-29 (two Microsoft guides). [Factory lifetimes](../raw/2026-12-29-web-dotnet-httpclient-factory-lifetimes.md) and [troubleshooting](../raw/2026-12-26-web-dotnet-httpclientfactory-troubleshooting.md).
+
+## Finding who owns a disposable service
+
+The built-in .NET container retains a disposable transient until its resolving scope ends. Repeated root resolutions can therefore retain instances until shutdown. An instance constructed by the caller and supplied directly to `AddSingleton` remains the caller’s disposal responsibility.
+
+Entities: Microsoft.Extensions.DependencyInjection (library), captive dependency and disposal ownership (concepts).
+
+Relationship: Cleanup depends-on who created the object and where it was resolved. A singleton that captures a scoped dependency extends its effective lifetime when validation permits resolution.
+
+Enable scope validation. Count disposal after two short scopes and at shutdown. Include a separately constructed singleton as a control. For early release, test an explicitly owned factory result. Leave injected dependencies to their owner.
+
+confidence: 1 source, last-confirmed 2026-12-30 (Microsoft DI guidelines, built-in container only). [Source](../raw/2026-12-30-web-dotnet-dependency-injection-lifetimes.md)
+
+## Distinguishing an attempt timeout from a retry budget
+
+Microsoft’s keyed Polly example adds retry before a 1.5-second timeout and handles `TimeoutRejectedException`. The timeout applies to each attempt. Three allowed retries permit up to four executions. The example configures no overall deadline.
+
+Entities: Microsoft.Extensions.Resilience and Polly (libraries), attempt timeout and operation deadline (concepts).
+
+Relationship: The keyed pipeline uses strategy registration order. Elapsed time depends-on attempts and delays. Check whether the selected handler adds an outer timeout.
+
+Pass cancellation through to the operation and record start times, attempts and final side effects. Simulate a lost response after a write. Verify deduplication before enabling retries for that write.
+
+confidence: 1 source, last-confirmed 2026-12-30 (Microsoft overview, example settings only). [Source](../raw/2026-12-30-web-dotnet-resilience-pipelines.md)
+
+The [standard handler](../raw/2026-10-27-web-build-resilient-http-apps-key-development-patterns.md), [timeout tests](../raw/2026-10-31-web-test-retries-and-timeouts-in-net-apps-that-use-microsoft-extensions-ht.md) and [pipeline overview](../raw/2026-12-30-web-dotnet-resilience-pipelines.md) reinforce checking strategy order before calculating the time budget. The standard HTTP handler’s outer timeout can stop retries before all attempts run.
+
+confidence: 3 sources, last-confirmed 2026-12-30 (reinforced distinction between attempt and operation limits, different configurations).
