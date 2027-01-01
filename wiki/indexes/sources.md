@@ -2,6 +2,10 @@
 
 Auto-maintained by the Ingest and Compile operations. Every file added to `raw/` gets an entry here once it has been ingested.
 
+## Compile coverage: 2027-01-01
+
+All 1,967 raw documents have exactly one dated entry. No new captures were available. The latest are from December 30, 2026.
+
 ## Compile coverage: 2026-12-30
 
 Compiled 15 new captures into 11 existing articles. All 1,967 raw documents have one dated entry each. The 13 query reports supplied no new evidence.

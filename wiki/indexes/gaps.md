@@ -2,6 +2,10 @@
 
 Questions the wiki cannot currently answer. Populated by the Query operation when synthesis falls short, and by the Lint operation when entities are referenced but lack a backing page.
 
+## Compile status: 2027-01-01
+
+Retained all 1,471 dated questions. The archive and query review added no questions and closed none.
+
 ## Compile status: 2026-12-30
 
 Added 14 questions for a total of 1,471. None closed. The December 29 question about copy removal and device timing also covers [[unity-3d-and-realtime-vfx-patterns#Following the destination of a URP blit]].
