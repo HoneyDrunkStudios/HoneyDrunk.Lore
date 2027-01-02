@@ -2226,3 +2226,15 @@ Relationship: Selected to Active uses the active low-resolution mesh as the dest
 Check a color-only pass before adding lighting. Verify normal space and projection at full resolution, then compare Extend and Adjacent Faces margins at smaller mip levels. Change one setting per bake to isolate the seam.
 
 confidence: 1 source, last-confirmed 2026-12-30 (Blender 5.3 manual, importer behavior unverified). [Source](../raw/2026-12-30-web-blender-cycles-render-baking.md)
+
+## Keeping seasonal colors distinct across imports
+
+The winter palette in this asset pack has 64 slots but only 61 distinct colors. Merging identical winter colors can make it impossible to restore the right spring color. Each face uses a stable UV address in an eight-by-eight grid. Scenery and animated meshes share the active palette.
+
+Correct color depends on row orientation, material bindings and texture import settings. The Unity example samples cell centers with point filtering and no mipmaps. A coarse mip can already contain mixed colors before sampling.
+
+Pick two winter slots that diverge in spring. Check both on a building and an animated character in the exported build. Hold lighting and pose fixed, then compare against an idle animation control. See [[unity-3d-and-realtime-vfx-patterns#Keeping sprite borders outside the visible frame]].
+
+Entities: Blender, Unity URP and Godot (projects), palette slot (concept).
+
+confidence: 1 source, last-confirmed 2027-01-02 (asset publisher’s example, Unity checked references without rendering). [Source](../raw/2027-01-02-rss-blender-unity-seasonal-palette-texture.md)

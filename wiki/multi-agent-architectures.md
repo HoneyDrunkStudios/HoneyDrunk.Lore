@@ -466,3 +466,15 @@ Relationship: Factory uses AX for isolated assignments.
 Of 44 releases, 41 passed their own tests twice in fresh containers. A renderer still rejected an exporter’s sample because they represented wall coordinates differently. Match reviewers to contributing assignments and exercise a real producer-consumer pair. The 29 tools and 15 products reveal the release mix. Adoption and comparative productivity remain unknown. See [[ai-assisted-software-practice#Who verifies a generated change]].
 
 confidence: 1 source, last-confirmed 2026-12-24 (one uncontrolled simulation). [Source](../raw/2026-12-24-web-jaana-dogan-agent-run-software-company.md)
+
+## Measuring independent review before discussion
+
+Chorus reported a perfect collaboration score for a wrong answer in an early experiment. In a later document audit, each reviewer worked alone before seeing other findings. Across 240 sessions with 38 planted flaws, the author reports 96.6% recall for structured review, 94.9% for open discussion and 91.1% for solo review.
+
+Chorus uses exact text matching to check that a quote exists. Whether the quote supports the finding still depends on interpretation. Preserve disagreements through adjudication.
+
+Compare the three modes on the same frozen documents at equal cost. Include clean documents to measure false alarms. Keep these results separate from coding performance and check [[multi-agent-architectures#Checking whether a reviewer also wrote the change]].
+
+Entities: Chorus (project), blind review and citation checks (concepts).
+
+confidence: 1 source, last-confirmed 2027-01-02 (author’s benchmark on four document sets, no independent replication). [Source](../raw/2027-01-02-rss-agent-swarm-independent-reviews.md)

@@ -2997,3 +2997,21 @@ confidence: 1 source, last-confirmed 2026-12-30 (Unity 6000.3 manual, device beh
 Both [optimization](../raw/2026-12-29-web-unity-urp-render-graph-optimization.md) and [blit](../raw/2026-12-30-web-unity-urp-render-graph-blit.md) guidance explicitly reuse the destination as camera color.
 
 confidence: 2 sources, last-confirmed 2026-12-30 (two sections of one manual, no measured speedup).
+
+## Keeping sprite borders outside the visible frame
+
+Bilinear sampling near a sprite boundary can pick up a neighbor. The example copies all four edges and corners into a two-pixel gutter. The packer uses the padded footprint for placement and the original inner rectangle for the visible frame.
+
+The tutorial claims this permanently eliminates zoom flicker.
+
+> superseded-by: [Packing example](../raw/2027-01-02-rss-unity-sprite-sheet-edge-extrusion.md#edge-pixel-extrusion-in-html5-canvas) · 2027-01-02T09:08:38-05:00 · The code shows how to fill a fixed border. It gives no zoom range or mip-level tests. Protection depends on how far the sampler reaches beyond the frame.
+
+Compare transparent padding with extrusion at fractional zoom. Check corners against contrasting backgrounds, frame alignment through animation and atlas size after packing.
+
+Entities: Phaser 3 and Unity 2D (projects), edge extrusion and frame rectangle (concepts).
+
+confidence: 1 source, last-confirmed 2027-01-02 (packer tutorial, two pixels is a trial width). [Source](../raw/2027-01-02-rss-unity-sprite-sheet-edge-extrusion.md)
+
+The [palette example](../raw/2027-01-02-rss-blender-unity-seasonal-palette-texture.md), [atlas example](../raw/2027-01-02-rss-unity-sprite-sheet-edge-extrusion.md) and [Cycles manual](../raw/2026-12-30-web-blender-cycles-render-baking.md) support checking boundaries at the final sampling scale. Use cell centers for a flat palette, copied edges for sprites and bake margins for UV islands.
+
+confidence: 3 sources, last-confirmed 2027-01-02 (reinforced diagnostic principle, different remedies).

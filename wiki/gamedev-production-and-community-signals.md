@@ -945,3 +945,15 @@ Relationship: The second callback caused the incorrect shop state. The developer
 Test a missing active item, a restored item and a wholly failed retry. Clear old prices before retrying and prevent purchases on stale data. The reported guard assumes one outstanding fetch. Serialize requests or verify how callbacks can be correlated before allowing overlap.
 
 confidence: 1 source, last-confirmed 2026-12-30 (developer reproduction with simulated responses, callback order unverified on live stores). [Source](../raw/2026-12-30-rss-unity-iap-partial-product-callbacks.md)
+
+## Recovering browser saves after an itch.io update
+
+Two games from the same developer could read the same local storage on the tested itch.io host. Blocking third-party cookies made storage access throw in Chromium and Firefox. A separate risk for Unity follows from its URL-derived save directory. A new upload can change the path even when the origin stays the same.
+
+The proposed bridge uses a game-specific key to reduce collisions. Other games sharing that store can still read the data. Recovery depends on a stable storage location or a portable backup. Guard reads and writes, report failed saves and remove only keys the game owns.
+
+Test a browser restart, a second upload, blocked storage and a validated export/import round trip. The author tested only the JavaScript half of the Unity bridge. Treat imported data as untrusted.
+
+Entities: itch.io and Unity (projects), storage origin and save key (concepts).
+
+confidence: 1 source, last-confirmed 2027-01-02 (developer tests on three engines, no Safari, iPad or Unity run). [Source](../raw/2027-01-02-rss-itchio-browser-game-save-persistence.md)

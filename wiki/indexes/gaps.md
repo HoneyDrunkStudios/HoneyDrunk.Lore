@@ -2,6 +2,10 @@
 
 Questions the wiki cannot currently answer. Populated by the Query operation when synthesis falls short, and by the Lint operation when entities are referenced but lack a backing page.
 
+## Compile status: 2027-01-02
+
+Added 15 questions for a total of 1,486. None closed. The new questions distinguish source examples from behavior that needs a local test.
+
 ## Compile status: 2027-01-01
 
 Retained all 1,471 dated questions. The archive and query review added no questions and closed none.
@@ -2007,3 +2011,21 @@ Reconciled 1034 dated gap entries alongside the current 67-page catalog at 2026-
 - Which disposable instances remain after each worker iteration, and does scope validation catch a singleton retaining request state? - surfaced 2026-12-30 - context: [[dotnet-runtime-and-mobile-2026#Finding who owns a disposable service]], [capture](../../raw/2026-12-30-web-dotnet-dependency-injection-lifetimes.md).
 - After a write succeeds but its reply times out, how many attempts begin before the outer deadline and how many effects persist? - surfaced 2026-12-30 - context: [[dotnet-runtime-and-mobile-2026#Distinguishing an attempt timeout from a retry budget]], [capture](../../raw/2026-12-30-web-dotnet-resilience-pipelines.md).
 - What verdict does the pinned chart return for an exemption-only image, overlapping patterns and an unmatched name in an opted-in namespace? - surfaced 2026-12-30 - context: [[github-actions-platform-operations#Checking where image attestations are enforced]], [capture](../../raw/2026-12-30-web-github-actions-enforce-artifact-attestations.md).
+
+## 2027-01-02
+
+- At equal cost, which defects do independent reviewers uniquely catch, and how often do they misinterpret a valid quote? - surfaced 2027-01-02 - context: [[multi-agent-architectures#Measuring independent review before discussion]], [capture](../../raw/2027-01-02-rss-agent-swarm-independent-reviews.md).
+- Do equal winter colors separate correctly in spring on both a moving character and static scenery after platform import overrides? - surfaced 2027-01-02 - context: [[technical-art-community-and-talent-signals#Keeping seasonal colors distinct across imports]], [capture](../../raw/2027-01-02-rss-blender-unity-seasonal-palette-texture.md).
+- How many series reach the exporter under a realistic product mix, and do the totals reconcile with the requests sent? - surfaced 2027-01-02 - context: [[dotnet-runtime-and-mobile-2026#Checking what a custom meter reports]], [capture](../../raw/2027-01-02-rss-dotnet-metrics-instrumentation.md).
+- If post-update work fails, what does a second client see, and can a restore recover every reachable object from the configured storage path? - surfaced 2027-01-02 - context: [[git-storage-and-version-control-infrastructure#Checking a Git repository after a reported push failure]], [capture](../../raw/2027-01-02-rss-gitlab-git-2-98-upgrade.md).
+- Can a federated search preserve the publisher and reporting period while keeping restricted table names and query terms inside the private registry? - surfaced 2027-01-02 - context: [[agentic-retrieval-and-search#Tracing a catalog result to the published value]], [capture](../../raw/2027-01-02-rss-huggingface-agent-resource-discovery-banyan.md).
+- Which saves survive restart and a second embedded build on Safari and Chromium, and can players recover when a write fails? - surfaced 2027-01-02 - context: [[gamedev-production-and-community-signals#Recovering browser saves after an itch.io update]], [capture](../../raw/2027-01-02-rss-itchio-browser-game-save-persistence.md).
+- Which scanner findings reproduce in the pinned Unity build, and which errors slip through when a receiver type is inferred? - surfaced 2027-01-02 - context: [[ai-assisted-game-development-pipelines#Checking Unity migration warnings against the receiver type]], [capture](../../raw/2027-01-02-rss-unity-6-agent-code-static-analysis.md).
+- At which zoom and mip levels does a two-pixel gutter fail, and does widening it force another atlas page? - surfaced 2027-01-02 - context: [[unity-3d-and-realtime-vfx-patterns#Keeping sprite borders outside the visible frame]], [capture](../../raw/2027-01-02-rss-unity-sprite-sheet-edge-extrusion.md).
+- Which handlers continue writing after cancellation, and what does the client receive when a handler catches the timeout? - surfaced 2027-01-02 - context: [[dotnet-runtime-and-mobile-2026#Following work past an ASP.NET Core request timeout]], [capture](../../raw/2027-01-02-web-aspnet-core-request-timeouts.md).
+- How many probes reach one recovering shard across all replicas, and do healthy shards retain their usual latency? - surfaced 2027-01-02 - context: [[distributed-systems-patterns#Limiting recovery probes to the failing dependency]], [capture](../../raw/2027-01-02-web-azure-circuit-breaker.md).
+- When shipment data times out, which operations can use a partial summary and how does the client distinguish missing, stale and empty data? - surfaced 2027-01-02 - context: [[distributed-systems-patterns#Deciding when a gateway can return partial data]], [capture](../../raw/2027-01-02-web-azure-gateway-aggregation.md).
+- Can operators distinguish a lost settlement from a failed transfer and verify the repaired effect before removing the retained message? - surfaced 2027-01-02 - context: [[azure-service-bus-and-functions-messaging#Finding a failed message before replay]], [capture](../../raw/2027-01-02-web-azure-service-bus-dead-letter-queues.md).
+- When a scheduled retry follows an immediate send inside the window, which IDs yield a new delivery and exactly one business effect? - surfaced 2027-01-02 - context: [[azure-service-bus-and-functions-messaging#Distinguishing a repeated send from a new retry]], [capture](../../raw/2027-01-02-web-azure-service-bus-duplicate-detection.md).
+- Which providers enforce event conditions, and does an unintended update job fail even when its repository is allowed? - surfaced 2027-01-02 - context: [[github-actions-platform-operations#Restricting cloud access by workflow event]], [capture](../../raw/2027-01-02-web-github-actions-cloud-oidc.md).
+- After access is revoked, do the record and its previously generated download both deny access, including when the policy service is unavailable? - surfaced 2027-01-02 - context: [[api-testing-and-verification#Checking access to a record and its exported file]], [capture](../../raw/2027-01-02-web-owasp-authorization-checks.md).

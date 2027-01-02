@@ -2179,3 +2179,25 @@ confidence: 1 source, last-confirmed 2026-12-30 (Microsoft overview, example set
 The [standard handler](../raw/2026-10-27-web-build-resilient-http-apps-key-development-patterns.md), [timeout tests](../raw/2026-10-31-web-test-retries-and-timeouts-in-net-apps-that-use-microsoft-extensions-ht.md) and [pipeline overview](../raw/2026-12-30-web-dotnet-resilience-pipelines.md) reinforce checking strategy order before calculating the time budget. The standard HTTP handler’s outer timeout can stop retries before all attempts run.
 
 confidence: 3 sources, last-confirmed 2026-12-30 (reinforced distinction between attempt and operation limits, different configurations).
+
+## Checking what a custom meter reports
+
+A meter groups instruments. The example uses an injected `IMeterFactory` and a singleton helper to increment a counter for each price lookup. The displayed counts split by product ID. The number of series therefore depends on how many distinct tag combinations the app emits.
+
+Choose a counter for requests, an up/down counter for changes in active work and a histogram for durations. Exercise known traffic locally with `dotnet-counters`, then compare the exported names, units and totals. Estimate the number of series before retaining a per-product tag.
+
+See the [observable instrument examples](../raw/2026-09-30-rss-dotnet-observable-instrument-value-contracts.md) for the difference between adding an increment and returning a cumulative count when polled.
+
+Entities: System.Diagnostics.Metrics (library), dotnet-counters (project), tag cardinality (concept).
+
+confidence: 1 source, last-confirmed 2027-01-02 (local demonstration, exporter behavior untested). [Source](../raw/2027-01-02-rss-dotnet-metrics-instrumentation.md)
+
+## Following work past an ASP.NET Core request timeout
+
+The middleware uses an explicit endpoint or default limit. With explicit routing, register `UseRequestTimeouts` after `UseRouting`. When the limit expires, the middleware signals `HttpContext.RequestAborted`. The handler can still produce a response. The documented default is 504 when the timeout exception goes unhandled and the app has produced no response.
+
+Stopping work depends on the handler and downstream calls observing cancellation. Run without a debugger. Compare a cooperative delay with a handler that finishes late. Record cancellation, response and durable effects separately. See [[dotnet-runtime-and-mobile-2026#Distinguishing an attempt timeout from a retry budget]].
+
+Entities: ASP.NET Core (project), RequestAborted (concept), timeout policy (decision).
+
+confidence: 1 source, last-confirmed 2027-01-02 (Microsoft middleware guide, endpoint behavior requires a test). [Source](../raw/2027-01-02-web-aspnet-core-request-timeouts.md)

@@ -144,3 +144,17 @@ confidence: 1 source, last-confirmed 2026-12-24 (GitHub release account, timing 
 Earlier claim · Git 2.56 tracked each merge parent under plain `git log --follow`.
 
 > superseded-by: [Detailed evidence](../raw/2026-12-24-rss-github-git-2-98.md) · 2026-12-24T09:05:05-05:00 · The release account reports a performance regression and reverses that default in 2.98. Select `--follow=merges` for per-parent tracking on that version. Preserve the older behavior when interpreting historical measurements.
+
+## Checking a Git repository after a reported push failure
+
+GitLab describes a `receive-report` hook that can change the status sent back to a client after the server has updated references. Reporting failure leaves those updates in place. Hiding a pending version until follow-up work succeeds depends on the server’s storage design.
+
+Check the remote reference and the expected commit before retrying. For backups, GitLab’s experimental `files` backend example uses an object directory outside the repository. Test a restore in isolation and avoid changing the backend setting on an existing repository.
+
+Entities: Git 2.98 (project), receive-report hook and object storage (concepts).
+
+confidence: 1 source, last-confirmed 2027-01-02 (GitLab release account, server behavior untested). [Source](../raw/2027-01-02-rss-gitlab-git-2-98-upgrade.md)
+
+GitLab and [GitHub](../raw/2026-12-24-rss-github-git-2-98.md) agree that Git 2.98 keeps full connectivity checks by default and makes merge-parent rename tracking opt-in with `--follow=merges`. The [earlier comparison](#choosing-a-git-connectivity-check-for-small-pushes) still applies.
+
+confidence: 2 sources, last-confirmed 2027-01-02 (two accounts of one release). [GitLab](../raw/2027-01-02-rss-gitlab-git-2-98-upgrade.md)

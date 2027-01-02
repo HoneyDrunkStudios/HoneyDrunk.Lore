@@ -2,6 +2,10 @@
 
 Auto-maintained by the Ingest and Compile operations. Every file added to `raw/` gets an entry here once it has been ingested.
 
+## Compile coverage: 2027-01-02
+
+Compiled 15 new captures into 12 existing articles. Each of the 1,982 raw documents has one dated entry. The 13 query reports repeated evidence already in the wiki.
+
 ## Compile coverage: 2027-01-01
 
 All 1,967 raw documents have exactly one dated entry. No new captures were available. The latest are from December 30, 2026.
@@ -2557,3 +2561,21 @@ Per-source authority is not tracked here; it is judged at contradiction-resoluti
 - [Introduction to resilient app development](../../raw/2026-12-30-web-dotnet-resilience-pipelines.md) - Distinguishing an attempt timeout from a retry budget in [[dotnet-runtime-and-mobile-2026]]. - ingested 2026-12-30
 - [Enforcing artifact attestations with a Kubernetes admission controller](../../raw/2026-12-30-web-github-actions-enforce-artifact-attestations.md) - Checking where image attestations are enforced in [[github-actions-platform-operations]]. - ingested 2026-12-30
 - [Blit using the render graph system in URP](../../raw/2026-12-30-web-unity-urp-render-graph-blit.md) - Following the destination of a URP blit in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2026-12-30
+
+## 2027-01-02
+
+- [I built and shut down an agent swarm harness (and then pivoted)](../../raw/2027-01-02-rss-agent-swarm-independent-reviews.md) - Measuring independent review before discussion in [[multi-agent-architectures]]. - ingested 2027-01-02
+- [One 256x256 Texture for 444 Models & 4 Seasons in Blender 4.5, Godot 4.7 & Unity 6 URP (WebGL Demo)](../../raw/2027-01-02-rss-blender-unity-seasonal-palette-texture.md) - Keeping seasonal colors distinct across imports in [[technical-art-community-and-talent-signals]]. - ingested 2027-01-02
+- [Creating and consuming metrics with System.Diagnostics.Metrics APIs](../../raw/2027-01-02-rss-dotnet-metrics-instrumentation.md) - Checking what a custom meter reports in [[dotnet-runtime-and-mobile-2026]]. - ingested 2027-01-02
+- [What's new in Git 2.98.0?](../../raw/2027-01-02-rss-gitlab-git-2-98-upgrade.md) - Checking a Git repository after a reported push failure in [[git-storage-and-version-control-infrastructure]]. - ingested 2027-01-02
+- [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](../../raw/2027-01-02-rss-huggingface-agent-resource-discovery-banyan.md) - Tracing a catalog result to the published value in [[agentic-retrieval-and-search]]. - ingested 2027-01-02
+- [Why your browser game loses its saves on itch.io, and how to keep them](../../raw/2027-01-02-rss-itchio-browser-game-save-persistence.md) - Recovering browser saves after an itch.io update in [[gamedev-production-and-community-signals]]. - ingested 2027-01-02
+- [AI coding agents still write legacy Unity C# — here are the patterns, and an 88-rule static linter that catches them](../../raw/2027-01-02-rss-unity-6-agent-code-static-analysis.md) - Checking Unity migration warnings against the receiver type in [[ai-assisted-game-development-pipelines]]. - ingested 2027-01-02
+- [Preventing Texture Bleeding in Phaser 3 and Unity 2D Sprite Sheets With 2px Edge Extrusion](../../raw/2027-01-02-rss-unity-sprite-sheet-edge-extrusion.md) - Keeping sprite borders outside the visible frame in [[unity-3d-and-realtime-vfx-patterns]]. - ingested 2027-01-02
+- [Request timeouts middleware in ASP.NET Core](../../raw/2027-01-02-web-aspnet-core-request-timeouts.md) - Following work past an ASP.NET Core request timeout in [[dotnet-runtime-and-mobile-2026]]. - ingested 2027-01-02
+- [Circuit Breaker pattern](../../raw/2027-01-02-web-azure-circuit-breaker.md) - Limiting recovery probes to the failing dependency in [[distributed-systems-patterns]]. - ingested 2027-01-02
+- [Gateway Aggregation pattern](../../raw/2027-01-02-web-azure-gateway-aggregation.md) - Deciding when a gateway can return partial data in [[distributed-systems-patterns]]. - ingested 2027-01-02
+- [Overview of Service Bus dead-letter queues](../../raw/2027-01-02-web-azure-service-bus-dead-letter-queues.md) - Finding a failed message before replay in [[azure-service-bus-and-functions-messaging]]. - ingested 2027-01-02
+- [Duplicate detection in Azure Service Bus](../../raw/2027-01-02-web-azure-service-bus-duplicate-detection.md) - Distinguishing a repeated send from a new retry in [[azure-service-bus-and-functions-messaging]]. - ingested 2027-01-02
+- [Configuring OpenID Connect in cloud providers](../../raw/2027-01-02-web-github-actions-cloud-oidc.md) - Restricting cloud access by workflow event in [[github-actions-platform-operations]]. - ingested 2027-01-02
+- [Authorization Cheat Sheet](../../raw/2027-01-02-web-owasp-authorization-checks.md) - Checking access to a record and its exported file in [[api-testing-and-verification]]. - ingested 2027-01-02

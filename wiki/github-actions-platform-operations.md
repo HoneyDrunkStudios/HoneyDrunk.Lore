@@ -1817,3 +1817,13 @@ The example promises admission for an exempt image outside the included organiza
 > superseded-by: [explicit matching conditions](../raw/2026-12-30-web-github-actions-enforce-artifact-attestations.md#matching-images) · 2026-12-30T14:44:50-05:00. For release decisions, treat the example’s promised exception as unproven. The specific rejection rules contradict it and give a conservative expectation for tests. Require a recorded admission result before depending on an exemption.
 
 confidence: 1 source, last-confirmed 2026-12-30 (conflict within the guide, actual chart behavior unresolved).
+
+## Restricting cloud access by workflow event
+
+A job with `id-token: write` can request a GitHub identity token. The cloud provider uses its own trust conditions to decide whether to exchange it for temporary credentials. GitHub documents `dynamic` as the event name on tokens requested for Dependabot update jobs.
+
+Access depends on which claims the provider can enforce. Restrict the repository and deployment context. Where event matching is supported, allow only intended events. Test an approved deployment and an unrelated update job, recording decisions without logging tokens. See [[azure-agent-automation-and-identity#Matching GitHub subjects to Azure federation]].
+
+Entities: GitHub Actions and Dependabot (projects), OpenID Connect (concept), cloud trust conditions (decision).
+
+confidence: 1 source, last-confirmed 2027-01-02 (GitHub configuration guidance, provider claim support varies). [Source](../raw/2027-01-02-web-github-actions-cloud-oidc.md)

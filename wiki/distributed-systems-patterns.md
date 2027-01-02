@@ -1117,3 +1117,27 @@ confidence: 1 source, last-confirmed 2026-12-30 (Azure design guidance, workload
 The [Azure retry pattern](../raw/2026-10-26-web-retry-pattern.md), [n8n workflow guide](../raw/2026-10-31-rss-throttling-vs-rate-limiting-backoff-strategies-for-workflows.md) and [Azure throttling guide](../raw/2026-12-30-web-azure-tenant-throttling.md) reinforce the same design check. Bound retries so a busy dependency gets time to recover. Count downstream attempts per original request during an overload test.
 
 confidence: 3 sources, last-confirmed 2026-12-30 (reinforced guidance from two publishers, no tested local limit).
+
+## Limiting recovery probes to the failing dependency
+
+A closed breaker uses recent failures to decide when to open and reject calls. After a delay, the half-open state admits limited probes. A failed probe reopens the breaker. In Azure’s example, consecutive successes restore normal traffic.
+
+Isolation depends on grouping failures by the resource that can recover independently. A shared counter can block healthy shards or mask one failing shard. The Cosmos DB example opens on the first HTTP 429 response. Other workloads may need a different threshold.
+
+Stall one shard, trace calls through each state and measure healthy traffic. Check retry behavior during rejection and the total probe rate across replicas. See [[distributed-systems-patterns#Reserving capacity for unaffected callers]].
+
+Entities: circuit breaker, failure window and half-open probe (concepts), breaker scope (decision).
+
+confidence: 1 source, last-confirmed 2027-01-02 (Azure design guidance, local thresholds unknown). [Source](../raw/2027-01-02-web-azure-circuit-breaker.md)
+
+## Deciding when a gateway can return partial data
+
+One order-summary request can trigger calls for the order, shipment and customer profile. The gateway uses the combined results to save client round trips. It also becomes a shared failure point. Azure recommends moving complex business logic or long-running orchestration to a separate service behind it.
+
+Decide which missing data invalidates the whole result. Distinguish unavailable fields from genuine empty values and label cached data. Trace each downstream call under the same request and test a stalled dependency under load.
+
+See [[distributed-systems-patterns#Limiting recovery probes to the failing dependency]].
+
+Entities: Azure API Management (project), gateway aggregation (concept), partial response (decision).
+
+confidence: 1 source, last-confirmed 2027-01-02 (Azure architecture example, latency gains unmeasured). [Source](../raw/2027-01-02-web-azure-gateway-aggregation.md)

@@ -404,3 +404,13 @@ Relationship: A second press after navigation caused an unintended shot.
 Replay normal input from a clean load with and without the guard. Check the shot count after each press and bound the delay for legitimate retries. The report separates WebKit touch emulation from a Chromium demo. Tune timing on actual devices.
 
 confidence: 1 source, last-confirmed 2026-12-25 (single developer report, no physical device evidence). [Source](../raw/2026-12-25-web-game-double-tap-regression.md)
+
+## Checking Unity migration warnings against the receiver type
+
+The unity_guard scanner uses simple C# declarations to identify possible legacy physics calls. Its example flags `velocity` on a rigidbody and leaves `CharacterController.velocity` alone. It deliberately skips receivers whose types it cannot infer.
+
+Before accepting a suggested rename, compile against the pinned editor, load the scene and exercise the configured input backend. Profile suspected allocations in the player. The reported tests cover the author’s own fixtures.
+
+Entities: unity_guard (project), Unity 6 (project), receiver type (concept).
+
+confidence: 1 source, last-confirmed 2027-01-02 (AI-written product demonstration, no compiler or Unity Editor run). [Source](../raw/2027-01-02-rss-unity-6-agent-code-static-analysis.md)

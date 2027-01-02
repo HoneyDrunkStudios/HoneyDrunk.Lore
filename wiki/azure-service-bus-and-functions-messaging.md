@@ -160,3 +160,35 @@ Relationship: Business order depends-on correct keys and producer sequence check
 Send the second operation first and inject a poison message on the same order. Check for a detected gap, continued progress on another order and an explicit recovery decision before dependent changes resume. Test duplicate effects separately as in [[azure-service-bus-and-functions-messaging#Separating queue ownership from completion]].
 
 confidence: 1 source, last-confirmed 2026-12-29 (Azure design example, session settings and recovery untested). [Source](../raw/2026-12-29-web-azure-sequential-convoy.md)
+
+## Finding a failed message before replay
+
+Inspect the queue or individual topic subscription for a processing failure. For a failed send via another entity, inspect the forwarding source’s transfer dead-letter queue. The .NET receiver uses `SubQueue.DeadLetter` and `SubQueue.TransferDeadLetter` respectively. Ordinary dead letters have no automatic expiry or cleanup.
+
+Diagnosis depends on the reason and settlement history. Repeatedly closing a receiver before settling a locked message can eventually exhaust the delivery count. Check that path before classifying a payload as malformed.
+
+Record a sanitized reason, correct the cause and verify the destination effect before clearing the retained message. Check [[azure-service-bus-and-functions-messaging#Distinguishing a repeated send from a new retry]] before resubmission.
+
+Entities: Azure Service Bus (project), Azure.Messaging.ServiceBus (library), transfer dead-letter queue (concept).
+
+confidence: 1 source, last-confirmed 2027-01-02 (Microsoft Service Bus guide, recovery untested). [Source](../raw/2027-01-02-web-azure-service-bus-dead-letter-queues.md)
+
+## Distinguishing a repeated send from a new retry
+
+With duplicate detection enabled, a repeated send inside the history window can succeed while the broker drops the copy. Scheduled and immediate messages share this check. The guide gives a ten-minute default and describes the throughput cost of keeping a longer history.
+
+The overview initially describes uniqueness by `MessageId` alone.
+
+> superseded-by: [Partition rules](../raw/2027-01-02-web-azure-service-bus-duplicate-detection.md#how-it-works) · 2027-01-02T09:08:38-05:00 · The same guide explicitly limits that rule to unpartitioned entities. With partitioning the broker uses `MessageId` and `PartitionKey` together. A session’s partition key must match its session ID.
+
+After a lost acknowledgment, reconstruct the same send identity. For a deliberate new attempt, check that the broker can distinguish it while the consumer still recognizes the original operation. Track the business effect across deliveries.
+
+Relationship: A scheduled retry uses a send identity. Safe replay depends-on consumer idempotency.
+
+Entities: Azure Service Bus (project), duplicate detection window (concept), retry identity (decision).
+
+confidence: 1 source, last-confirmed 2027-01-02 (Microsoft Service Bus reference, partition-specific rule controls). [Source](../raw/2027-01-02-web-azure-service-bus-duplicate-detection.md)
+
+The [May retry example](../raw/2026-05-16-rss-azure-blog-exponential-backoff-and-circuit-breaker-for-service-bus-tri.md) uses a different message ID for the scheduled retry and stores the previous ID in application metadata. Read it alongside [broker filtering](../raw/2027-01-02-web-azure-service-bus-duplicate-detection.md) and [consumer idempotency](../raw/2026-12-20-web-azure-idempotent-message-consumers.md). Count accepted sends, deliveries and committed effects separately. A successful send alone cannot prove that the intended work ran once.
+
+confidence: 3 sources, last-confirmed 2027-01-02 (reinforced recovery check from one publisher).

@@ -368,3 +368,13 @@ Cross-modal retrieval uses shared vectors; trustworthy search depends-on labeled
 ### Decision and quality notes
 
 First-party model report, no weights, runtime or linked technical report inspected. The capability grid lost its visual associations, so it is not treated as a complete compatibility matrix. Source-specific claims remain provisional; recaptures and derivative queries add no independent support. Open question: Which labeled multilingual media corpus tests retrieval relevance, long-text resource limits, clip sampling, deduplication thresholds and end-to-end hardware cost? See [[indexes/gaps]].
+
+## Tracing a catalog result to the published value
+
+Banyan uses Agentic Resource Discovery to return descriptions of individual variables. An Open Knowledge Format record supplies units, access instructions and caveats. The agent obtains the value from the original publisher. The launch report measures time and cost on 18 questions about public data. In the example, a fiscal year ends in September while a national statistic covers a calendar year.
+
+A defensible comparison depends on recording both periods, units, publisher and retrieval date. Save the selected record alongside the publisher response. Check access before revealing even a private table name, and inspect which query terms leave the private registry. See [[mcp-tool-governance-and-app-surfaces]].
+
+Entities: Banyan (project), Agentic Resource Discovery 1.0 and Open Knowledge Format (concepts), ai-catalog.json (file).
+
+confidence: 1 source, last-confirmed 2027-01-02 (Hugging Face launch report, private federation and cost savings unverified). [Source](../raw/2027-01-02-rss-huggingface-agent-resource-discovery-banyan.md)

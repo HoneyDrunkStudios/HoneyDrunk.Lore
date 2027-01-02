@@ -238,3 +238,17 @@ Relationship: The test uses known starting data and depends-on reading the recei
 Seed a synthetic record and define what omission, explicit null and replacement mean for the endpoint. Replay a delivery, count writes and notifications, then reset the fixture. Include a mixed success and failure sequence like [[gamedev-production-and-community-signals#Keeping a partially loaded shop usable]].
 
 confidence: 1 source, last-confirmed 2026-12-30 (workflow guide, illustrative example). [Source](../raw/2026-12-30-rss-n8n-integration-testing.md)
+
+## Checking access to a record and its exported file
+
+OWASP recommends a default denial and an authorization decision on every protected request, including access to static files. A policy can use a role to identify a job function and still require an ownership or tenant check before permitting an edit.
+
+Build a small fixture with an owner, a peer with the same role and a user in another tenant. Exercise reads, updates and downloads through the trusted enforcement point. Check that a failed policy lookup releases no data and leaves state unchanged. Keep diagnostic details out of the response. See [[ai-agent-identity-and-workload-auth]].
+
+Entities: OWASP Cheat Sheet Series (project), object authorization and least privilege (concepts).
+
+confidence: 1 source, last-confirmed 2027-01-02 (OWASP guidance, no application tested). [Source](../raw/2027-01-02-web-owasp-authorization-checks.md)
+
+The [OWASP guide](../raw/2027-01-02-web-owasp-authorization-checks.md), [access-control design](../raw/2026-11-24-rss-who-can-see-this-record-designing-reusable-access-control-lists-for-az.md) and [API risk review](../raw/2026-12-02-rss-owasp-api-security-top-10-2023-risks-explained-and-how-to-prevent-them.md) reinforce testing the requested action against the specific object even after authentication succeeds.
+
+confidence: 3 sources, last-confirmed 2027-01-02 (reinforced guidance, the API review also draws on OWASP).
